@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-01",
- "actualizado": "2026-12-01 15:37",
+ "fecha": "2026-12-02",
+ "actualizado": "2026-12-02 12:33",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -9,7 +9,6 @@
   "ventana_dias": 7
  },
  "dias_historia": [
-  "2026-11-21",
   "2026-11-22",
   "2026-11-23",
   "2026-11-24",
@@ -19,61 +18,1420 @@
   "2026-11-28",
   "2026-11-29",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-02"
  ],
- "total": 6,
+ "total": 64,
  "ofertas": [
   {
-   "n": "Jabón Líquido Corporal Nutri-milk 250 Ml Palmolive",
-   "m": "PALMOLIVE",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/895796/7891024112861_01.jpg?v=639045274632670000",
-   "cadena": "Jumbo",
-   "precio": 2375.0,
-   "link": "https://www.jumbo.com.ar/jabon-liquido-corporal-palmolive-nutri-milk-humectacion-prolongada-250-ml/p",
-   "referencia": 4750.0,
-   "precio_2da": 4600.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 48.4,
-   "score": 2418,
+   "n": "Nestlé chocolate con maní 90 grs",
+   "m": "Nestlé",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/914747/7613287529497_E01.jpg?v=639223045501100000",
+   "cadena": "Carrefour",
+   "precio": 3465.0,
+   "link": "https://www.carrefour.com.ar/nestle-chocolate-con-mani-90-grs-679742/p",
+   "referencia": 7700.0,
+   "precio_2da": 8190.0,
+   "baja_pct": 55.0,
+   "brecha_pct": 57.7,
+   "score": 3173,
    "pr": {
-    "Jumbo": [
-     2375.0,
-     "https://www.jumbo.com.ar/jabon-liquido-corporal-palmolive-nutri-milk-humectacion-prolongada-250-ml/p"
-    ],
     "Carrefour": [
-     4600.0,
-     "https://www.carrefour.com.ar/jabon-liquido-palmolive-nutri-milk-250-ml-384469/p"
+     3465.0,
+     "https://www.carrefour.com.ar/nestle-chocolate-con-mani-90-grs-679742/p"
     ],
-    "ChangoMás": [
-     4789.0,
-     "https://www.masonline.com.ar/jabon-liquido-palmolive-nutri-milk-250-ml/p"
+    "Vea": [
+     8190.0,
+     "https://www.vea.com.ar/chocolate-con-mani-90-grs-nestle/p"
+    ],
+    "Jumbo": [
+     8300.0,
+     "https://www.jumbo.com.ar/chocolate-con-mani-90-grs-nestle/p"
     ]
    }
   },
   {
-   "n": "Supremitas de pollo rebozadas Sadia 720 g.",
-   "m": "Sadia",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/861256/7891515547066_E02.jpg?v=639130063606970000",
+   "n": "Nestlé Chocolate con leche 22 grs",
+   "m": "Nestlé",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/878842/8445291565203_01.jpg?v=639149706409270000",
+   "cadena": "Carrefour",
+   "precio": 814.05,
+   "link": "https://www.carrefour.com.ar/nestle-chocolate-con-leche-22-grs-764047/p",
+   "referencia": 1809.0,
+   "precio_2da": 1890.0,
+   "baja_pct": 55.0,
+   "brecha_pct": 56.9,
+   "score": 3131,
+   "pr": {
+    "Carrefour": [
+     814.05,
+     "https://www.carrefour.com.ar/nestle-chocolate-con-leche-22-grs-764047/p"
+    ],
+    "Vea": [
+     1890.0,
+     "https://www.vea.com.ar/chocolate-leche-suave-y-cremoso-x-22-gr-nestle/p"
+    ],
+    "Jumbo": [
+     2150.0,
+     "https://www.jumbo.com.ar/chocolate-leche-suave-y-cremoso-x-22-gr-nestle/p"
+    ]
+   }
+  },
+  {
+   "n": "Nestlé leche condensada descremada orgánica 395 grs",
+   "m": "Nestlé",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/903869/8445290883858_E01.jpg?v=639198118737200000",
+   "cadena": "Carrefour",
+   "precio": 2610.0,
+   "link": "https://www.carrefour.com.ar/nestle-leche-condensada-descremada-organica-395-grs-727277/p",
+   "referencia": 5800.0,
+   "precio_2da": 6019.0,
+   "baja_pct": 55.0,
+   "brecha_pct": 56.6,
+   "score": 3115,
+   "pr": {
+    "Carrefour": [
+     2610.0,
+     "https://www.carrefour.com.ar/nestle-leche-condensada-descremada-organica-395-grs-727277/p"
+    ],
+    "Jumbo": [
+     6200.0,
+     "https://www.jumbo.com.ar/leche-condensada-descremada-organica-395-grs-nestle/p"
+    ],
+    "ChangoMás": [
+     6019.0,
+     "https://www.masonline.com.ar/leche-condensada-nestle-descremada-395-g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Crunch Chocolate crujiente 80 grs",
+   "m": "Nestlé",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/914823/7891000369371_E01.jpg?v=639223065899700000",
+   "cadena": "Carrefour",
+   "precio": 2880.0,
+   "link": "https://www.carrefour.com.ar/crunch-chocolate-crujiente-80-grs-710594/p",
+   "referencia": 6400.0,
+   "precio_2da": 6590.0,
+   "baja_pct": 55.0,
+   "brecha_pct": 56.3,
+   "score": 3096,
+   "pr": {
+    "Carrefour": [
+     2880.0,
+     "https://www.carrefour.com.ar/crunch-chocolate-crujiente-80-grs-710594/p"
+    ],
+    "Vea": [
+     6590.0,
+     "https://www.vea.com.ar/chocolate-crujiente-80-grs-crunch/p"
+    ],
+    "Jumbo": [
+     6750.0,
+     "https://www.jumbo.com.ar/chocolate-crujiente-80-grs-crunch/p"
+    ]
+   }
+  },
+  {
+   "n": "Chocolate Sabor Castañas de Cajú Diplomata 80 Grs Nestle",
+   "m": "NESTLE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/875527/Chocolate-Con-Casta-as-Diplomata-Nestl-80-Gr-1-942888.jpg?v=638872403755330000",
+   "cadena": "Carrefour",
+   "precio": 2880.0,
+   "link": "https://www.carrefour.com.ar/nestle-displomata-chocolate-con-castanas-80-grs-710598/p",
+   "referencia": 6400.0,
+   "precio_2da": 6590.0,
+   "baja_pct": 55.0,
+   "brecha_pct": 56.3,
+   "score": 3096,
+   "pr": {
+    "Vea": [
+     6590.0,
+     "https://www.vea.com.ar/chocolate-con-castanas-diplomata-80-grs-nestle/p"
+    ],
+    "Jumbo": [
+     6750.0,
+     "https://www.jumbo.com.ar/chocolate-con-castanas-diplomata-80-grs-nestle/p"
+    ],
+    "Carrefour": [
+     2880.0,
+     "https://www.carrefour.com.ar/nestle-displomata-chocolate-con-castanas-80-grs-710598/p"
+    ]
+   }
+  },
+  {
+   "n": "Chocolate Con Leche 80 Grs Nestle",
+   "m": "NESTLE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/915635/Chocolate-Nestle-Con-Leche-80gr-1-1058589.jpg?v=639148989954270000",
+   "cadena": "Carrefour",
+   "precio": 2970.0,
+   "link": "https://www.carrefour.com.ar/tableta-de-chocolate-con-leche-nestle-suave-y-cremoso-80-grs-778393/p",
+   "referencia": 6600.0,
+   "precio_2da": 6590.0,
+   "baja_pct": 55.0,
+   "brecha_pct": 54.9,
+   "score": 3021,
+   "pr": {
+    "Vea": [
+     6590.0,
+     "https://www.vea.com.ar/chocolate-con-leche-80-grs-nestle/p"
+    ],
+    "Carrefour": [
+     2970.0,
+     "https://www.carrefour.com.ar/tableta-de-chocolate-con-leche-nestle-suave-y-cremoso-80-grs-778393/p"
+    ],
+    "ChangoMás": [
+     6599.0,
+     "https://www.masonline.com.ar/tableta-nestle-classic-leche-80g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Nestlé Galak chocolate blanco 80 grs",
+   "m": "Nestlé",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/914832/7891000368626_E01.jpg?v=639223069285930000",
+   "cadena": "Carrefour",
+   "precio": 2880.0,
+   "link": "https://www.carrefour.com.ar/nestle-galak-chocolate-blanco-80-grs-717830/p",
+   "referencia": 6400.0,
+   "precio_2da": 6189.0,
+   "baja_pct": 55.0,
+   "brecha_pct": 53.5,
+   "score": 2941,
+   "pr": {
+    "Carrefour": [
+     2880.0,
+     "https://www.carrefour.com.ar/nestle-galak-chocolate-blanco-80-grs-717830/p"
+    ],
+    "Vea": [
+     6690.0,
+     "https://www.vea.com.ar/chocolate-blanco-80-grs-galak-nestle-2/p"
+    ],
+    "Jumbo": [
+     6700.0,
+     "https://www.jumbo.com.ar/chocolate-blanco-80-grs-galak-nestle-2/p"
+    ],
+    "ChangoMás": [
+     6189.0,
+     "https://www.masonline.com.ar/chocolate-nestle-blanco-galak-80g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Pañales talle G Duffy hiperpack 32 uni",
+   "m": "Duffy",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/862627/7798350082328_02.jpg?v=639130913390030000",
+   "cadena": "Carrefour",
+   "precio": 6850.0,
+   "link": "https://www.carrefour.com.ar/panales-talle-g-duffy-hiperpack-32-uni-716068/p",
+   "referencia": 13700.0,
+   "precio_2da": 14790.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 53.7,
+   "score": 2684,
+   "pr": {
+    "Carrefour": [
+     6850.0,
+     "https://www.carrefour.com.ar/panales-talle-g-duffy-hiperpack-32-uni-716068/p"
+    ],
+    "Vea": [
+     14790.0,
+     "https://www.vea.com.ar/panales-duffy-cotton-hiperpack-g-32-u/p"
+    ],
+    "Jumbo": [
+     15950.0,
+     "https://www.jumbo.com.ar/panales-duffy-cotton-hiperpack-g-32-u/p"
+    ]
+   }
+  },
+  {
+   "n": "Cepillo de dientes Kolynos master plus 1 uni",
+   "m": "Kolynos",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/477728/7753442000390_01.jpg?v=638441171476030000",
+   "cadena": "Vea",
+   "precio": 1245.0,
+   "link": "https://www.vea.com.ar/cepillo-dental-kolynos-master/p",
+   "referencia": 2490.0,
+   "precio_2da": 2500.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 50.2,
+   "score": 2510,
+   "pr": {
+    "Carrefour": [
+     2500.0,
+     "https://www.carrefour.com.ar/cepillo-de-dientes-kolynos-master-plus-1-uni-727090/p"
+    ],
+    "Vea": [
+     1245.0,
+     "https://www.vea.com.ar/cepillo-dental-kolynos-master/p"
+    ],
+    "Comodín": [
+     3085.69,
+     "https://www.comodinencasa.com.ar/cepillo-dental-kolynos-master-plus/p"
+    ],
+    "ChangoMás": [
+     2609.0,
+     "https://www.masonline.com.ar/cepillo-de-dientes-kolynos-master-plus-1u-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante en sobres Hileret con stevia 200 u.",
+   "m": "Hileret",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/945184/7794940000772_01.jpg?v=639269905550130000",
    "cadena": "Jumbo",
-   "precio": 8940.0,
-   "link": "https://www.jumbo.com.ar/chicken-fingers-sadia-720-gr/p",
-   "referencia": 14900.0,
-   "precio_2da": 14899.0,
+   "precio": 5331.5,
+   "link": "https://www.jumbo.com.ar/endulzante-hileret-stevia-x-200-sobrecitos-2/p",
+   "referencia": 10663.0,
+   "precio_2da": 10660.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 50.0,
+   "score": 2499,
+   "pr": {
+    "Carrefour": [
+     10660.0,
+     "https://www.carrefour.com.ar/edulcorante-en-sobres-hileret-con-stevia-200-u/p"
+    ],
+    "Jumbo": [
+     5331.5,
+     "https://www.jumbo.com.ar/endulzante-hileret-stevia-x-200-sobrecitos-2/p"
+    ],
+    "ChangoMás": [
+     12149.0,
+     "https://www.masonline.com.ar/endulzante-stevia-hileret-x-200-sobrecitos-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante en polvo x 50 Un 40 Grs Hileret",
+   "m": "HILERET",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/819116/Endulzante-Hileret-Sweet-X-50-Sobrecitos-1-31781.jpg?v=638489001789200000",
+   "cadena": "Jumbo",
+   "precio": 1525.0,
+   "link": "https://www.jumbo.com.ar/endulzante-hileret-sweet-x-50-sobrecitos/p",
+   "referencia": 3050.0,
+   "precio_2da": 2990.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 49.0,
+   "score": 2450,
+   "pr": {
+    "Vea": [
+     2990.0,
+     "https://www.vea.com.ar/endulzante-hileret-sweet-x-50-sobrecitos/p"
+    ],
+    "Jumbo": [
+     1525.0,
+     "https://www.jumbo.com.ar/endulzante-hileret-sweet-x-50-sobrecitos/p"
+    ],
+    "ChangoMás": [
+     3089.0,
+     "https://www.masonline.com.ar/endulzante-sweet-hileret-x-50-sobrecitos-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante en polvo x 100 Un Hileret",
+   "m": "HILERET",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/819117/Endulzante-Hileret-Sweet-X-100-Sobrecitos-1-31787.jpg?v=638489001792630000",
+   "cadena": "Jumbo",
+   "precio": 2900.0,
+   "link": "https://www.jumbo.com.ar/endulzante-hileret-sweet-x-100-sobrecitos/p",
+   "referencia": 5800.0,
+   "precio_2da": 5569.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.9,
+   "score": 2396,
+   "pr": {
+    "Jumbo": [
+     2900.0,
+     "https://www.jumbo.com.ar/endulzante-hileret-sweet-x-100-sobrecitos/p"
+    ],
+    "Carrefour": [
+     5690.0,
+     "https://www.carrefour.com.ar/edulcorante-en-sobres-hileret-sweet-x-100-uni/p"
+    ],
+    "ChangoMás": [
+     5569.0,
+     "https://www.masonline.com.ar/endulzante-sweet-hileret-x-100-sobrecitos-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante en polvo x 200 Un 160 Grs Hileret",
+   "m": "HILERET",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/825020/Endulzante-Clasico-Forte-Hileret-200-Sobrecitos-1-870804.jpg?v=638526159489800000",
+   "cadena": "Jumbo",
+   "precio": 4750.0,
+   "link": "https://www.jumbo.com.ar/endulzante-clasico-forte-200-sobrecitos-hileret-2/p",
+   "referencia": 9250.0,
+   "precio_2da": 9290.0,
+   "baja_pct": 48.6,
+   "brecha_pct": 48.9,
+   "score": 2377,
+   "pr": {
+    "Vea": [
+     9290.0,
+     "https://www.vea.com.ar/endulzante-clasico-forte-200-sobrecitos-hileret-2/p"
+    ],
+    "Jumbo": [
+     4750.0,
+     "https://www.jumbo.com.ar/endulzante-clasico-forte-200-sobrecitos-hileret-2/p"
+    ],
+    "Carrefour": [
+     9290.0,
+     "https://www.carrefour.com.ar/edulcorante-en-sobres-hileret-con-sacarina-200-uni-681725/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante líquido x 1 Un 400 Ml Hileret",
+   "m": "HILERET",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/819110/Endulzante-Sweet-Hileret-400-Ml-1-23110.jpg?v=638489001768300000",
+   "cadena": "Jumbo",
+   "precio": 3050.0,
+   "link": "https://www.jumbo.com.ar/endulzante-sweet-hileret-400-ml-2/p",
+   "referencia": 6100.0,
+   "precio_2da": 5700.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 46.5,
+   "score": 2325,
+   "pr": {
+    "Vea": [
+     5890.0,
+     "https://www.vea.com.ar/endulzante-sweet-hileret-400-ml-2/p"
+    ],
+    "Jumbo": [
+     3050.0,
+     "https://www.jumbo.com.ar/endulzante-sweet-hileret-400-ml-2/p"
+    ],
+    "Carrefour": [
+     5700.0,
+     "https://www.carrefour.com.ar/edulcorante-liquido-hileret-sweet-400-cc-602819/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante Sweet 200 Ml Hileret",
+   "m": "HILERET",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/819111/Endulzante-Sweet-Hileret-200-Ml-1-23130.jpg?v=638489001772370000",
+   "cadena": "Jumbo",
+   "precio": 1825.0,
+   "link": "https://www.jumbo.com.ar/endulzante-sweet-hileret-200-ml/p",
+   "referencia": 3650.0,
+   "precio_2da": 3369.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 45.8,
+   "score": 2291,
+   "pr": {
+    "Vea": [
+     3490.0,
+     "https://www.vea.com.ar/endulzante-sweet-hileret-200-ml/p"
+    ],
+    "Jumbo": [
+     1825.0,
+     "https://www.jumbo.com.ar/endulzante-sweet-hileret-200-ml/p"
+    ],
+    "Carrefour": [
+     3649.0,
+     "https://www.carrefour.com.ar/edulcorante-liquido-hileret-sweet-200-cc/p"
+    ],
+    "ChangoMás": [
+     3369.0,
+     "https://www.masonline.com.ar/endulzante-sweet-hileret-x-200-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Café con Leche Premium 158 Grs x 10 Un Dolce Gusto",
+   "m": "DOLCE GUSTO",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/875628/Capsulas-Au-Lait-158g-Dolce-Gusto-1-1035745.jpg?v=638872404187330000",
+   "cadena": "Carrefour",
+   "precio": 7413.45,
+   "link": "https://www.carrefour.com.ar/nescafe-dolce-gusto-cafe-con-leche-10-uni-731464/p",
+   "referencia": 13479.0,
+   "precio_2da": 13479.0,
+   "baja_pct": 45.0,
+   "brecha_pct": 45.0,
+   "score": 2025,
+   "pr": {
+    "Vea": [
+     16590.0,
+     "https://www.vea.com.ar/cafe-con-leche-158-grs-10-un-dolce-gusto/p"
+    ],
+    "Jumbo": [
+     17200.0,
+     "https://www.jumbo.com.ar/cafe-con-leche-158-grs-10-un-dolce-gusto/p"
+    ],
+    "Carrefour": [
+     7413.45,
+     "https://www.carrefour.com.ar/nescafe-dolce-gusto-cafe-con-leche-10-uni-731464/p"
+    ],
+    "ChangoMás": [
+     13479.0,
+     "https://www.masonline.com.ar/capsulas-de-cafe-nescafe-dolce-gusto-con-leche-10-u/p"
+    ]
+   }
+  },
+  {
+   "n": "Endulzante Mate Liquido Hileret 400 Ml",
+   "m": "HILERET",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/819124/Endulzante-Mate-Liquido-Hileret-400-Ml-1-870034.jpg?v=638489001819570000",
+   "cadena": "Jumbo",
+   "precio": 2675.0,
+   "link": "https://www.jumbo.com.ar/endulzante-mate-liquido-hileret-400-ml-2/p",
+   "referencia": 5350.0,
+   "precio_2da": 4447.09,
+   "baja_pct": 50.0,
+   "brecha_pct": 39.8,
+   "score": 1992,
+   "pr": {
+    "Jumbo": [
+     2675.0,
+     "https://www.jumbo.com.ar/endulzante-mate-liquido-hileret-400-ml-2/p"
+    ],
+    "Carrefour": [
+     5300.0,
+     "https://www.carrefour.com.ar/edulcorante-liquido-mate--hileret-400-cc-679230/p"
+    ],
+    "Comodín": [
+     4447.09,
+     "https://www.comodinencasa.com.ar/endulzante-hileret-mate-liq-400ml/p"
+    ],
+    "ChangoMás": [
+     5299.0,
+     "https://www.masonline.com.ar/edulcorante-liquido-frasco-mate-hileret-400-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Acondicionador Oleo Extraordinario Nutrición Intensa Coco 200 Ml Elvive",
+   "m": "ELVIVE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/690252/Acond-Elvive-Oleo-Extraordinario-Coco-200ml-1-885193.jpg?v=637811625726370000",
+   "cadena": "Carrefour",
+   "precio": 4794.0,
+   "link": "https://www.carrefour.com.ar/acondicionador-elvive-oleo-extraordinario-coco-200-ml-694720/p",
+   "referencia": 7990.0,
+   "precio_2da": 9190.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 47.8,
+   "score": 1913,
+   "pr": {
+    "Vea": [
+     9190.0,
+     "https://www.vea.com.ar/acondicionador-elvive-oleo-extraordinario-coco-200-ml/p"
+    ],
+    "Jumbo": [
+     9250.0,
+     "https://www.jumbo.com.ar/acondicionador-elvive-oleo-extraordinario-coco-200-ml/p"
+    ],
+    "Carrefour": [
+     4794.0,
+     "https://www.carrefour.com.ar/acondicionador-elvive-oleo-extraordinario-coco-200-ml-694720/p"
+    ]
+   }
+  },
+  {
+   "n": "Pasta dental Oral-B kids mickey 50 g.",
+   "m": "Oral B",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/221741/7500435127363_01.jpg?v=637705140581700000",
+   "cadena": "Carrefour",
+   "precio": 2460.0,
+   "link": "https://www.carrefour.com.ar/pasta-dental-oral-b-kids-mickey-50-g/p",
+   "referencia": 4100.0,
+   "precio_2da": 4590.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 46.4,
+   "score": 1856,
+   "pr": {
+    "Carrefour": [
+     2460.0,
+     "https://www.carrefour.com.ar/pasta-dental-oral-b-kids-mickey-50-g/p"
+    ],
+    "Vea": [
+     4590.0,
+     "https://www.vea.com.ar/pasta-dental-oral-b-mickey-minnie-x50g/p"
+    ],
+    "Jumbo": [
+     4650.0,
+     "https://www.jumbo.com.ar/pasta-dental-oral-b-mickey-minnie-x50g/p"
+    ],
+    "Comodín": [
+     4963.99,
+     "https://www.comodinencasa.com.ar/crema-dental-oral-b-mickey-minnie-50gr/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante Mate 1 Un 200 Ml Hileret",
+   "m": "HILERET",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/819123/Endulzante-Mate-Liquido-Hileret-200-Ml-1-870032.jpg?v=638489001816300000",
+   "cadena": "Jumbo",
+   "precio": 1525.0,
+   "link": "https://www.jumbo.com.ar/endulzante-mate-liquido-hileret-200-ml/p",
+   "referencia": 3050.0,
+   "precio_2da": 2424.29,
+   "baja_pct": 50.0,
+   "brecha_pct": 37.1,
+   "score": 1855,
+   "pr": {
+    "Vea": [
+     2990.0,
+     "https://www.vea.com.ar/endulzante-mate-liquido-hileret-200-ml/p"
+    ],
+    "Jumbo": [
+     1525.0,
+     "https://www.jumbo.com.ar/endulzante-mate-liquido-hileret-200-ml/p"
+    ],
+    "Carrefour": [
+     2890.0,
+     "https://www.carrefour.com.ar/edulcorante-liquido-mate-a-hileret-200-cc-679229/p"
+    ],
+    "Comodín": [
+     2424.29,
+     "https://www.comodinencasa.com.ar/endulzante-hileret-mate-liq-200ml/p"
+    ],
+    "ChangoMás": [
+     2879.0,
+     "https://www.masonline.com.ar/edulcorante-liquido-frasco-mate-hileret-200-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Pañales talle XXG Huggies flexi comfort 30 uni",
+   "m": "Huggies",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/862422/7794626012952_01.jpg?v=639130889368070000",
+   "cadena": "Carrefour",
+   "precio": 14430.0,
+   "link": "https://www.carrefour.com.ar/panales-talle-xxg-huggies-flexi-comfort-30-uni-716172/p",
+   "referencia": 22200.0,
+   "precio_2da": 30390.0,
+   "baja_pct": 35.0,
+   "brecha_pct": 52.5,
+   "score": 1838,
+   "pr": {
+    "Carrefour": [
+     14430.0,
+     "https://www.carrefour.com.ar/panales-talle-xxg-huggies-flexi-comfort-30-uni-716172/p"
+    ],
+    "Vea": [
+     30390.0,
+     "https://www.vea.com.ar/panales-flexi-comfort-disney-xxg-x-30-un-huggies/p"
+    ],
+    "ChangoMás": [
+     31639.0,
+     "https://www.masonline.com.ar/huggies-flexi-comfort-ultra-pack-talle-xxg-30-unidades-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante Zucra 400 Ml Hileret",
+   "m": "HILERET",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/819114/Endulzante-Zucra-Hileret-400-Ml-1-23204.jpg?v=638489001781100000",
+   "cadena": "Jumbo",
+   "precio": 3100.0,
+   "link": "https://www.jumbo.com.ar/endulzante-zucra-400-ml-hileret/p",
+   "referencia": 6200.0,
+   "precio_2da": 4873.49,
+   "baja_pct": 50.0,
+   "brecha_pct": 36.4,
+   "score": 1820,
+   "pr": {
+    "Vea": [
+     5990.0,
+     "https://www.vea.com.ar/endulzante-zucra-400-ml-hileret/p"
+    ],
+    "Jumbo": [
+     3100.0,
+     "https://www.jumbo.com.ar/endulzante-zucra-400-ml-hileret/p"
+    ],
+    "Carrefour": [
+     6190.0,
+     "https://www.carrefour.com.ar/edulcorante-liquido-hileret-zucra-400-cc-602827/p"
+    ],
+    "Comodín": [
+     4873.49,
+     "https://www.comodinencasa.com.ar/endulzante-hileret-zucra-liq-400cc/p"
+    ]
+   }
+  },
+  {
+   "n": "Starbucks Veranda 250 grs",
+   "m": "Starbucks",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849679/8445290624819_01.jpg?v=639119698340630000",
+   "cadena": "Carrefour",
+   "precio": 15119.4,
+   "link": "https://www.carrefour.com.ar/starbucks-veranda-250-grs-721288/p",
+   "referencia": 25199.0,
+   "precio_2da": 27658.79,
+   "baja_pct": 40.0,
+   "brecha_pct": 45.3,
+   "score": 1813,
+   "pr": {
+    "Carrefour": [
+     15119.4,
+     "https://www.carrefour.com.ar/starbucks-veranda-250-grs-721288/p"
+    ],
+    "Vea": [
+     28490.0,
+     "https://www.vea.com.ar/cafe-veranda-250-grs-starbucks/p"
+    ],
+    "Jumbo": [
+     29800.0,
+     "https://www.jumbo.com.ar/cafe-veranda-250-grs-starbucks/p"
+    ],
+    "Comodín": [
+     27658.79,
+     "https://www.comodinencasa.com.ar/cafe-starbucks-medium-veranda-250gr/p"
+    ]
+   }
+  },
+  {
+   "n": "Jugo Naraja Purosol 1l",
+   "m": "PURO SOL",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/924046/7798055721010.jpg?v=639226783304600000",
+   "cadena": "ChangoMás",
+   "precio": 2999.0,
+   "link": "https://www.masonline.com.ar/jugo-de-naranja-puro-sol-con-pulpa-1-l-2/p",
+   "referencia": 5109.0,
+   "precio_2da": 5290.0,
+   "baja_pct": 41.3,
+   "brecha_pct": 43.3,
+   "score": 1789,
+   "pr": {
+    "Vea": [
+     5290.0,
+     "https://www.vea.com.ar/jugo-naraja-purosol-1l/p"
+    ],
+    "Jumbo": [
+     5450.0,
+     "https://www.jumbo.com.ar/jugo-naraja-purosol-1l/p"
+    ],
+    "ChangoMás": [
+     2999.0,
+     "https://www.masonline.com.ar/jugo-de-naranja-puro-sol-con-pulpa-1-l-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante en polvo x 50 Un 40 Grs Zucra Hileret",
+   "m": "HILERET",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/819105/Endulzante-Zucra-Hileret-50-Sobres-1-2461.jpg?v=638489001750930000",
+   "cadena": "Jumbo",
+   "precio": 1425.0,
+   "link": "https://www.jumbo.com.ar/endulzante-zucra-hileret-50-sobres/p",
+   "referencia": 2850.0,
+   "precio_2da": 2202.79,
+   "baja_pct": 50.0,
+   "brecha_pct": 35.3,
+   "score": 1765,
+   "pr": {
+    "Jumbo": [
+     1425.0,
+     "https://www.jumbo.com.ar/endulzante-zucra-hileret-50-sobres/p"
+    ],
+    "Carrefour": [
+     3239.0,
+     "https://www.carrefour.com.ar/edulcorante-en-sobres-hileret-zucra-50-u/p"
+    ],
+    "Comodín": [
+     2202.79,
+     "https://www.comodinencasa.com.ar/endulzante-hileret-zucra-50-sobres/p"
+    ],
+    "ChangoMás": [
+     3239.0,
+     "https://www.masonline.com.ar/endulzante-zucra-hileret-x-50-sobrecitos-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Pasta dental Oral-B 3D White brillant fresh 70 g.",
+   "m": "Oral B",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/221381/7506295388487_01.jpg?v=637705136071400000",
+   "cadena": "Carrefour",
+   "precio": 4200.0,
+   "link": "https://www.carrefour.com.ar/pasta-dental-oral-b-3d-white-brillant-fresh-70-g/p",
+   "referencia": 7000.0,
+   "precio_2da": 7490.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 43.9,
+   "score": 1757,
+   "pr": {
+    "Carrefour": [
+     4200.0,
+     "https://www.carrefour.com.ar/pasta-dental-oral-b-3d-white-brillant-fresh-70-g/p"
+    ],
+    "Vea": [
+     7490.0,
+     "https://www.vea.com.ar/pasta-dental-oral-b-3d-white-x-70g/p"
+    ],
+    "Jumbo": [
+     7700.0,
+     "https://www.jumbo.com.ar/pasta-dental-oral-b-3d-white-x-70g/p"
+    ],
+    "Comodín": [
+     8224.39,
+     "https://www.comodinencasa.com.ar/crema-dental-oral-b-3d-white-70g/p"
+    ]
+   }
+  },
+  {
+   "n": "Endulzante Clásico Forte Hileret 500 Ml",
+   "m": "HILERET",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/825022/Endulzante-Cl-sico-Forte-Hileret-500-Ml-1-870819.jpg?v=638526159494600000",
+   "cadena": "Jumbo",
+   "precio": 2725.0,
+   "link": "https://www.jumbo.com.ar/endulzante-clasico-forte-hileret-500-ml/p",
+   "referencia": 5450.0,
+   "precio_2da": 4174.59,
+   "baja_pct": 50.0,
+   "brecha_pct": 34.7,
+   "score": 1736,
+   "pr": {
+    "Jumbo": [
+     2725.0,
+     "https://www.jumbo.com.ar/endulzante-clasico-forte-hileret-500-ml/p"
+    ],
+    "Carrefour": [
+     4200.0,
+     "https://www.carrefour.com.ar/edulcorante-liquido-hileret-con-sacarina-pet-500-cc-681729/p"
+    ],
+    "Comodín": [
+     4174.59,
+     "https://www.comodinencasa.com.ar/endulzante-hileret-clas-forte-liq-500cc/p"
+    ],
+    "ChangoMás": [
+     5379.0,
+     "https://www.masonline.com.ar/edulcorante-liquido-hileret-clasico-forte-500ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante líquido 1 Un 200 Ml Hileret",
+   "m": "HILERET",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/819113/Endulzante-Zucra-Hileret-200-Ml-1-23195.jpg?v=638489001778130000",
+   "cadena": "Jumbo",
+   "precio": 1950.0,
+   "link": "https://www.jumbo.com.ar/endulzante-zucra-200-ml-hileret/p",
+   "referencia": 3900.0,
+   "precio_2da": 2961.99,
+   "baja_pct": 50.0,
+   "brecha_pct": 34.2,
+   "score": 1708,
+   "pr": {
+    "Jumbo": [
+     1950.0,
+     "https://www.jumbo.com.ar/endulzante-zucra-200-ml-hileret/p"
+    ],
+    "Carrefour": [
+     4025.0,
+     "https://www.carrefour.com.ar/edulcorante-liquido-hileret-zucra-200-cc/p"
+    ],
+    "Comodín": [
+     2961.99,
+     "https://www.comodinencasa.com.ar/endulzante-hileret-zucra-200cc/p"
+    ],
+    "ChangoMás": [
+     3669.0,
+     "https://www.masonline.com.ar/endulzante-zucra-hileret-x-200-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante x 50 Un 40 Grs Hileret",
+   "m": "HILERET",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/825018/Endulzante-Clasico-Forte-Hileret-50-Sobrecitos-1-870802.jpg?v=638526159483400000",
+   "cadena": "Jumbo",
+   "precio": 1350.0,
+   "link": "https://www.jumbo.com.ar/endulzante-clasico-forte-hileret-50-sobrecitos-2/p",
+   "referencia": 2700.0,
+   "precio_2da": 2036.39,
+   "baja_pct": 50.0,
+   "brecha_pct": 33.7,
+   "score": 1685,
+   "pr": {
+    "Vea": [
+     2690.0,
+     "https://www.vea.com.ar/endulzante-clasico-forte-hileret-50-sobrecitos-2/p"
+    ],
+    "Jumbo": [
+     1350.0,
+     "https://www.jumbo.com.ar/endulzante-clasico-forte-hileret-50-sobrecitos-2/p"
+    ],
+    "Carrefour": [
+     2900.0,
+     "https://www.carrefour.com.ar/edulcorante-en-sobres-hileret-con-sacarina-50-uni-681722/p"
+    ],
+    "Comodín": [
+     2036.39,
+     "https://www.comodinencasa.com.ar/endulzante-hileret-clasico-forte-50-sob/p"
+    ],
+    "ChangoMás": [
+     2589.0,
+     "https://www.masonline.com.ar/hileret-clasico-forte-50-sob-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante en polvo x 100 Un 80 Grs Hileret",
+   "m": "HILERET",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/819106/Endulzante-Zucra-Hileret-100-Sobrecitos-1-2475.jpg?v=638489001755000000",
+   "cadena": "Jumbo",
+   "precio": 2450.0,
+   "link": "https://www.jumbo.com.ar/endulzante-zucra-hileret-100-sobrecitos-2/p",
+   "referencia": 4900.0,
+   "precio_2da": 3683.69,
+   "baja_pct": 50.0,
+   "brecha_pct": 33.5,
+   "score": 1675,
+   "pr": {
+    "Vea": [
+     4990.0,
+     "https://www.vea.com.ar/endulzante-zucra-hileret-100-sobrecitos-2/p"
+    ],
+    "Jumbo": [
+     2450.0,
+     "https://www.jumbo.com.ar/endulzante-zucra-hileret-100-sobrecitos-2/p"
+    ],
+    "Carrefour": [
+     5900.0,
+     "https://www.carrefour.com.ar/edulcorante-en-sobres-hileret-zucra-100-u/p"
+    ],
+    "Comodín": [
+     3683.69,
+     "https://www.comodinencasa.com.ar/endulzante-hileret-zucra-100-sobres/p"
+    ]
+   }
+  },
+  {
+   "n": "Antitranspirante en gel Secret Ph Balanc clinical 45 grs",
+   "m": "Secret",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/1003434/7500435144636_02.jpg?v=639316565828630000",
+   "cadena": "Carrefour",
+   "precio": 13605.0,
+   "link": "https://www.carrefour.com.ar/antitranspirante-en-gel-secret-ph-balanc-clinical-45-grs-768977/p",
+   "referencia": 22675.0,
+   "precio_2da": 23390.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 41.8,
+   "score": 1673,
+   "pr": {
+    "Carrefour": [
+     13605.0,
+     "https://www.carrefour.com.ar/antitranspirante-en-gel-secret-ph-balanc-clinical-45-grs-768977/p"
+    ],
+    "Vea": [
+     23390.0,
+     "https://www.vea.com.ar/desodorante-gel-ph-balanced-x-45-grs-secret/p"
+    ],
+    "Jumbo": [
+     24450.0,
+     "https://www.jumbo.com.ar/desodorante-gel-ph-balanced-x-45-grs-secret/p"
+    ]
+   }
+  },
+  {
+   "n": "Jabón de tocador Palmolive Naturals toque nutritivo 125 grs",
+   "m": "Palmolive",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/998622/7509546697567_02.jpg?v=639311496961100000",
+   "cadena": "Carrefour",
+   "precio": 910.0,
+   "link": "https://www.carrefour.com.ar/jabon-de-tocador-palmolive-naturals-toque-nutritivo-125-grs-758018/p",
+   "referencia": 1400.0,
+   "precio_2da": 1729.0,
+   "baja_pct": 35.0,
+   "brecha_pct": 47.4,
+   "score": 1658,
+   "pr": {
+    "Carrefour": [
+     910.0,
+     "https://www.carrefour.com.ar/jabon-de-tocador-palmolive-naturals-toque-nutritivo-125-grs-758018/p"
+    ],
+    "Jumbo": [
+     1850.0,
+     "https://www.jumbo.com.ar/jabon-frambuesa-y-mora-125-grs-palmolive/p"
+    ],
+    "ChangoMás": [
+     1729.0,
+     "https://www.masonline.com.ar/jabon-de-tocador-palmolive-naturals-frambuesa-y-mora-125gr/p"
+    ]
+   }
+  },
+  {
+   "n": "Jabón de Tocador Naturals Jazmín y Manteca de Cacao 125 Grs Palmolive",
+   "m": "PALMOLIVE",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/885656/Jabon-Jazmin-Y-Cacao-X-125-Gr-Palmolive-1-1034516.jpg?v=638949298176700000",
+   "cadena": "Carrefour",
+   "precio": 910.0,
+   "link": "https://www.carrefour.com.ar/jabon-de-tocador-palmolive-nutricion-jazmin-cacao-125-grs-758019/p",
+   "referencia": 1400.0,
+   "precio_2da": 1729.0,
+   "baja_pct": 35.0,
+   "brecha_pct": 47.4,
+   "score": 1658,
+   "pr": {
+    "Jumbo": [
+     1850.0,
+     "https://www.jumbo.com.ar/jabon-jazmin-y-cacao-125-grs-palmolive/p"
+    ],
+    "ChangoMás": [
+     1729.0,
+     "https://www.masonline.com.ar/jabon-de-tocador-palmolive-jamzmin-y-cacao-150-g-2/p"
+    ],
+    "Carrefour": [
+     910.0,
+     "https://www.carrefour.com.ar/jabon-de-tocador-palmolive-nutricion-jazmin-cacao-125-grs-758019/p"
+    ]
+   }
+  },
+  {
+   "n": "Tapa para pascualina La salteña criolla 2 uni",
+   "m": "La Salteña",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/938829/7790070622037_01.jpg?v=639257817482370000",
+   "cadena": "Carrefour",
+   "precio": 1625.0,
+   "link": "https://www.carrefour.com.ar/tapa-para-pascualina-la-saltena-criolla-2-uni-731418/p",
+   "referencia": 2900.0,
+   "precio_2da": 2590.0,
+   "baja_pct": 44.0,
+   "brecha_pct": 37.3,
+   "score": 1638,
+   "pr": {
+    "Carrefour": [
+     1625.0,
+     "https://www.carrefour.com.ar/tapa-para-pascualina-la-saltena-criolla-2-uni-731418/p"
+    ],
+    "Vea": [
+     2590.0,
+     "https://www.vea.com.ar/tapas-para-tarta-la-saltena-criolla-400g/p"
+    ],
+    "Jumbo": [
+     2940.0,
+     "https://www.jumbo.com.ar/tapas-para-tarta-la-saltena-criolla-400g/p"
+    ],
+    "ChangoMás": [
+     2949.0,
+     "https://www.masonline.com.ar/tapas-para-tartas-la-saltena-criollas-400-g-2u-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Chocolate Con Leche Choco Trio Avellana 90gr",
+   "m": "CHOCO TRIO",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/925909/7891000474433.jpg?v=639232682746900000",
+   "cadena": "Carrefour",
+   "precio": 3839.4,
+   "link": "https://www.carrefour.com.ar/chocotrio-avellanas-90-grs-782655/p",
+   "referencia": 6399.0,
+   "precio_2da": 6490.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.8,
+   "score": 1634,
+   "pr": {
+    "Vea": [
+     6490.0,
+     "https://www.vea.com.ar/chocolate-con-leche-choco-trio-avellana-90gr-2/p"
+    ],
+    "Jumbo": [
+     6700.0,
+     "https://www.jumbo.com.ar/chocolate-con-leche-choco-trio-avellana-90gr-2/p"
+    ],
+    "Carrefour": [
+     3839.4,
+     "https://www.carrefour.com.ar/chocotrio-avellanas-90-grs-782655/p"
+    ]
+   }
+  },
+  {
+   "n": "Sazonador Maggi Completisimo 180 grs",
+   "m": "Maggi",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/904623/7460123477814_01.jpg?v=639201512203000000",
+   "cadena": "Carrefour",
+   "precio": 4319.4,
+   "link": "https://www.carrefour.com.ar/sazonador-maggi-completisimo-180-grs-777264/p",
+   "referencia": 7199.0,
+   "precio_2da": 7290.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.7,
+   "score": 1630,
+   "pr": {
+    "Carrefour": [
+     4319.4,
+     "https://www.carrefour.com.ar/sazonador-maggi-completisimo-180-grs-777264/p"
+    ],
+    "Vea": [
+     7290.0,
+     "https://www.vea.com.ar/sazon-maggi-completisimo-180-gr/p"
+    ],
+    "Jumbo": [
+     7650.0,
+     "https://www.jumbo.com.ar/sazon-maggi-completisimo-180-gr/p"
+    ],
+    "ChangoMás": [
+     7489.0,
+     "https://www.masonline.com.ar/sazonador-maggi-completo-original-180-g/p"
+    ]
+   }
+  },
+  {
+   "n": "Nescafé Tostado y Molido Puro 190 grs",
+   "m": "Nescafé",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849518/8445291583719_01.jpg?v=639119672368170000",
+   "cadena": "Carrefour",
+   "precio": 8160.0,
+   "link": "https://www.carrefour.com.ar/nescafe-tostado-y-molido-puro-190-grs-751689/p",
+   "referencia": 13600.0,
+   "precio_2da": 13690.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.4,
+   "score": 1616,
+   "pr": {
+    "Carrefour": [
+     8160.0,
+     "https://www.carrefour.com.ar/nescafe-tostado-y-molido-puro-190-grs-751689/p"
+    ],
+    "Vea": [
+     13690.0,
+     "https://www.vea.com.ar/cafe-tostado-molido-puro-190-grs-nescafe/p"
+    ],
+    "Jumbo": [
+     13900.0,
+     "https://www.jumbo.com.ar/cafe-tostado-molido-puro-190-grs-nescafe/p"
+    ],
+    "Comodín": [
+     13819.59,
+     "https://www.comodinencasa.com.ar/cafe-nescafe-tostado-molido-190gr/p"
+    ],
+    "ChangoMás": [
+     13989.0,
+     "https://www.masonline.com.ar/cafe-molido-nescafe-tostado-190-g/p"
+    ]
+   }
+  },
+  {
+   "n": "Pasta dental extra blanco Oral B carbón activo 70 grs",
+   "m": "Oral B",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/990798/7500435231220_02.jpg?v=639306137051770000",
+   "cadena": "Carrefour",
+   "precio": 2640.0,
+   "link": "https://www.carrefour.com.ar/pasta-dental-extra-blanco-oral-b-carbon-activo-70-grs-766680/p",
+   "referencia": 4400.0,
+   "precio_2da": 4429.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.4,
+   "score": 1616,
+   "pr": {
+    "Carrefour": [
+     2640.0,
+     "https://www.carrefour.com.ar/pasta-dental-extra-blanco-oral-b-carbon-activo-70-grs-766680/p"
+    ],
+    "Vea": [
+     4790.0,
+     "https://www.vea.com.ar/crema-dental-oral-b-extra-blanco-carbon-70g/p"
+    ],
+    "Jumbo": [
+     4900.0,
+     "https://www.jumbo.com.ar/crema-dental-oral-b-extra-blanco-carbon-70g/p"
+    ],
+    "Comodín": [
+     5307.19,
+     "https://www.comodinencasa.com.ar/crema-dental-oral-b-extra-bla-carbon-70g/p"
+    ],
+    "ChangoMás": [
+     4429.0,
+     "https://www.masonline.com.ar/pasta-dental-oral-b-carbon-bicarbonato-70g/p"
+    ]
+   }
+  },
+  {
+   "n": "Máquina de Afeitar Gillette Prestobarba3 con 3 Hojas, Afeitada al Ras, 2 Uds",
+   "m": "Gillette",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/996016/7702018874729_1.jpg?v=639307851019630000",
+   "cadena": "Carrefour",
+   "precio": 5005.0,
+   "link": "https://www.carrefour.com.ar/maquina-de-afeitar-gillette-prestobarba3-con-3-hojas-afeitada-al-ras-2-uds-421253/p",
+   "referencia": 7700.0,
+   "precio_2da": 9290.0,
+   "baja_pct": 35.0,
+   "brecha_pct": 46.1,
+   "score": 1614,
+   "pr": {
+    "Carrefour": [
+     5005.0,
+     "https://www.carrefour.com.ar/maquina-de-afeitar-gillette-prestobarba3-con-3-hojas-afeitada-al-ras-2-uds-421253/p"
+    ],
+    "Vea": [
+     9290.0,
+     "https://www.vea.com.ar/maquinas-para-afeitar-gillette-prestobarba3-2-un-2/p"
+    ],
+    "Comodín": [
+     9529.59,
+     "https://www.comodinencasa.com.ar/maquina-de-afeitar-prestobarba3-reg-2un/p"
+    ]
+   }
+  },
+  {
+   "n": "Pasta dental Oral B 3D White 140 grs",
+   "m": "Oral B",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/990796/7500435177054_02.jpg?v=639306136268830000",
+   "cadena": "Carrefour",
+   "precio": 7620.0,
+   "link": "https://www.carrefour.com.ar/pasta-dental-oral-b-3d-white-140-grs-766678/p",
+   "referencia": 12700.0,
+   "precio_2da": 12739.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.2,
+   "score": 1607,
+   "pr": {
+    "Carrefour": [
+     7620.0,
+     "https://www.carrefour.com.ar/pasta-dental-oral-b-3d-white-140-grs-766678/p"
+    ],
+    "Jumbo": [
+     13550.0,
+     "https://www.jumbo.com.ar/crema-dental-oral-b-3dw-140gr/p"
+    ],
+    "Comodín": [
+     14799.19,
+     "https://www.comodinencasa.com.ar/crema-dental-oral-b-3d-white-140g/p"
+    ],
+    "ChangoMás": [
+     12739.0,
+     "https://www.masonline.com.ar/pasta-dental-oral-b-3d-white-140g/p"
+    ]
+   }
+  },
+  {
+   "n": "Café listo para tomar Nescafé Capuccino 270 ml",
+   "m": "Nescafé",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/912687/7891000474372_01.jpg?v=639220600316730000",
+   "cadena": "Carrefour",
+   "precio": 2446.52,
+   "link": "https://www.carrefour.com.ar/cafe-listo-para-tomar-nescafe-capuccino-270-ml-783852/p",
+   "referencia": 4077.53,
+   "precio_2da": 4079.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.0,
+   "score": 1601,
+   "pr": {
+    "Carrefour": [
+     2446.52,
+     "https://www.carrefour.com.ar/cafe-listo-para-tomar-nescafe-capuccino-270-ml-783852/p"
+    ],
+    "Jumbo": [
+     4650.0,
+     "https://www.jumbo.com.ar/bebida-lactea-nescafe-cappucchino-clasico-270m/p"
+    ],
+    "ChangoMás": [
+     4079.0,
+     "https://www.masonline.com.ar/cafe-bebible-nescafe-cappuccino-clasico-270ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Cerveza blanca Salta Cautiva 473 ml",
+   "m": "Salta",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/794079/7793147572327_01.jpg?v=639046444550730000",
+   "cadena": "ChangoMás",
+   "precio": 1979.4,
+   "link": "https://www.masonline.com.ar/cerveza-rubia-lata-cautiva-salta-473-cc-2/p",
+   "referencia": 3299.0,
+   "precio_2da": 3300.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.0,
+   "score": 1601,
+   "pr": {
+    "Carrefour": [
+     3300.0,
+     "https://www.carrefour.com.ar/cerveza-blanca-salta-cautiva-473-ml-682996/p"
+    ],
+    "Vea": [
+     3490.0,
+     "https://www.vea.com.ar/cerveza-salta-cautiva-rubia-473-ml/p"
+    ],
+    "ChangoMás": [
+     1979.4,
+     "https://www.masonline.com.ar/cerveza-rubia-lata-cautiva-salta-473-cc-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Nescafé Gold Tostado y Molido Intenso 250 grs",
+   "m": "Nescafé",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/854304/8445290114174_01.jpg?v=639122875999400000",
+   "cadena": "Carrefour",
+   "precio": 11093.4,
+   "link": "https://www.carrefour.com.ar/nescafe-gold-tostado-y-molido-intenso-250-grs-717828/p",
+   "referencia": 18489.0,
+   "precio_2da": 18489.0,
    "baja_pct": 40.0,
    "brecha_pct": 40.0,
    "score": 1600,
    "pr": {
     "Carrefour": [
-     14899.0,
-     "https://www.carrefour.com.ar/supremitas-de-pollo-rebozadas-sadia-720-g/p"
+     11093.4,
+     "https://www.carrefour.com.ar/nescafe-gold-tostado-y-molido-intenso-250-grs-717828/p"
     ],
-    "Jumbo": [
-     8940.0,
-     "https://www.jumbo.com.ar/chicken-fingers-sadia-720-gr/p"
+    "Vea": [
+     22290.0,
+     "https://www.vea.com.ar/cafe-tostado-y-molido-intenso-gold-250-grs-nescafe/p"
+    ],
+    "Comodín": [
+     24514.89,
+     "https://www.comodinencasa.com.ar/cafe-nescafe-gold-tostado-intenso-250gr/p"
     ],
     "ChangoMás": [
-     14909.0,
-     "https://www.masonline.com.ar/bocaditos-de-pollo-sadia-720-gr-2/p"
+     18489.0,
+     "https://www.masonline.com.ar/cafe-nescafe-gold-tostado-y-molido-intenso-250gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Nestle´ Chocotrio Chocolate 90 grs",
+   "m": "Nestlé",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/878669/7891000437148_01.jpg?v=639149677652600000",
+   "cadena": "Carrefour",
+   "precio": 3840.0,
+   "link": "https://www.carrefour.com.ar/nestle-chocotrio-chocolate-90-grs-775662/p",
+   "referencia": 6400.0,
+   "precio_2da": 6399.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.0,
+   "score": 1600,
+   "pr": {
+    "Carrefour": [
+     3840.0,
+     "https://www.carrefour.com.ar/nestle-chocotrio-chocolate-90-grs-775662/p"
+    ],
+    "Vea": [
+     6490.0,
+     "https://www.vea.com.ar/chocolate-choco-trio-chocolate-90-grs-nestle-2/p"
+    ],
+    "Jumbo": [
+     6800.0,
+     "https://www.jumbo.com.ar/chocolate-choco-trio-chocolate-90-grs-nestle-2/p"
+    ],
+    "ChangoMás": [
+     6399.0,
+     "https://www.masonline.com.ar/chocolate-nestle-trio-90-g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Crema corporal Cicatricure firmeza 400 ml",
+   "m": "Cicatricure",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/901168/7798420160635_02.jpg?v=639195460794430000",
+   "cadena": "Carrefour",
+   "precio": 8633.4,
+   "link": "https://www.carrefour.com.ar/crema-corporal-cicatricure-firmeza-400-ml-769012/p",
+   "referencia": 14389.0,
+   "precio_2da": 14389.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.0,
+   "score": 1600,
+   "pr": {
+    "Carrefour": [
+     8633.4,
+     "https://www.carrefour.com.ar/crema-corporal-cicatricure-firmeza-400-ml-769012/p"
+    ],
+    "ChangoMás": [
+     14389.0,
+     "https://www.masonline.com.ar/crema-corporal-cicatricure-hidratacion-y-firmeza-400-ml/p"
+    ],
+    "Comodín": [
+     15623.99,
+     "https://www.comodinencasa.com.ar/crema-cicatricure-hidr-int-firmeza-400ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Nescafé Gold Tostado y Molido Equilibrado 250 grs",
+   "m": "Nescafé",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/854301/8445290114181_01.jpg?v=639122875384530000",
+   "cadena": "Carrefour",
+   "precio": 11100.0,
+   "link": "https://www.carrefour.com.ar/nescafe-gold-tostado-y-molido-equilibrado-250-grs-717829/p",
+   "referencia": 18500.0,
+   "precio_2da": 18489.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.0,
+   "score": 1599,
+   "pr": {
+    "Carrefour": [
+     11100.0,
+     "https://www.carrefour.com.ar/nescafe-gold-tostado-y-molido-equilibrado-250-grs-717829/p"
+    ],
+    "Comodín": [
+     24514.89,
+     "https://www.comodinencasa.com.ar/cafe-nescafe-gold-tostado-equilibr-250gr/p"
+    ],
+    "ChangoMás": [
+     18489.0,
+     "https://www.masonline.com.ar/cafe-nescafe-gold-tostado-y-molido-equilibrado-250gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Cepillo dental Oral B indicator classic x 1 uni",
+   "m": "Oral B",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/245116/7501086494262_01.jpg?v=637892749039700000",
+   "cadena": "Carrefour",
+   "precio": 3840.0,
+   "link": "https://www.carrefour.com.ar/cepillo-dental-oral-b-indicator-classic-x-1-uni-696483/p",
+   "referencia": 6400.0,
+   "precio_2da": 6390.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 39.9,
+   "score": 1596,
+   "pr": {
+    "Carrefour": [
+     3840.0,
+     "https://www.carrefour.com.ar/cepillo-dental-oral-b-indicator-classic-x-1-uni-696483/p"
+    ],
+    "Vea": [
+     6390.0,
+     "https://www.vea.com.ar/cepillo-oral-b-indicator-suave-x1/p"
+    ],
+    "Jumbo": [
+     6550.0,
+     "https://www.jumbo.com.ar/cepillo-oral-b-indicator-suave-x1/p"
+    ],
+    "Comodín": [
+     7248.79,
+     "https://www.comodinencasa.com.ar/cepillo-oral-b-indicator-35-suave-1un/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante Clásico x 100 Un 80 Grs Hileret",
+   "m": "HILERET",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/825019/Endulzante-Cl-sico-Forte-Hileret-100-Sobrecitos-1-870803.jpg?v=638526159486830000",
+   "cadena": "Jumbo",
+   "precio": 2375.0,
+   "link": "https://www.jumbo.com.ar/endulzante-clasico-forte-hileret-100-sobrecitos/p",
+   "referencia": 4750.0,
+   "precio_2da": 3488.19,
+   "baja_pct": 50.0,
+   "brecha_pct": 31.9,
+   "score": 1596,
+   "pr": {
+    "Vea": [
+     4690.0,
+     "https://www.vea.com.ar/endulzante-clasico-forte-hileret-100-sobrecitos/p"
+    ],
+    "Jumbo": [
+     2375.0,
+     "https://www.jumbo.com.ar/endulzante-clasico-forte-hileret-100-sobrecitos/p"
+    ],
+    "Carrefour": [
+     4590.0,
+     "https://www.carrefour.com.ar/edulcorante-sobres-c-sacarina-1a10-hileret-x-100-uni/p"
+    ],
+    "Comodín": [
+     3488.19,
+     "https://www.comodinencasa.com.ar/endulzante-hileret-clasico-forte-100-sob/p"
+    ],
+    "ChangoMás": [
+     5299.0,
+     "https://www.masonline.com.ar/edulcorante-hileret-clasico-forte-100-sobres-2/p"
     ]
    }
   },
@@ -94,40 +1452,369 @@
      3720.0,
      "https://www.jumbo.com.ar/nuggets-sadia-de-pollo-crocante-x300g/p"
     ],
-    "Carrefour": [
-     6200.0,
-     "https://www.carrefour.com.ar/nuggets-de-pollo-sadia-crocantes-300-g-696446/p"
-    ],
     "ChangoMás": [
      6189.0,
      "https://www.masonline.com.ar/nuggets-de-pollo-sadia-congelada-crocrante-300-gr-2/p"
+    ],
+    "Carrefour": [
+     6200.0,
+     "https://www.carrefour.com.ar/nuggets-de-pollo-sadia-crocantes-300-g-696446/p"
     ]
    }
   },
   {
-   "n": "Cerveza blanca Salta Cautiva 473 ml",
-   "m": "Salta",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/794079/7793147572327_01.jpg?v=639046444550730000",
-   "cadena": "ChangoMás",
-   "precio": 1979.4,
-   "link": "https://www.masonline.com.ar/cerveza-rubia-lata-cautiva-salta-473-cc-2/p",
-   "referencia": 3299.0,
-   "precio_2da": 3290.0,
+   "n": "Cepillo dental Oral-B complete 1 uni",
+   "m": "Oral B",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/308287/3014260802189_01.jpg?v=638143365227270000",
+   "cadena": "Carrefour",
+   "precio": 3120.0,
+   "link": "https://www.carrefour.com.ar/cepillo-dental-oral-b-complete-1-uni-458738/p",
+   "referencia": 5200.0,
+   "precio_2da": 5190.0,
    "baja_pct": 40.0,
-   "brecha_pct": 39.8,
-   "score": 1593,
+   "brecha_pct": 39.9,
+   "score": 1595,
    "pr": {
     "Carrefour": [
-     3300.0,
-     "https://www.carrefour.com.ar/cerveza-blanca-salta-cautiva-473-ml-682996/p"
+     3120.0,
+     "https://www.carrefour.com.ar/cepillo-dental-oral-b-complete-1-uni-458738/p"
     ],
     "Vea": [
-     3290.0,
-     "https://www.vea.com.ar/cerveza-salta-cautiva-rubia-473-ml/p"
+     5190.0,
+     "https://www.vea.com.ar/cepillo-oral-b-complete-x1/p"
     ],
     "ChangoMás": [
-     1979.4,
-     "https://www.masonline.com.ar/cerveza-rubia-lata-cautiva-salta-473-cc-2/p"
+     5199.0,
+     "https://www.masonline.com.ar/cepillo-dental-complete-40-medio-oral-b-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Nescao cacao en polvo 150 grs",
+   "m": "Nescao",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/945087/8445290274243_E01.jpg?v=639269804983800000",
+   "cadena": "Carrefour",
+   "precio": 1560.0,
+   "link": "https://www.carrefour.com.ar/nescao-cacao-en-polvo-150-grs-704103/p",
+   "referencia": 2600.0,
+   "precio_2da": 2590.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 39.8,
+   "score": 1591,
+   "pr": {
+    "Carrefour": [
+     1560.0,
+     "https://www.carrefour.com.ar/nescao-cacao-en-polvo-150-grs-704103/p"
+    ],
+    "Vea": [
+     2590.0,
+     "https://www.vea.com.ar/polvo-chocolatado-150-grs-nescao/p"
+    ],
+    "Jumbo": [
+     2700.0,
+     "https://www.jumbo.com.ar/polvo-chocolatado-150-grs-nescao/p"
+    ],
+    "ChangoMás": [
+     2679.0,
+     "https://www.masonline.com.ar/nescao-150-gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Protectores diarios Kotex esencial 60 uni",
+   "m": "Kotex",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/999768/7794626014963_02.jpg?v=639312250315130000",
+   "cadena": "Carrefour",
+   "precio": 5135.0,
+   "link": "https://www.carrefour.com.ar/protectores-diarios-kotex-esencial-60-uni-741391/p",
+   "referencia": 7900.0,
+   "precio_2da": 9369.0,
+   "baja_pct": 35.0,
+   "brecha_pct": 45.2,
+   "score": 1582,
+   "pr": {
+    "Carrefour": [
+     5135.0,
+     "https://www.carrefour.com.ar/protectores-diarios-kotex-esencial-60-uni-741391/p"
+    ],
+    "Jumbo": [
+     10250.0,
+     "https://www.jumbo.com.ar/protector-diario-kotex-esencial-x60/p"
+    ],
+    "ChangoMás": [
+     9369.0,
+     "https://www.masonline.com.ar/protectores-diarios-kotex-esencial-60u-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante Stevia x 50 Un 40 Grs Hileret",
+   "m": "HILERET",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/819119/Endulzante-Hileret-Stevia-50-Sobrecitos-1-40429.jpg?v=638489001799670000",
+   "cadena": "Jumbo",
+   "precio": 1725.0,
+   "link": "https://www.jumbo.com.ar/endulzante-hileret-stevia-50-sobrecitos/p",
+   "referencia": 3450.0,
+   "precio_2da": 2509.59,
+   "baja_pct": 50.0,
+   "brecha_pct": 31.3,
+   "score": 1563,
+   "pr": {
+    "Vea": [
+     3390.0,
+     "https://www.vea.com.ar/endulzante-hileret-stevia-50-sobrecitos/p"
+    ],
+    "Jumbo": [
+     1725.0,
+     "https://www.jumbo.com.ar/endulzante-hileret-stevia-50-sobrecitos/p"
+    ],
+    "Carrefour": [
+     3419.0,
+     "https://www.carrefour.com.ar/edulcorante-en-sobres-hileret-con-stevia-50-u/p"
+    ],
+    "Comodín": [
+     2509.59,
+     "https://www.comodinencasa.com.ar/endulzante-hileret-stevia-50-sobres/p"
+    ],
+    "ChangoMás": [
+     3409.0,
+     "https://www.masonline.com.ar/endulzante-stevia-hileret-x-50-sobrecitos-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Edulcorante Stevia x 100 Un 80 Grs Hileret",
+   "m": "HILERET",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/819120/Endulzante-Stevia-Hileret-100-Sobrecitos-1-40816.jpg?v=638489001803370000",
+   "cadena": "Jumbo",
+   "precio": 3000.0,
+   "link": "https://www.jumbo.com.ar/endulzante-stevia-hileret-100-sobrecitos-2/p",
+   "referencia": 6000.0,
+   "precio_2da": 4354.49,
+   "baja_pct": 50.0,
+   "brecha_pct": 31.1,
+   "score": 1555,
+   "pr": {
+    "Vea": [
+     5990.0,
+     "https://www.vea.com.ar/endulzante-stevia-hileret-100-sobrecitos-2/p"
+    ],
+    "Jumbo": [
+     3000.0,
+     "https://www.jumbo.com.ar/endulzante-stevia-hileret-100-sobrecitos-2/p"
+    ],
+    "Carrefour": [
+     5890.0,
+     "https://www.carrefour.com.ar/edulcorante-en-sobres-hileret-con-stevia-100-u/p"
+    ],
+    "Comodín": [
+     4354.49,
+     "https://www.comodinencasa.com.ar/endulzante-hileret-stevia-100-sobres/p"
+    ],
+    "ChangoMás": [
+     5879.0,
+     "https://www.masonline.com.ar/endulzante-stevia-hileret-x-100-sobrecitos-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Máquina de afeitar Gillette Prestobarba3 carbono 4 uni",
+   "m": "Gillette",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/1004127/7500435245838_02.jpg?v=639316648940600000",
+   "cadena": "Carrefour",
+   "precio": 8645.0,
+   "link": "https://www.carrefour.com.ar/maquina-de-afeitar-gillette-prestobarba3-carbono-4-uni-759202/p",
+   "referencia": 13300.0,
+   "precio_2da": 15529.0,
+   "baja_pct": 35.0,
+   "brecha_pct": 44.3,
+   "score": 1552,
+   "pr": {
+    "Carrefour": [
+     8645.0,
+     "https://www.carrefour.com.ar/maquina-de-afeitar-gillette-prestobarba3-carbono-4-uni-759202/p"
+    ],
+    "Vea": [
+     16490.0,
+     "https://www.vea.com.ar/maquina-desechable-gillette-prestobarba3-carbono-4u/p"
+    ],
+    "Jumbo": [
+     16950.0,
+     "https://www.jumbo.com.ar/maquina-desechable-gillette-prestobarba3-carbono-4u/p"
+    ],
+    "Comodín": [
+     18205.19,
+     "https://www.comodinencasa.com.ar/maquina-de-afeitar-prestobarba3-carb-4un/p"
+    ],
+    "ChangoMás": [
+     15529.0,
+     "https://www.masonline.com.ar/maquinas-de-afeitar-gillette-derma-proteccion-4-un-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Galletitas Rumba 330g",
+   "m": "RUMBA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/894408/Galletitas-Rumba-330g-1-1014443.jpg?v=639023602618900000",
+   "cadena": "ChangoMás",
+   "precio": 2869.0,
+   "link": "https://www.masonline.com.ar/rumba-3x110g-2/p",
+   "referencia": 5029.0,
+   "precio_2da": 4490.0,
+   "baja_pct": 43.0,
+   "brecha_pct": 36.1,
+   "score": 1551,
+   "pr": {
+    "Vea": [
+     4490.0,
+     "https://www.vea.com.ar/galletitas-rumba-330g/p"
+    ],
+    "Jumbo": [
+     4850.0,
+     "https://www.jumbo.com.ar/galletitas-rumba-330g/p"
+    ],
+    "ChangoMás": [
+     2869.0,
+     "https://www.masonline.com.ar/rumba-3x110g-2/p"
+    ],
+    "Carrefour": [
+     4490.0,
+     "https://www.carrefour.com.ar/galletitas-chocolate-rellena-de-vainilla-rumba-x3-330-grs-739662/p"
+    ]
+   }
+  },
+  {
+   "n": "Nescafé Dolce Gusto Café con Leche Descremada 10 uni",
+   "m": "Dolce Gusto",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/887940/7891000421369_01.jpg?v=639162581953930000",
+   "cadena": "Carrefour",
+   "precio": 9519.95,
+   "link": "https://www.carrefour.com.ar/nescafe-dolca-gusto-cafe-con-leche-descremada-10-uni-759433/p",
+   "referencia": 17309.0,
+   "precio_2da": 14495.59,
+   "baja_pct": 45.0,
+   "brecha_pct": 34.3,
+   "score": 1545,
+   "pr": {
+    "Carrefour": [
+     9519.95,
+     "https://www.carrefour.com.ar/nescafe-dolca-gusto-cafe-con-leche-descremada-10-uni-759433/p"
+    ],
+    "ChangoMás": [
+     17309.0,
+     "https://www.masonline.com.ar/capsulas-de-cafe-nescafe-dolce-gusto-con-leche-descremada-10-u/p"
+    ],
+    "Comodín": [
+     14495.59,
+     "https://www.comodinencasa.com.ar/capsulas-dolce-gusto-au-lait-skmd-10un/p"
+    ]
+   }
+  },
+  {
+   "n": "Pasta dental Colgate triple beneficio 90 g.",
+   "m": "Colgate",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/542860/7509546686523_01.jpg?v=639126409176930000",
+   "cadena": "Carrefour",
+   "precio": 2535.0,
+   "link": "https://www.carrefour.com.ar/pasta-dental-colgate-triple-beneficio-90-g-718627/p",
+   "referencia": 3900.0,
+   "precio_2da": 4518.79,
+   "baja_pct": 35.0,
+   "brecha_pct": 43.9,
+   "score": 1537,
+   "pr": {
+    "Carrefour": [
+     2535.0,
+     "https://www.carrefour.com.ar/pasta-dental-colgate-triple-beneficio-90-g-718627/p"
+    ],
+    "Jumbo": [
+     4800.0,
+     "https://www.jumbo.com.ar/pasta-dental-triple-accion-90-grs-colgate/p"
+    ],
+    "Comodín": [
+     4518.79,
+     "https://www.comodinencasa.com.ar/crema-dental-colgate-ta-triple-prot-90gr/p"
+    ]
+   }
+  },
+  {
+   "n": "Chocolate Cofler Air 27 g.",
+   "m": "Cofler",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/914602/7790580103361_02.jpg?v=639222478437270000",
+   "cadena": "Jumbo",
+   "precio": 1680.0,
+   "link": "https://www.jumbo.com.ar/chocolate-aireado-cofler-27-gr-2/p",
+   "referencia": 2800.0,
+   "precio_2da": 2719.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 38.2,
+   "score": 1529,
+   "pr": {
+    "Carrefour": [
+     2719.0,
+     "https://www.carrefour.com.ar/chocolate-cofler-air-27-g/p"
+    ],
+    "Jumbo": [
+     1680.0,
+     "https://www.jumbo.com.ar/chocolate-aireado-cofler-27-gr-2/p"
+    ],
+    "ChangoMás": [
+     2829.0,
+     "https://www.masonline.com.ar/chocolate-con-leche-aireado-cofler-27g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Bastones de Pollo Sabor Crocantes 300 Grs Sadia",
+   "m": "SADIA",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/844413/Crunchy-Chicken-Sadia-Golden-X-300-Gr-Crunchy-Chicken-Golden-X-300-Gr-Sadia-1-1029170.jpg?v=638663529829970000",
+   "cadena": "Jumbo",
+   "precio": 4440.0,
+   "link": "https://www.jumbo.com.ar/crunchy-chicken-golden-x-300-gr-sadia/p",
+   "referencia": 7400.0,
+   "precio_2da": 7163.59,
+   "baja_pct": 40.0,
+   "brecha_pct": 38.0,
+   "score": 1521,
+   "pr": {
+    "Jumbo": [
+     4440.0,
+     "https://www.jumbo.com.ar/crunchy-chicken-golden-x-300-gr-sadia/p"
+    ],
+    "Comodín": [
+     7163.59,
+     "https://www.comodinencasa.com.ar/bocadito-pollo-sadia-crunchy-chick-300gr/p"
+    ],
+    "ChangoMás": [
+     7349.0,
+     "https://www.masonline.com.ar/pechugas-de-pollo-sadia-golden-rebozadas-300-g/p"
+    ]
+   }
+  },
+  {
+   "n": "Chocolate Sabor Mixto Aireado 100 Grs Cofler",
+   "m": "COFLER",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/937311/11810303012.jpg?v=639288827314970000",
+   "cadena": "Vea",
+   "precio": 5694.0,
+   "link": "https://www.vea.com.ar/chocolate-cofler-aireado-mixto-100-gr/p",
+   "referencia": 9490.0,
+   "precio_2da": 9171.5,
+   "baja_pct": 40.0,
+   "brecha_pct": 37.9,
+   "score": 1517,
+   "pr": {
+    "Vea": [
+     5694.0,
+     "https://www.vea.com.ar/chocolate-cofler-aireado-mixto-100-gr/p"
+    ],
+    "Comodín": [
+     9171.5,
+     "https://www.comodinencasa.com.ar/chocolate-cofler-x-100-gr-2/p"
+    ],
+    "Carrefour": [
+     9490.0,
+     "https://www.carrefour.com.ar/tableta-chocolate-mixto-aireado-cofler-flow-100-g-31078/p"
     ]
    }
   },
@@ -159,29 +1846,56 @@
    }
   },
   {
-   "n": "Mascarilla Elvive Rt5 Keratin 300 Gr",
-   "m": "ELVIVE",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/792662/Mascarilla-Elvive-Repara-Total-300ml-1-994976.jpg?v=638297949751970000",
+   "n": "Crema corporal Cicatricure antiestrias 400 ml",
+   "m": "Cicatricure",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/901166/7798140254423_02.jpg?v=639195460286300000",
    "cadena": "Carrefour",
-   "precio": 7481.4,
-   "link": "https://www.carrefour.com.ar/mascarilla-elvive-rt5-keratin-300-grs-726156/p",
-   "referencia": 12469.0,
-   "precio_2da": 11989.0,
+   "precio": 8633.4,
+   "link": "https://www.carrefour.com.ar/crema-corporal-cicatricure-antiestrias-400-ml-674071/p",
+   "referencia": 14389.0,
+   "precio_2da": 13839.0,
    "baja_pct": 40.0,
    "brecha_pct": 37.6,
-   "score": 1504,
+   "score": 1505,
    "pr": {
-    "Jumbo": [
-     13550.0,
-     "https://www.jumbo.com.ar/mascarilla-elvive-rt5-keratin-300-gr/p"
-    ],
     "Carrefour": [
-     7481.4,
-     "https://www.carrefour.com.ar/mascarilla-elvive-rt5-keratin-300-grs-726156/p"
+     8633.4,
+     "https://www.carrefour.com.ar/crema-corporal-cicatricure-antiestrias-400-ml-674071/p"
+    ],
+    "Comodín": [
+     15623.99,
+     "https://www.comodinencasa.com.ar/crema-cicatricure-hidr-int-antiest-400ml/p"
     ],
     "ChangoMás": [
-     11989.0,
-     "https://www.masonline.com.ar/tratamiento-capilar-elvive-reparacion-total-5-300ml-2/p"
+     13839.0,
+     "https://www.masonline.com.ar/crema-corporal-cicatricure-antiestrias-400-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Crema corporal Cicatricure Hidratación intensiva 400 ml",
+   "m": "Cicatricure",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/901170/7798420160611_02.jpg?v=639195462111570000",
+   "cadena": "Carrefour",
+   "precio": 8633.4,
+   "link": "https://www.carrefour.com.ar/crema-corporal-cicatricure-hidratacion-intensiva-400-ml-769013/p",
+   "referencia": 14389.0,
+   "precio_2da": 13839.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 37.6,
+   "score": 1505,
+   "pr": {
+    "Carrefour": [
+     8633.4,
+     "https://www.carrefour.com.ar/crema-corporal-cicatricure-hidratacion-intensiva-400-ml-769013/p"
+    ],
+    "ChangoMás": [
+     13839.0,
+     "https://www.masonline.com.ar/crema-corporal-cicatricure-hidratacion-y-nutricion-400-ml/p"
+    ],
+    "Comodín": [
+     15623.99,
+     "https://www.comodinencasa.com.ar/crema-cicatricure-nutri-acido-hial-400ml/p"
     ]
    }
   }
