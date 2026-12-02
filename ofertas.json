@@ -1,6 +1,6 @@
 {
- "fecha": "2026-11-30",
- "actualizado": "2026-11-30 16:50",
+ "fecha": "2026-12-01",
+ "actualizado": "2026-12-01 15:37",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -9,7 +9,6 @@
   "ventana_dias": 7
  },
  "dias_historia": [
-  "2026-11-20",
   "2026-11-21",
   "2026-11-22",
   "2026-11-23",
@@ -19,37 +18,11 @@
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
- "total": 13,
+ "total": 6,
  "ofertas": [
-  {
-   "n": "Jugo en Polvo Clight Pera 7grs",
-   "m": "Clight",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/814699/7622201703202_E01.jpg?v=639082501012000000",
-   "cadena": "Carrefour",
-   "precio": 280.0,
-   "link": "https://www.carrefour.com.ar/jugo-en-polvo-clight-pera-7-grs-711441/p",
-   "referencia": 560.0,
-   "precio_2da": 549.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 49.0,
-   "score": 2450,
-   "pr": {
-    "Carrefour": [
-     280.0,
-     "https://www.carrefour.com.ar/jugo-en-polvo-clight-pera-7-grs-711441/p"
-    ],
-    "Jumbo": [
-     552.0,
-     "https://www.jumbo.com.ar/jugo-en-polvo-pera-7-grs-clight/p"
-    ],
-    "ChangoMás": [
-     549.0,
-     "https://www.masonline.com.ar/jugo-en-polvo-clight-sabor-pera-7g-2/p"
-    ]
-   }
-  },
   {
    "n": "Jabón Líquido Corporal Nutri-milk 250 Ml Palmolive",
    "m": "PALMOLIVE",
@@ -67,226 +40,13 @@
      2375.0,
      "https://www.jumbo.com.ar/jabon-liquido-corporal-palmolive-nutri-milk-humectacion-prolongada-250-ml/p"
     ],
-    "ChangoMás": [
-     4789.0,
-     "https://www.masonline.com.ar/jabon-liquido-palmolive-nutri-milk-250-ml/p"
-    ],
     "Carrefour": [
      4600.0,
      "https://www.carrefour.com.ar/jabon-liquido-palmolive-nutri-milk-250-ml-384469/p"
-    ]
-   }
-  },
-  {
-   "n": "Pasta Dental Colgate Triple Beneficio Blanqueador 140 Gr",
-   "m": "COLGATE",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/840603/Pasta-Dental-Triple-Beneficio-Blanqueador-140-G-1-956849.jpg?v=638651434655100000",
-   "cadena": "Comodín",
-   "precio": 4299.0,
-   "link": "https://www.comodinencasa.com.ar/crema-dental-colgate-ta-extra-white-140g/p",
-   "referencia": 7746.99,
-   "precio_2da": 7500.0,
-   "baja_pct": 44.5,
-   "brecha_pct": 42.7,
-   "score": 1900,
-   "pr": {
-    "Jumbo": [
-     7500.0,
-     "https://www.jumbo.com.ar/pasta-dental-colgate-triple-beneficio-blanqueador-140-gr-2/p"
     ],
     "ChangoMás": [
-     8069.0,
-     "https://www.masonline.com.ar/pasta-dental-colgate-triple-beneficio-blanqueador-140g-2/p"
-    ],
-    "Comodín": [
-     4299.0,
-     "https://www.comodinencasa.com.ar/crema-dental-colgate-ta-extra-white-140g/p"
-    ]
-   }
-  },
-  {
-   "n": "Jugo en polvo Tang naranja mango 15 g",
-   "m": "Tang",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/814740/7622201735371_E01.jpg?v=639082503492530000",
-   "cadena": "Carrefour",
-   "precio": 265.0,
-   "link": "https://www.carrefour.com.ar/jugo-en-polvo-tang-naranja-mango-15-g-711781/p",
-   "referencia": 599.0,
-   "precio_2da": 399.0,
-   "baja_pct": 55.8,
-   "brecha_pct": 33.6,
-   "score": 1873,
-   "pr": {
-    "Carrefour": [
-     265.0,
-     "https://www.carrefour.com.ar/jugo-en-polvo-tang-naranja-mango-15-g-711781/p"
-    ],
-    "Jumbo": [
-     536.0,
-     "https://www.jumbo.com.ar/jugo-en-polvo-tang-naranja-mango-15gr-2/p"
-    ],
-    "Comodín": [
-     399.0,
-     "https://www.comodinencasa.com.ar/jugo-tang-supvit-naranja-mango-x-18-gr/p"
-    ]
-   }
-  },
-  {
-   "n": "Suavizante Para La Ropa Mistico 450 Ml Downy",
-   "m": "DOWNY",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/835409/Suavizante-Para-La-Ropa-Downy-Mistico-450ml-1-1024717.jpg?v=638623679383570000",
-   "cadena": "Comodín",
-   "precio": 5060.24,
-   "link": "https://www.comodinencasa.com.ar/suavizante-downy-mistico-450ml/p",
-   "referencia": 8096.39,
-   "precio_2da": 10099.0,
-   "baja_pct": 37.5,
-   "brecha_pct": 49.9,
-   "score": 1871,
-   "pr": {
-    "Vea": [
-     10390.0,
-     "https://www.vea.com.ar/suavizante-para-la-ropa-mistico-450-ml-downy/p"
-    ],
-    "Jumbo": [
-     10650.0,
-     "https://www.jumbo.com.ar/suavizante-para-la-ropa-mistico-450-ml-downy/p"
-    ],
-    "Comodín": [
-     5060.24,
-     "https://www.comodinencasa.com.ar/suavizante-downy-mistico-450ml/p"
-    ],
-    "ChangoMás": [
-     10279.0,
-     "https://www.masonline.com.ar/suavizante-concentrado-downy-mistico-450ml/p"
-    ],
-    "Carrefour": [
-     10099.0,
-     "https://www.carrefour.com.ar/suavizante-downy-mistico-rinde-1-8l-perfume-sofisticado-frutal-450-ml-748593/p"
-    ]
-   }
-  },
-  {
-   "n": "Desodorante Antitranspirante Dove Men Prot Total 250ml",
-   "m": "DOVE",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/902481/Desodorante-Antitranspirante-Dove-Men-Prot-Total-250ml-1-1056248.jpg?v=639100594463170000",
-   "cadena": "Jumbo",
-   "precio": 4374.0,
-   "link": "https://www.jumbo.com.ar/desodorante-antitranspirante-dove-men-prot-total-250ml-5/p",
-   "referencia": 7290.0,
-   "precio_2da": 8049.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 45.7,
-   "score": 1826,
-   "pr": {
-    "Vea": [
-     8590.0,
-     "https://www.vea.com.ar/desodorante-antitranspirante-dove-men-prot-total-250ml-5/p"
-    ],
-    "Jumbo": [
-     4374.0,
-     "https://www.jumbo.com.ar/desodorante-antitranspirante-dove-men-prot-total-250ml-5/p"
-    ],
-    "Carrefour": [
-     8049.0,
-     "https://www.carrefour.com.ar/antitranspirante-en-aerosol-dove-men-care-250-cc-724418/p"
-    ],
-    "Comodín": [
-     8361.59,
-     "https://www.comodinencasa.com.ar/deo-dove-men-ap-prot-total-250ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino Tinto Cabernet Sauvignon 750 Ml Trivento",
-   "m": "TRIBU",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/780804/Vino-Tinto-Trivento-Reserva-Cabernet-Sauvignon-X-750-Cc-1-20520.jpg?v=638192649814570000",
-   "cadena": "ChangoMás",
-   "precio": 5499.0,
-   "link": "https://www.masonline.com.ar/vino-cabernet-sauvignon-triventu-tribu-reserva-750cc-2/p",
-   "referencia": 9499.0,
-   "precio_2da": 9595.0,
-   "baja_pct": 42.1,
-   "brecha_pct": 42.7,
-   "score": 1798,
-   "pr": {
-    "Vea": [
-     9850.0,
-     "https://www.vea.com.ar/trivento-reserva-cabernet-sauvignon-x-750-cc-2/p"
-    ],
-    "ChangoMás": [
-     5499.0,
-     "https://www.masonline.com.ar/vino-cabernet-sauvignon-triventu-tribu-reserva-750cc-2/p"
-    ],
-    "Carrefour": [
-     9595.0,
-     "https://www.carrefour.com.ar/vino-tinto-trivento-cabernet-roble-750-cc-526158-526158/p"
-    ]
-   }
-  },
-  {
-   "n": "Shampoo Dove Ritual De Reparación Coco 200 Ml",
-   "m": "DOVE",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/935071/13711213001.jpg?v=639282795383930000",
-   "cadena": "Carrefour",
-   "precio": 3234.0,
-   "link": "https://www.carrefour.com.ar/shampoo-dove-humectacion-coco-y-antioxi-200-ml-718526/p",
-   "referencia": 5390.0,
-   "precio_2da": 5774.09,
-   "baja_pct": 40.0,
-   "brecha_pct": 44.0,
-   "score": 1760,
-   "pr": {
-    "Vea": [
-     6690.0,
-     "https://www.vea.com.ar/shampoo-dove-ritual-de-reparacion-coco-200-ml/p"
-    ],
-    "Jumbo": [
-     7000.0,
-     "https://www.jumbo.com.ar/shampoo-dove-ritual-de-reparacion-coco-200-ml/p"
-    ],
-    "Comodín": [
-     5774.09,
-     "https://www.comodinencasa.com.ar/shampoo-dove-ritual-de-reparac-200ml/p"
-    ],
-    "Carrefour": [
-     3234.0,
-     "https://www.carrefour.com.ar/shampoo-dove-humectacion-coco-y-antioxi-200-ml-718526/p"
-    ]
-   }
-  },
-  {
-   "n": "Antitranspirante Dove Clinical Crema 58 grs",
-   "m": "Dove",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/923904/75079437_01.jpg?v=639240409951200000",
-   "cadena": "Comodín",
-   "precio": 6226.99,
-   "link": "https://www.comodinencasa.com.ar/deo-dove-clinical-w-soft-solid-crema-58g/p",
-   "referencia": 12453.99,
-   "precio_2da": 9450.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 34.1,
-   "score": 1705,
-   "pr": {
-    "Carrefour": [
-     9450.0,
-     "https://www.carrefour.com.ar/antitranspirante-dove-clinical-crema-58-grs-763468/p"
-    ],
-    "Vea": [
-     16690.0,
-     "https://www.vea.com.ar/antitranspirante-en-crema-clinical-58-grs-dove/p"
-    ],
-    "Jumbo": [
-     12150.0,
-     "https://www.jumbo.com.ar/antitranspirante-en-crema-clinical-58-grs-dove/p"
-    ],
-    "Comodín": [
-     6226.99,
-     "https://www.comodinencasa.com.ar/deo-dove-clinical-w-soft-solid-crema-58g/p"
-    ],
-    "ChangoMás": [
-     20169.0,
-     "https://www.masonline.com.ar/desodorante-dove-clinical-58-g/p"
+     4789.0,
+     "https://www.masonline.com.ar/jabon-liquido-palmolive-nutri-milk-250-ml/p"
     ]
    }
   },
@@ -334,67 +94,94 @@
      3720.0,
      "https://www.jumbo.com.ar/nuggets-sadia-de-pollo-crocante-x300g/p"
     ],
-    "ChangoMás": [
-     6189.0,
-     "https://www.masonline.com.ar/nuggets-de-pollo-sadia-congelada-crocrante-300-gr-2/p"
-    ],
     "Carrefour": [
      6200.0,
      "https://www.carrefour.com.ar/nuggets-de-pollo-sadia-crocantes-300-g-696446/p"
-    ]
-   }
-  },
-  {
-   "n": "Yerba mate CBSé con hierbas serranas 550 grs",
-   "m": "CBSé",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/871589/7790710334818_02.jpg?v=639141067566500000",
-   "cadena": "Vea",
-   "precio": 1423.5,
-   "link": "https://www.vea.com.ar/yerba-cbse-hierbas-serranas-550gr/p",
-   "referencia": 2190.0,
-   "precio_2da": 2550.0,
-   "baja_pct": 35.0,
-   "brecha_pct": 44.2,
-   "score": 1546,
-   "pr": {
-    "Carrefour": [
-     2590.0,
-     "https://www.carrefour.com.ar/yerba-mate-cbse-con-hierbas-serranas-550-grs-778796/p"
-    ],
-    "Vea": [
-     1423.5,
-     "https://www.vea.com.ar/yerba-cbse-hierbas-serranas-550gr/p"
-    ],
-    "Jumbo": [
-     2550.0,
-     "https://www.jumbo.com.ar/yerba-cbse-hierbas-serranas-550gr/p"
-    ]
-   }
-  },
-  {
-   "n": "Desodorante Antitranspirante Xtracool 150 Ml Rexona",
-   "m": "REXONA",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/903388/7791293022581.jpg?v=639106649229970000",
-   "cadena": "Jumbo",
-   "precio": 3240.0,
-   "link": "https://www.jumbo.com.ar/desodorante-antitranspirante-rexona-xtracool-en-aerosol-150-ml-2/p",
-   "referencia": 5400.0,
-   "precio_2da": 5190.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 37.6,
-   "score": 1503,
-   "pr": {
-    "Vea": [
-     5190.0,
-     "https://www.vea.com.ar/desodorante-antitranspirante-rexona-xtracool-en-aerosol-150-ml-2/p"
-    ],
-    "Jumbo": [
-     3240.0,
-     "https://www.jumbo.com.ar/desodorante-antitranspirante-rexona-xtracool-en-aerosol-150-ml-2/p"
     ],
     "ChangoMás": [
-     5339.0,
-     "https://www.masonline.com.ar/desodorante-antit-en-aerosol-rexona-xtracool-150-ml-2/p"
+     6189.0,
+     "https://www.masonline.com.ar/nuggets-de-pollo-sadia-congelada-crocrante-300-gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Cerveza blanca Salta Cautiva 473 ml",
+   "m": "Salta",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/794079/7793147572327_01.jpg?v=639046444550730000",
+   "cadena": "ChangoMás",
+   "precio": 1979.4,
+   "link": "https://www.masonline.com.ar/cerveza-rubia-lata-cautiva-salta-473-cc-2/p",
+   "referencia": 3299.0,
+   "precio_2da": 3290.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 39.8,
+   "score": 1593,
+   "pr": {
+    "Carrefour": [
+     3300.0,
+     "https://www.carrefour.com.ar/cerveza-blanca-salta-cautiva-473-ml-682996/p"
+    ],
+    "Vea": [
+     3290.0,
+     "https://www.vea.com.ar/cerveza-salta-cautiva-rubia-473-ml/p"
+    ],
+    "ChangoMás": [
+     1979.4,
+     "https://www.masonline.com.ar/cerveza-rubia-lata-cautiva-salta-473-cc-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Chocolate Milka Oreo bis oblea 105,6 g.",
+   "m": "Milka",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/914696/7622210719829_E01.jpg?v=639222505765800000",
+   "cadena": "Jumbo",
+   "precio": 3360.0,
+   "link": "https://www.jumbo.com.ar/chocolate-milka-oreo-bis-oblea-105-6-gr-3/p",
+   "referencia": 5600.0,
+   "precio_2da": 5389.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 37.7,
+   "score": 1506,
+   "pr": {
+    "Carrefour": [
+     5389.0,
+     "https://www.carrefour.com.ar/chocolate-milka-oreo-bis-oblea-1056-g-650253/p"
+    ],
+    "Jumbo": [
+     3360.0,
+     "https://www.jumbo.com.ar/chocolate-milka-oreo-bis-oblea-105-6-gr-3/p"
+    ],
+    "ChangoMás": [
+     5389.0,
+     "https://www.masonline.com.ar/oblea-milka-bis-oreo-x-105-6-gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Mascarilla Elvive Rt5 Keratin 300 Gr",
+   "m": "ELVIVE",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/792662/Mascarilla-Elvive-Repara-Total-300ml-1-994976.jpg?v=638297949751970000",
+   "cadena": "Carrefour",
+   "precio": 7481.4,
+   "link": "https://www.carrefour.com.ar/mascarilla-elvive-rt5-keratin-300-grs-726156/p",
+   "referencia": 12469.0,
+   "precio_2da": 11989.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 37.6,
+   "score": 1504,
+   "pr": {
+    "Jumbo": [
+     13550.0,
+     "https://www.jumbo.com.ar/mascarilla-elvive-rt5-keratin-300-gr/p"
+    ],
+    "Carrefour": [
+     7481.4,
+     "https://www.carrefour.com.ar/mascarilla-elvive-rt5-keratin-300-grs-726156/p"
+    ],
+    "ChangoMás": [
+     11989.0,
+     "https://www.masonline.com.ar/tratamiento-capilar-elvive-reparacion-total-5-300ml-2/p"
     ]
    }
   }
