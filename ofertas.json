@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-08",
- "actualizado": "2026-12-08 23:58",
+ "fecha": "2026-12-09",
+ "actualizado": "2026-12-09 18:49",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -9,7 +9,6 @@
   "ventana_dias": 7
  },
  "dias_historia": [
-  "2026-11-28",
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
@@ -19,9 +18,10 @@
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
- "total": 22,
+ "total": 14,
  "ofertas": [
   {
    "n": "Poroto La Española Alubia 500 Gr",
@@ -51,149 +51,29 @@
    }
   },
   {
-   "n": "Vino Piatelli Malbec 750cc",
-   "m": "PIATELLI",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/612053/Vino-Tinto-Piatelli-Malbec-750-Cc-1-4444.jpg?v=637397106152200000",
-   "cadena": "ChangoMás",
-   "precio": 9149.5,
-   "link": "https://www.masonline.com.ar/vino-tinto-piattelli-reserve-malbec-750-ml/p",
-   "referencia": 18299.0,
-   "precio_2da": 18479.0,
+   "n": "Vino Blanco Sauvignon Blanc 750 Cc Benjamin",
+   "m": "BENJAMIN",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/801524/Vino-Benjamin-Sauvignon-Blanc-750cc-1-997290.jpg?v=638370526072270000",
+   "cadena": "Jumbo",
+   "precio": 3475.0,
+   "link": "https://www.jumbo.com.ar/vino-benjamin-sauvignon-blanc-750cc/p",
+   "referencia": 6950,
+   "precio_2da": 6690.0,
    "baja_pct": 50.0,
-   "brecha_pct": 50.5,
-   "score": 2524,
+   "brecha_pct": 48.1,
+   "score": 2403,
    "pr": {
-    "Jumbo": [
-     18600.0,
-     "https://www.jumbo.com.ar/vino-piatelli-malbec-750cc/p"
-    ],
-    "Carrefour": [
-     18479.0,
-     "https://www.carrefour.com.ar/vino-tinto-malbec-piatelli-reserva-mendoza-750-ml-761548/p"
-    ],
-    "ChangoMás": [
-     9149.5,
-     "https://www.masonline.com.ar/vino-tinto-piattelli-reserve-malbec-750-ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino Malbec 0% Alcohol 750 Ml Nieto Senetiner",
-   "m": "NIETO & SENETINER",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/924248/Vino-Senetiner-0malbec-pinot-Noir-750ml-Nieto-2-1062028.jpg?v=639286448128530000",
-   "cadena": "ChangoMás",
-   "precio": 5699.5,
-   "link": "https://www.masonline.com.ar/vino-tinto-nieto-senetiner-0-blend-malbec-pinot-noir-750ml/p",
-   "referencia": 11399.0,
-   "precio_2da": 11500.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 50.4,
-   "score": 2522,
-   "pr": {
-    "Jumbo": [
-     12010.49,
-     "https://www.jumbo.com.ar/vino-malbec-0-alcohol-750-ml-nieto-senetiner/p"
-    ],
-    "Comodín": [
-     13672.19,
-     "https://www.comodinencasa.com.ar/vino-nieto-senetiner-0-alcohol-m-p-750ml/p"
-    ],
-    "Carrefour": [
-     11500.0,
-     "https://www.carrefour.com.ar/vino-tinto-sin-alcohol-nieto-senetiner-pinot-noir-750-ml-779221/p"
-    ],
-    "ChangoMás": [
-     5699.5,
-     "https://www.masonline.com.ar/vino-tinto-nieto-senetiner-0-blend-malbec-pinot-noir-750ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino Tinto Malbec 750 Cc Piatelli",
-   "m": "PIATELLI",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/612058/Vino-Tinto-Piatelli-Malbec-Salta-750-Cc-1-4470.jpg?v=637397106161730000",
-   "cadena": "ChangoMás",
-   "precio": 9149.5,
-   "link": "https://www.masonline.com.ar/vino-tinto-piattelli-reserve-malbec-750-ml-2/p",
-   "referencia": 18299.0,
-   "precio_2da": 18300.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 50.0,
-   "score": 2500,
-   "pr": {
-    "Jumbo": [
-     18600.0,
-     "https://www.jumbo.com.ar/vino-tinto-piatelli-malbec-salta-750-cc-2/p"
-    ],
-    "ChangoMás": [
-     9149.5,
-     "https://www.masonline.com.ar/vino-tinto-piattelli-reserve-malbec-750-ml-2/p"
-    ],
-    "Carrefour": [
-     18300.0,
-     "https://www.carrefour.com.ar/vino-tinto-malbec-piatelli-reserva-cafayate-750-ml-761549/p"
-    ]
-   }
-  },
-  {
-   "n": "Aperitivo cocktail con alcohol rose Emilia en botella 750 cc.",
-   "m": "Emilia",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823259/7790070764027_02.jpg?v=639083181989670000",
-   "cadena": "ChangoMás",
-   "precio": 6000.0,
-   "link": "https://www.masonline.com.ar/cocktail-espumante-emilia-rose-a-base-de-vino-750-ml/p",
-   "referencia": 12000.0,
-   "precio_2da": 11990.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 50.0,
-   "score": 2498,
-   "pr": {
-    "Carrefour": [
-     12120.0,
-     "https://www.carrefour.com.ar/aperitivo-con-alcohol-cocktail-rose-emilia-750-ml-746900/p"
-    ],
     "Vea": [
-     11990.0,
-     "https://www.vea.com.ar/espumante-emilia-cocktail-rose-x-750-cc/p"
+     6690.0,
+     "https://www.vea.com.ar/vino-benjamin-sauvignon-blanc-750cc/p"
     ],
     "Jumbo": [
-     12450.0,
-     "https://www.jumbo.com.ar/espumante-emilia-cocktail-rose-x-750-cc/p"
+     3475.0,
+     "https://www.jumbo.com.ar/vino-benjamin-sauvignon-blanc-750cc/p"
     ],
-    "ChangoMás": [
-     6000.0,
-     "https://www.masonline.com.ar/cocktail-espumante-emilia-rose-a-base-de-vino-750-ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Aperitivo cocktail con alcohol sangria Emilia en botella 750 cc.",
-   "m": "Emilia",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823112/7790070764034_02.jpg?v=639083181896570000",
-   "cadena": "ChangoMás",
-   "precio": 6000.0,
-   "link": "https://www.masonline.com.ar/cocktail-espumante-emilia-sangria-a-base-de-vino-750-ml/p",
-   "referencia": 12000.0,
-   "precio_2da": 11990.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 50.0,
-   "score": 2498,
-   "pr": {
     "Carrefour": [
-     12120.0,
-     "https://www.carrefour.com.ar/aperitivo-con-alcohol-cocktail-rose-emilia-750-ml-746901/p"
-    ],
-    "Vea": [
-     11990.0,
-     "https://www.vea.com.ar/espumante-emilia-cocktail-sangria-x-750-cc/p"
-    ],
-    "Jumbo": [
-     12450.0,
-     "https://www.jumbo.com.ar/espumante-emilia-cocktail-sangria-x-750-cc/p"
-    ],
-    "ChangoMás": [
-     6000.0,
-     "https://www.masonline.com.ar/cocktail-espumante-emilia-sangria-a-base-de-vino-750-ml/p"
+     6700.0,
+     "https://www.carrefour.com.ar/vino-blanco-torrentes-benjamin-750-ml-722941/p"
     ]
    }
   },
@@ -221,122 +101,6 @@
     "Comodín": [
      4333.69,
      "https://www.comodinencasa.com.ar/shampoo-algabo-kids-chicle-350ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino Tinto Malbec Salentein Numina 750 ml",
-   "m": "Salentein",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/184967/7798074869311_01.jpg?v=637468593754830000",
-   "cadena": "ChangoMás",
-   "precio": 10949.5,
-   "link": "https://www.masonline.com.ar/vino-malbec-salentein-numina-750-cc-2/p",
-   "referencia": 21899.0,
-   "precio_2da": 20521.29,
-   "baja_pct": 50.0,
-   "brecha_pct": 46.6,
-   "score": 2332,
-   "pr": {
-    "Carrefour": [
-     25350.0,
-     "https://www.carrefour.com.ar/vino-tinto-malbec-salentein-numina-750-ml-553139/p"
-    ],
-    "Vea": [
-     22790.0,
-     "https://www.vea.com.ar/vino-tinto-malbec-numina-750-cc-salentein/p"
-    ],
-    "Comodín": [
-     20521.29,
-     "https://www.comodinencasa.com.ar/vino-salentein-numina-malbec-750cc/p"
-    ],
-    "ChangoMás": [
-     10949.5,
-     "https://www.masonline.com.ar/vino-malbec-salentein-numina-750-cc-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Espumante Navarro Correas Extra Brut 355 Cc",
-   "m": "NAVARRO CORREAS",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/894723/Espumante-Spark-Extra-Brut-X-355-Cc-Navarro-Correas-1-1053136.jpg?v=639027058671900000",
-   "cadena": "ChangoMás",
-   "precio": 2849.5,
-   "link": "https://www.masonline.com.ar/espumante-navarro-correas-extra-brut-355-ml/p",
-   "referencia": 5699.0,
-   "precio_2da": 5033.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 43.4,
-   "score": 2169,
-   "pr": {
-    "Vea": [
-     5033.0,
-     "https://www.vea.com.ar/espumante-spark-extra-brut-x-355-cc-navarro-correas/p"
-    ],
-    "Jumbo": [
-     5325.0,
-     "https://www.jumbo.com.ar/espumante-spark-extra-brut-x-355-cc-navarro-correas/p"
-    ],
-    "Carrefour": [
-     6110.0,
-     "https://www.carrefour.com.ar/espumante-extra-brut-navarro-correas-en-lata-355-ml-767603/p"
-    ],
-    "ChangoMás": [
-     2849.5,
-     "https://www.masonline.com.ar/espumante-navarro-correas-extra-brut-355-ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Galletitas Azucaradas Con Toque De Porteñitas X 96 Grs Traviata",
-   "m": "TRAVIATA",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/902170/Galletitas-Azucaradas-Con-Toque-De-Porte-itas-X-96-Grs-Traviata-1-1055971.jpg?v=639093586101830000",
-   "cadena": "Jumbo",
-   "precio": 600.0,
-   "link": "https://www.jumbo.com.ar/galletitas-azucaradas-con-toque-de-portenitas-x-96-grs-traviata/p",
-   "referencia": 1200.0,
-   "precio_2da": 1059.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 43.3,
-   "score": 2167,
-   "pr": {
-    "Jumbo": [
-     600.0,
-     "https://www.jumbo.com.ar/galletitas-azucaradas-con-toque-de-portenitas-x-96-grs-traviata/p"
-    ],
-    "ChangoMás": [
-     1109.0,
-     "https://www.masonline.com.ar/galletitas-traviata-portenitas-u-96-g/p"
-    ],
-    "Carrefour": [
-     1059.0,
-     "https://www.carrefour.com.ar/galletitas-azucaradas-traviata-portenitas-96-grs-776707/p"
-    ]
-   }
-  },
-  {
-   "n": "Acondicionador Tresemme brillo lamelar 250 cc.",
-   "m": "Tresemmé",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/987489/7791293049830_01.jpg?v=639301820733700000",
-   "cadena": "Jumbo",
-   "precio": 2475.0,
-   "link": "https://www.jumbo.com.ar/acondicionador-tresemme-brillo-lamelar-250-ml/p",
-   "referencia": 5362.5,
-   "precio_2da": 4080.0,
-   "baja_pct": 53.8,
-   "brecha_pct": 39.3,
-   "score": 2118,
-   "pr": {
-    "Carrefour": [
-     4080.0,
-     "https://www.carrefour.com.ar/acondicionador-tresemme-brillo-lamelar-250-cc-730376/p"
-    ],
-    "Vea": [
-     7890.0,
-     "https://www.vea.com.ar/acondicionador-tresemme-brillo-lamelar-250-ml/p"
-    ],
-    "Jumbo": [
-     2475.0,
-     "https://www.jumbo.com.ar/acondicionador-tresemme-brillo-lamelar-250-ml/p"
     ]
    }
   },
@@ -372,269 +136,261 @@
    }
   },
   {
-   "n": "Vino Malbec Rose 0% Alcohol 750 Ml Nieto Senetiner",
-   "m": "NIETO & SENETINER",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/924247/Vino-Senetiner-0malbec-Rose-750ml-Nieto-2-1062029.jpg?v=639286448566970000",
-   "cadena": "ChangoMás",
-   "precio": 7649.5,
-   "link": "https://www.masonline.com.ar/vino-rosado-nieto-senetiner-0-malbec-750ml/p",
-   "referencia": 15299.0,
-   "precio_2da": 12010.49,
-   "baja_pct": 50.0,
-   "brecha_pct": 36.3,
-   "score": 1815,
-   "pr": {
-    "Jumbo": [
-     12010.49,
-     "https://www.jumbo.com.ar/vino-malbec-rose-0-alcohol-750-ml-nieto-senetiner/p"
-    ],
-    "Carrefour": [
-     15449.0,
-     "https://www.carrefour.com.ar/vino-rose-sin-alcohol-nieto-senetiner-750-ml-779220/p"
-    ],
-    "ChangoMás": [
-     7649.5,
-     "https://www.masonline.com.ar/vino-rosado-nieto-senetiner-0-malbec-750ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Cerveza rubia Imperial 473 ml",
-   "m": "Imperial",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/191348/7793147000752_01.jpg?v=637511788499870000",
+   "n": "Shampoo Tio Nacho Vegetal 415ml",
+   "m": "Tio Nacho",
+   "i": "https://alberdisa.vteximg.com.br/arquivos/ids/183273/52587 Shampoo Tio Nacho Vegetal 415ml.jpg?v=639238664865900000",
    "cadena": "Carrefour",
-   "precio": 1950.0,
-   "link": "https://www.carrefour.com.ar/cerveza-rubia-imperial-473-ml-575972/p",
-   "referencia": 3300.0,
-   "precio_2da": 3299.0,
-   "baja_pct": 40.9,
-   "brecha_pct": 40.9,
-   "score": 1673,
-   "pr": {
-    "Carrefour": [
-     1950.0,
-     "https://www.carrefour.com.ar/cerveza-rubia-imperial-473-ml-575972/p"
-    ],
-    "Vea": [
-     3490.0,
-     "https://www.vea.com.ar/cerveza-imperial-lager-473cc/p"
-    ],
-    "Jumbo": [
-     3550.0,
-     "https://www.jumbo.com.ar/cerveza-imperial-lager-473cc/p"
-    ],
-    "ChangoMás": [
-     3299.0,
-     "https://www.masonline.com.ar/cerveza-en-lata-imperial-473-cc-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Cerveza blanca Miller Genuine Draft 473 ml",
-   "m": "Miller",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/824947/7793147573386_02.jpg?v=639084170116670000",
-   "cadena": "Carrefour",
-   "precio": 2200.0,
-   "link": "https://www.carrefour.com.ar/cerveza-blanca-miller-genuine-draft-473-ml-729215/p",
-   "referencia": 3700.0,
-   "precio_2da": 3699.0,
-   "baja_pct": 40.5,
-   "brecha_pct": 40.5,
-   "score": 1643,
-   "pr": {
-    "Carrefour": [
-     2200.0,
-     "https://www.carrefour.com.ar/cerveza-blanca-miller-genuine-draft-473-ml-729215/p"
-    ],
-    "Vea": [
-     3790.0,
-     "https://www.vea.com.ar/cerveza-miller-473-ml/p"
-    ],
-    "Jumbo": [
-     4150.0,
-     "https://www.jumbo.com.ar/cerveza-miller-473-ml/p"
-    ],
-    "ChangoMás": [
-     3699.0,
-     "https://www.masonline.com.ar/cerveza-blanca-miller-genuine-draft-473-ml-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Oral B sensitive indicator extra soft cepillos dentales 2 uni",
-   "m": "Oral B",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/365455/7500435170987_02.jpg?v=638271808994670000",
-   "cadena": "Carrefour",
-   "precio": 9120.0,
-   "link": "https://www.carrefour.com.ar/oral-b-sensitive-indicator-extra-soft-cepillos-dentales-2-uni-680399/p",
-   "referencia": 15200.0,
-   "precio_2da": 14850.0,
+   "precio": 7139.4,
+   "link": "https://www.carrefour.com.ar/shampoo-tio-nacho-keratina-vegetal-415-ml-777813/p",
+   "referencia": 11899.0,
+   "precio_2da": 12379.0,
    "baja_pct": 40.0,
-   "brecha_pct": 38.6,
-   "score": 1543,
+   "brecha_pct": 42.3,
+   "score": 1693,
    "pr": {
+    "Comodín": [
+     12856.49,
+     "https://www.comodinencasa.com.ar/shampoo-tio-nacho-vegetal-415ml/p"
+    ],
     "Carrefour": [
-     9120.0,
-     "https://www.carrefour.com.ar/oral-b-sensitive-indicator-extra-soft-cepillos-dentales-2-uni-680399/p"
+     7139.4,
+     "https://www.carrefour.com.ar/shampoo-tio-nacho-keratina-vegetal-415-ml-777813/p"
     ],
-    "Vea": [
-     15190.0,
-     "https://www.vea.com.ar/cepillo-oral-b-indicator-extra-soft-x2/p"
-    ],
+    "ChangoMás": [
+     12379.0,
+     "https://www.masonline.com.ar/shampoo-tio-nacho-reparacion-profunda-415-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Choclo La Campagnola Amarillo Entero 300gr",
+   "m": "LA CAMPAGNOLA",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/764428/Choclo-Entero-Arcor-La-Campagnola-300g-1-942643.jpg?v=638088969957400000",
+   "cadena": "Jumbo",
+   "precio": 1350.0,
+   "link": "https://www.jumbo.com.ar/choclo-la-campagnola-amarillo-entero-300gr/p",
+   "referencia": 2250.0,
+   "precio_2da": 2337.99,
+   "baja_pct": 40.0,
+   "brecha_pct": 42.3,
+   "score": 1690,
+   "pr": {
     "Jumbo": [
-     14850.0,
-     "https://www.jumbo.com.ar/cepillo-oral-b-indicator-extra-soft-x2/p"
+     1350.0,
+     "https://www.jumbo.com.ar/choclo-la-campagnola-amarillo-entero-300gr/p"
     ],
     "Comodín": [
-     17372.19,
-     "https://www.comodinencasa.com.ar/cepillo-oral-b-extra-suave-2un/p"
+     2337.99,
+     "https://www.comodinencasa.com.ar/choclo-la-campagnola-grano-amari-x-300gr/p"
+    ],
+    "Carrefour": [
+     2565.0,
+     "https://www.carrefour.com.ar/choclo-amarillo-en-granos-la-campagnola-300-grs-710570/p"
     ]
    }
   },
   {
-   "n": "Chocolate Cofler Air 27 g.",
-   "m": "Cofler",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/914602/7790580103361_02.jpg?v=639222478437270000",
-   "cadena": "Jumbo",
-   "precio": 1680.0,
-   "link": "https://www.jumbo.com.ar/chocolate-aireado-cofler-27-gr-2/p",
-   "referencia": 2800.0,
-   "precio_2da": 2719.0,
+   "n": "Shampoo Control Caspa X 415 Ml Tio Nacho",
+   "m": "Tio Nacho",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/906484/Shampoo-Control-Caspa-X-415-Ml-Tio-Nacho-1-1038091.jpg?v=639123827189700000",
+   "cadena": "Carrefour",
+   "precio": 7140.0,
+   "link": "https://www.carrefour.com.ar/shampoo-anticaspa-tio-nacho-propoleo-415-ml-761569/p",
+   "referencia": 11900.0,
+   "precio_2da": 12290.0,
    "baja_pct": 40.0,
-   "brecha_pct": 38.2,
-   "score": 1529,
+   "brecha_pct": 41.9,
+   "score": 1676,
    "pr": {
-    "Carrefour": [
-     2719.0,
-     "https://www.carrefour.com.ar/chocolate-cofler-air-27-g/p"
+    "Vea": [
+     12290.0,
+     "https://www.vea.com.ar/shampoo-control-caspa-x-415-ml-tio-nacho-2/p"
     ],
     "Jumbo": [
-     1680.0,
-     "https://www.jumbo.com.ar/chocolate-aireado-cofler-27-gr-2/p"
+     12700.0,
+     "https://www.jumbo.com.ar/shampoo-control-caspa-x-415-ml-tio-nacho-2/p"
     ],
-    "ChangoMás": [
-     2829.0,
-     "https://www.masonline.com.ar/chocolate-con-leche-aireado-cofler-27g-2/p"
+    "Carrefour": [
+     7140.0,
+     "https://www.carrefour.com.ar/shampoo-anticaspa-tio-nacho-propoleo-415-ml-761569/p"
     ]
    }
   },
   {
-   "n": "Galletitas Queso Cracker Kesitas Traviata 96 Gr",
-   "m": "TRAVIATA",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/827543/Galletitas-Queso-Cracker-Kesitas-Traviata-96-Gr-1-1019780.jpg?v=638558014930470000",
+   "n": "Bebida isotónica Gatorade Naranja 1,25 lts",
+   "m": "Gatorade",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/372563/7792170110551_E01.jpg?v=638303146069700000",
+   "cadena": "Carrefour",
+   "precio": 2400.0,
+   "link": "https://www.carrefour.com.ar/bebida-isotonica-gatorade-naranja-125-lts-449921/p",
+   "referencia": 4120.0,
+   "precio_2da": 3999.0,
+   "baja_pct": 41.7,
+   "brecha_pct": 40.0,
+   "score": 1669,
+   "pr": {
+    "Carrefour": [
+     2400.0,
+     "https://www.carrefour.com.ar/bebida-isotonica-gatorade-naranja-125-lts-449921/p"
+    ],
+    "Vea": [
+     4312.0,
+     "https://www.vea.com.ar/isotonico-gatorade-naranja-1-25lt/p"
+    ],
+    "Jumbo": [
+     4360.0,
+     "https://www.jumbo.com.ar/isotonico-gatorade-naranja-1-25lt/p"
+    ],
+    "ChangoMás": [
+     3999.0,
+     "https://www.masonline.com.ar/bebida-isotonica-naranja-gatorade-1-25-lt-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Acondicionador Engrosador Doypack 400 Ml Tio Nacho",
+   "m": "Tio Nacho",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/916169/7798140257752-1.jpg?v=639155929120730000",
+   "cadena": "Carrefour",
+   "precio": 4980.0,
+   "link": "https://www.carrefour.com.ar/acondicionador-tio-nacho-engrosador-recargable-doypack-400-ml-724443/p",
+   "referencia": 8300.0,
+   "precio_2da": 8359.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.4,
+   "score": 1617,
+   "pr": {
+    "Jumbo": [
+     8450.0,
+     "https://www.jumbo.com.ar/acondicionador-engrosador-doypack-400-ml-tio-nacho/p"
+    ],
+    "Comodín": [
+     8598.79,
+     "https://www.comodinencasa.com.ar/acondicionador-tio-nacho-engros-dp-400ml/p"
+    ],
+    "Carrefour": [
+     4980.0,
+     "https://www.carrefour.com.ar/acondicionador-tio-nacho-engrosador-recargable-doypack-400-ml-724443/p"
+    ],
+    "ChangoMás": [
+     8359.0,
+     "https://www.masonline.com.ar/acondicionador-tio-nacho-engrosador-400-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Bebida Frizzante Sabor Blue 473 Cc Frizze",
+   "m": "FRIZZE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/863164/Frizante-Frizze-Blue-473cc-1-879974.jpg?v=638798097661800000",
    "cadena": "Jumbo",
-   "precio": 525.0,
-   "link": "https://www.jumbo.com.ar/galletitas-queso-cracker-kesitas-traviata-96-gr/p",
-   "referencia": 787.5,
-   "precio_2da": 969.0,
+   "precio": 1450.0,
+   "link": "https://www.jumbo.com.ar/frizante-frizze-blue-473cc/p",
+   "referencia": 2175.0,
+   "precio_2da": 2789.0,
    "baja_pct": 33.3,
-   "brecha_pct": 45.8,
-   "score": 1527,
+   "brecha_pct": 48.0,
+   "score": 1600,
    "pr": {
     "Vea": [
-     1000.0,
-     "https://www.vea.com.ar/galletitas-queso-cracker-kesitas-traviata-96-gr/p"
+     2790.0,
+     "https://www.vea.com.ar/frizante-frizze-blue-473cc/p"
     ],
     "Jumbo": [
-     525.0,
-     "https://www.jumbo.com.ar/galletitas-queso-cracker-kesitas-traviata-96-gr/p"
+     1450.0,
+     "https://www.jumbo.com.ar/frizante-frizze-blue-473cc/p"
     ],
     "Carrefour": [
-     970.0,
-     "https://www.carrefour.com.ar/galletitas-crackers-traviata-plus-kesitas-96-g-745252/p"
-    ],
-    "Comodín": [
-     982.79,
-     "https://www.comodinencasa.com.ar/galleta-traviata-crack-kesitas-96gr/p"
-    ],
-    "ChangoMás": [
-     969.0,
-     "https://www.masonline.com.ar/galletitas-saladas-traviata-kesitas-sabor-queso-96-g-2/p"
+     2789.0,
+     "https://www.carrefour.com.ar/frizante-frizze-blue-evolution-lata-473-cc/p"
     ]
    }
   },
   {
-   "n": "Shampoo Bond Intense Repair 200 Ml Dove",
+   "n": "Shampoo Dove Oleo Nutricion 200 Ml",
    "m": "DOVE",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/935004/13710774166.jpg?v=639282790948230000",
-   "cadena": "ChangoMás",
-   "precio": 4229.4,
-   "link": "https://www.masonline.com.ar/shampoo-dove-bond-intense-repair-200ml-2/p",
-   "referencia": 7049.0,
-   "precio_2da": 6790.19,
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/919899/13711211001.jpg?v=639179987113430000",
+   "cadena": "Carrefour",
+   "precio": 3234.0,
+   "link": "https://www.carrefour.com.ar/shampoo-dove-nutricion-tri-oleos-200-ml-718524/p",
+   "referencia": 5390.0,
+   "precio_2da": 5379.0,
    "baja_pct": 40.0,
-   "brecha_pct": 37.7,
-   "score": 1509,
+   "brecha_pct": 39.9,
+   "score": 1595,
    "pr": {
-    "Jumbo": [
-     7850.0,
-     "https://www.jumbo.com.ar/shampoo-dove-bond-intense-repair-200-ml-2/p"
+    "Vea": [
+     6690.0,
+     "https://www.vea.com.ar/shampoo-dove-oleo-nutricion-200-ml/p"
     ],
     "Comodín": [
-     6790.19,
-     "https://www.comodinencasa.com.ar/shampoo-dove-bond-intense-repair-200ml/p"
-    ],
-    "ChangoMás": [
-     4229.4,
-     "https://www.masonline.com.ar/shampoo-dove-bond-intense-repair-200ml-2/p"
+     5774.09,
+     "https://www.comodinencasa.com.ar/shampoo-dove-oleo-nutricion-200ml/p"
     ],
     "Carrefour": [
-     7059.0,
-     "https://www.carrefour.com.ar/shampoo-dove-bond-repair-peptido-200-ml-743827/p"
+     3234.0,
+     "https://www.carrefour.com.ar/shampoo-dove-nutricion-tri-oleos-200-ml-718524/p"
+    ],
+    "ChangoMás": [
+     5379.0,
+     "https://www.masonline.com.ar/shampoo-dove-oleo-nutricion-200-ml-2-2/p"
     ]
    }
   },
   {
-   "n": "Vino Tinto Red Blend 750 Cc Finca Las Moras",
-   "m": "FINCA LAS MORAS",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/845683/Vino-Finca-Las-Moras-Red-Blend-750cc-1-1029239.jpg?v=638669577921930000",
-   "cadena": "ChangoMás",
-   "precio": 2639.5,
-   "link": "https://www.masonline.com.ar/vino-tinto-finca-las-moras-red-blend-750-ml-2/p",
-   "referencia": 5279.0,
-   "precio_2da": 3776.86,
-   "baja_pct": 50.0,
-   "brecha_pct": 30.1,
-   "score": 1506,
-   "pr": {
-    "Jumbo": [
-     5900.0,
-     "https://www.jumbo.com.ar/vino-finca-las-moras-red-blend-750cc/p"
-    ],
-    "Carrefour": [
-     3776.86,
-     "https://www.carrefour.com.ar/vino-tinto-finca-las-moras-red-blend-en-botella-750-cc-744462/p"
-    ],
-    "ChangoMás": [
-     2639.5,
-     "https://www.masonline.com.ar/vino-tinto-finca-las-moras-red-blend-750-ml-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Chocolate Cofler Air mixto 27 g.",
-   "m": "Cofler",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/172242/7790580103385_01.jpg?v=637468545962630000",
-   "cadena": "Jumbo",
-   "precio": 1680.0,
-   "link": "https://www.jumbo.com.ar/chocolate-aireado-cofler-27-gr/p",
-   "referencia": 2800.0,
-   "precio_2da": 2690.0,
+   "n": "Acondicionadorpantene Restauracion 700ml",
+   "m": "PANTENE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/917142/Acondicionadorpantene-Restauracion-700ml-1-1058403.jpg?v=639160222344200000",
+   "cadena": "Carrefour",
+   "precio": 10374.0,
+   "link": "https://www.carrefour.com.ar/acondicionador-pantene-restauracion-700-ml-778780/p",
+   "referencia": 17290.0,
+   "precio_2da": 16987.39,
    "baja_pct": 40.0,
-   "brecha_pct": 37.5,
-   "score": 1502,
+   "brecha_pct": 38.9,
+   "score": 1557,
    "pr": {
-    "Carrefour": [
-     2690.0,
-     "https://www.carrefour.com.ar/chocolate-cofler-air-mixto-27-g/p"
+    "Vea": [
+     18990.0,
+     "https://www.vea.com.ar/acondicionadorpantene-restauracion-700ml/p"
     ],
-    "Jumbo": [
-     1680.0,
-     "https://www.jumbo.com.ar/chocolate-aireado-cofler-27-gr/p"
+    "Comodín": [
+     16987.39,
+     "https://www.comodinencasa.com.ar/acondicionador-pantene-restaurac-700ml/p"
     ],
     "ChangoMás": [
-     3019.0,
-     "https://www.masonline.com.ar/chocolate-mixto-aireado-cofler-27g-2/p"
+     17279.0,
+     "https://www.masonline.com.ar/acondicionador-pantene-restauracion-700ml/p"
+    ],
+    "Carrefour": [
+     10374.0,
+     "https://www.carrefour.com.ar/acondicionador-pantene-restauracion-700-ml-778780/p"
+    ]
+   }
+  },
+  {
+   "n": "Fideos Tallarín al Huevo N°7 500 Grs Lucchetti",
+   "m": "LUCCHETTI",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/938456/11460374003.jpg?v=639305191206230000",
+   "cadena": "Jumbo",
+   "precio": 1470.0,
+   "link": "https://www.jumbo.com.ar/fideos-lucchetti-tallarin-al-huevo-n-7-x-500-gr/p",
+   "referencia": 2450.0,
+   "precio_2da": 2390.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 38.5,
+   "score": 1540,
+   "pr": {
+    "Vea": [
+     2390.0,
+     "https://www.vea.com.ar/fideos-lucchetti-tallarin-al-huevo-n-7-x-500-gr/p"
+    ],
+    "Jumbo": [
+     1470.0,
+     "https://www.jumbo.com.ar/fideos-lucchetti-tallarin-al-huevo-n-7-x-500-gr/p"
+    ],
+    "ChangoMás": [
+     2399.0,
+     "https://www.masonline.com.ar/fideos-tallarin-lucchetti-500-g-2/p"
     ]
    }
   },
