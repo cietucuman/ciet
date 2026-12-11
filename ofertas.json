@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-09",
- "actualizado": "2026-12-09 18:49",
+ "fecha": "2026-12-10",
+ "actualizado": "2026-12-10 18:42",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -9,7 +9,6 @@
   "ventana_dias": 7
  },
  "dias_historia": [
-  "2026-11-29",
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
@@ -19,10 +18,65 @@
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
- "total": 14,
+ "total": 85,
  "ofertas": [
+  {
+   "n": "Jabón de tocador Protex Cream 125 grs",
+   "m": "Protex",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/914306/7891024176719_02.jpg?v=639222318553100000",
+   "cadena": "Jumbo",
+   "precio": 660.0,
+   "link": "https://www.jumbo.com.ar/jabon-de-tocador-cream-125-grs-protex/p",
+   "referencia": 2200.0,
+   "precio_2da": 1575.0,
+   "baja_pct": 70.0,
+   "brecha_pct": 58.1,
+   "score": 4067,
+   "pr": {
+    "Carrefour": [
+     1575.0,
+     "https://www.carrefour.com.ar/jabon-de-tocador-protex-cream-125-grs-741714/p"
+    ],
+    "Jumbo": [
+     660.0,
+     "https://www.jumbo.com.ar/jabon-de-tocador-cream-125-grs-protex/p"
+    ],
+    "ChangoMás": [
+     2199.0,
+     "https://www.masonline.com.ar/jabon-antibacterial-protex-cream-x125gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Jabón en Barra Lux Rosas Francesas 120 grs",
+   "m": "Lux",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/921773/7791293050874_01.jpg?v=639238733364630000",
+   "cadena": "Jumbo",
+   "precio": 525.0,
+   "link": "https://www.jumbo.com.ar/jabon-lux-botan-rosas-francesas-x120g/p",
+   "referencia": 1750.0,
+   "precio_2da": 1200.0,
+   "baja_pct": 70.0,
+   "brecha_pct": 56.2,
+   "score": 3938,
+   "pr": {
+    "Carrefour": [
+     1200.0,
+     "https://www.carrefour.com.ar/jabon-en-barra-lux-rodas-francesas-120-grs-740517/p"
+    ],
+    "Jumbo": [
+     525.0,
+     "https://www.jumbo.com.ar/jabon-lux-botan-rosas-francesas-x120g/p"
+    ],
+    "ChangoMás": [
+     1729.0,
+     "https://www.masonline.com.ar/jabon-con-glicerina-lux-botanicals-rosas-francesas-120-g-2/p"
+    ]
+   }
+  },
   {
    "n": "Poroto La Española Alubia 500 Gr",
    "m": "LA ESPAÑOLA GOURMET",
@@ -30,11 +84,11 @@
    "cadena": "Jumbo",
    "precio": 960.0,
    "link": "https://www.jumbo.com.ar/poroto-la-espanola-alubia-500-gr/p",
-   "referencia": 3200.0,
+   "referencia": 2080.0,
    "precio_2da": 2263.99,
-   "baja_pct": 70.0,
+   "baja_pct": 53.8,
    "brecha_pct": 57.6,
-   "score": 4032,
+   "score": 3101,
    "pr": {
     "Vea": [
      3190.0,
@@ -51,114 +105,2068 @@
    }
   },
   {
-   "n": "Vino Blanco Sauvignon Blanc 750 Cc Benjamin",
-   "m": "BENJAMIN",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/801524/Vino-Benjamin-Sauvignon-Blanc-750cc-1-997290.jpg?v=638370526072270000",
+   "n": "Nescafé Dolca Suave 170 grs",
+   "m": "Dolca",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849661/8445291082137_01.jpg?v=639119695583130000",
+   "cadena": "Carrefour",
+   "precio": 5885.0,
+   "link": "https://www.carrefour.com.ar/nescafe-dolca-suave-170-grs-729426/p",
+   "referencia": 10700.0,
+   "precio_2da": 14250.0,
+   "baja_pct": 45.0,
+   "brecha_pct": 58.7,
+   "score": 2642,
+   "pr": {
+    "Carrefour": [
+     5885.0,
+     "https://www.carrefour.com.ar/nescafe-dolca-suave-170-grs-729426/p"
+    ],
+    "Jumbo": [
+     14250.0,
+     "https://www.jumbo.com.ar/cafe-suave-170-grs-nescafe-dolca-2/p"
+    ],
+    "ChangoMás": [
+     15509.0,
+     "https://www.masonline.com.ar/cafe-instantaneo-dolca-suave-origenes-170gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Canciller Blend 750 Cc",
+   "m": "CANCILLER",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/822784/Vino-Canciller-Blend-Tinto-750cc-3-1-1008928.jpg?v=638508243324300000",
    "cadena": "Jumbo",
-   "precio": 3475.0,
-   "link": "https://www.jumbo.com.ar/vino-benjamin-sauvignon-blanc-750cc/p",
-   "referencia": 6950,
-   "precio_2da": 6690.0,
+   "precio": 1675.0,
+   "link": "https://www.jumbo.com.ar/vino-tinto-canciller-blend-750-cc/p",
+   "referencia": 3350.0,
+   "precio_2da": 3350.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 50.0,
+   "score": 2500,
+   "pr": {
+    "Vea": [
+     3350.0,
+     "https://www.vea.com.ar/vino-tinto-canciller-blend-750-cc/p"
+    ],
+    "Jumbo": [
+     1675.0,
+     "https://www.jumbo.com.ar/vino-tinto-canciller-blend-750-cc/p"
+    ],
+    "Carrefour": [
+     3350.0,
+     "https://www.carrefour.com.ar/vino-tinto-blend-iii-canciller-en-botella-750-cc-740436/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Colon Selecto Tinto Dulce 750cc",
+   "m": "COLON",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/922971/12264431001.jpg?v=639214466169830000",
+   "cadena": "Jumbo",
+   "precio": 4250.0,
+   "link": "https://www.jumbo.com.ar/vino-colon-selecto-tinto-dulce-750cc/p",
+   "referencia": 8500.0,
+   "precio_2da": 8455.19,
+   "baja_pct": 50.0,
+   "brecha_pct": 49.7,
+   "score": 2487,
+   "pr": {
+    "Vea": [
+     8490.0,
+     "https://www.vea.com.ar/vino-colon-selecto-tinto-dulce-750cc/p"
+    ],
+    "Jumbo": [
+     4250.0,
+     "https://www.jumbo.com.ar/vino-colon-selecto-tinto-dulce-750cc/p"
+    ],
+    "Comodín": [
+     8455.19,
+     "https://www.comodinencasa.com.ar/vino-colon-selecto-tinto-dulce-750cc/p"
+    ],
+    "Carrefour": [
+     8900.0,
+     "https://www.carrefour.com.ar/vino-tinto-colon-selecto-dulce-en-botella-750-cc-721650/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Malbec 750 Cc Piatelli",
+   "m": "PIATELLI",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/612058/Vino-Tinto-Piatelli-Malbec-Salta-750-Cc-1-4470.jpg?v=637397106161730000",
+   "cadena": "Jumbo",
+   "precio": 9300.0,
+   "link": "https://www.jumbo.com.ar/vino-tinto-piatelli-malbec-salta-750-cc-2/p",
+   "referencia": 18600.0,
+   "precio_2da": 18299.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 49.2,
+   "score": 2459,
+   "pr": {
+    "Jumbo": [
+     9300.0,
+     "https://www.jumbo.com.ar/vino-tinto-piatelli-malbec-salta-750-cc-2/p"
+    ],
+    "Carrefour": [
+     18300.0,
+     "https://www.carrefour.com.ar/vino-tinto-malbec-piatelli-reserva-cafayate-750-ml-761549/p"
+    ],
+    "ChangoMás": [
+     18299.0,
+     "https://www.masonline.com.ar/vino-tinto-piattelli-reserve-malbec-750-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Piatelli Malbec 750cc",
+   "m": "PIATELLI",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/612053/Vino-Tinto-Piatelli-Malbec-750-Cc-1-4444.jpg?v=637397106152200000",
+   "cadena": "Jumbo",
+   "precio": 9300.0,
+   "link": "https://www.jumbo.com.ar/vino-piatelli-malbec-750cc/p",
+   "referencia": 18600.0,
+   "precio_2da": 18299.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 49.2,
+   "score": 2459,
+   "pr": {
+    "Jumbo": [
+     9300.0,
+     "https://www.jumbo.com.ar/vino-piatelli-malbec-750cc/p"
+    ],
+    "Carrefour": [
+     18479.0,
+     "https://www.carrefour.com.ar/vino-tinto-malbec-piatelli-reserva-mendoza-750-ml-761548/p"
+    ],
+    "ChangoMás": [
+     18299.0,
+     "https://www.masonline.com.ar/vino-tinto-piattelli-reserve-malbec-750-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Angélica Zapata Cabernet Sauvignon 750 Cc",
+   "m": "ANGELICA ZAPATA",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/872555/Vino-Tinto-Ang-lica-Zapata-Cabernet-Sauvignon-750-Cc-1-16293.jpg?v=638864625679830000",
+   "cadena": "Jumbo",
+   "precio": 21600.0,
+   "link": "https://www.jumbo.com.ar/vino-tinto-angelica-zapata-cabernet-sauvignon-750-cc/p",
+   "referencia": 43200.0,
+   "precio_2da": 42199.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 48.8,
+   "score": 2441,
+   "pr": {
+    "Jumbo": [
+     21600.0,
+     "https://www.jumbo.com.ar/vino-tinto-angelica-zapata-cabernet-sauvignon-750-cc/p"
+    ],
+    "Carrefour": [
+     42620.0,
+     "https://www.carrefour.com.ar/vino-tinto-cabernet-alta-angelica-zapata-750-cc-502840/p"
+    ],
+    "ChangoMás": [
+     42199.0,
+     "https://www.masonline.com.ar/vino-tinto-cabernet-sauvignon-angelica-zapata-750-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Cabernet Sauvignon 750 Cc Piattelli",
+   "m": "PIATELLI",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/612056/Vino-Piatelli-Cabernet-Sauv-X750cc-bot-cc-750-1-4455.jpg?v=637397106157670000",
+   "cadena": "Jumbo",
+   "precio": 9375.0,
+   "link": "https://www.jumbo.com.ar/vino-piatelli-cabernet-sauv-x750cc-bot-cc-750-2/p",
+   "referencia": 18750.0,
+   "precio_2da": 18299.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 48.8,
+   "score": 2438,
+   "pr": {
+    "Jumbo": [
+     9375.0,
+     "https://www.jumbo.com.ar/vino-piatelli-cabernet-sauv-x750cc-bot-cc-750-2/p"
+    ],
+    "ChangoMás": [
+     18299.0,
+     "https://www.masonline.com.ar/vino-tinto-piattelli-cabernet-sauvignon-750-ml-2/p"
+    ],
+    "Carrefour": [
+     18300.0,
+     "https://www.carrefour.com.ar/vino-tinto-cabernet-sauvignon-piatelli-reserva-cafayate-750-ml-761551/p"
+    ]
+   }
+  },
+  {
+   "n": "Espumante Nieto Senetiner Extra Brut 750 Ml",
+   "m": "NIETO & SENETINER",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/786365/Espumante-Nieto-Senetiner-Extra-Brut-750cc-1-971984.jpg?v=638234014280000000",
+   "cadena": "Jumbo",
+   "precio": 9175.0,
+   "link": "https://www.jumbo.com.ar/espumante-nieto-senetiner-extra-brut-750-ml/p",
+   "referencia": 18350.0,
+   "precio_2da": 17900.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 48.7,
+   "score": 2437,
+   "pr": {
+    "Jumbo": [
+     9175.0,
+     "https://www.jumbo.com.ar/espumante-nieto-senetiner-extra-brut-750-ml/p"
+    ],
+    "Carrefour": [
+     18079.0,
+     "https://www.carrefour.com.ar/espumante-nieto-senetiner-extra-brut-750-cc-721776/p"
+    ],
+    "ChangoMás": [
+     17900.0,
+     "https://www.masonline.com.ar/espumante-nieto-senetiner-extra-brut-750-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino tinto Malbec Fond de Cave 750 ml",
+   "m": "Fond De Cave",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/185278/7790240041460_01.jpg?v=637468594544470000",
+   "cadena": "Jumbo",
+   "precio": 5775.0,
+   "link": "https://www.jumbo.com.ar/vino-tinto-malbece-x-750-cc-fond-de-cave/p",
+   "referencia": 11550.0,
+   "precio_2da": 11229.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 48.6,
+   "score": 2429,
+   "pr": {
+    "Carrefour": [
+     11235.0,
+     "https://www.carrefour.com.ar/vino-tinto-malbec-fond-de-cave-750-cc/p"
+    ],
+    "Vea": [
+     11490.0,
+     "https://www.vea.com.ar/vino-tinto-malbece-x-750-cc-fond-de-cave/p"
+    ],
+    "Jumbo": [
+     5775.0,
+     "https://www.jumbo.com.ar/vino-tinto-malbece-x-750-cc-fond-de-cave/p"
+    ],
+    "ChangoMás": [
+     11229.0,
+     "https://www.masonline.com.ar/vino-malbec-fond-de-cave-750-cc-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Fond De Cave Reserva Cabernet Sauvignon 750 Cc",
+   "m": "FOND DE CAVE",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/581084/Vino-Tinto-Fond-De-Cave-Reserva-Cabernet-Sauvignon-750-Cc-1-19387.jpg?v=637225176386570000",
+   "cadena": "Jumbo",
+   "precio": 7700.0,
+   "link": "https://www.jumbo.com.ar/vino-tinto-fond-de-cave-reserva-cabernet-sauvignon-750-cc/p",
+   "referencia": 15400.0,
+   "precio_2da": 14959.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 48.5,
+   "score": 2426,
+   "pr": {
+    "Jumbo": [
+     7700.0,
+     "https://www.jumbo.com.ar/vino-tinto-fond-de-cave-reserva-cabernet-sauvignon-750-cc/p"
+    ],
+    "Carrefour": [
+     15109.0,
+     "https://www.carrefour.com.ar/vino-tinto-cabernet-sauvignon-fond-de-cave-reserva-750-cc/p"
+    ],
+    "ChangoMás": [
+     14959.0,
+     "https://www.masonline.com.ar/vino-tinto-fond-de-cave-reserva-cabernet-sauvignon-750-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Chardonnay Piattelli 750 Cc",
+   "m": "PIATELLI",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/876414/Vino-Piatelli-Chardonnay-750cc-1-1040063.jpg?v=638877802030400000",
+   "cadena": "Jumbo",
+   "precio": 9375.0,
+   "link": "https://www.jumbo.com.ar/vino-chardonnay-x-750-cc-piatelli/p",
+   "referencia": 18750.0,
+   "precio_2da": 18190.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 48.5,
+   "score": 2423,
+   "pr": {
+    "Vea": [
+     18190.0,
+     "https://www.vea.com.ar/vino-chardonnay-x-750-cc-piatelli/p"
+    ],
+    "Jumbo": [
+     9375.0,
+     "https://www.jumbo.com.ar/vino-chardonnay-x-750-cc-piatelli/p"
+    ],
+    "ChangoMás": [
+     18299.0,
+     "https://www.masonline.com.ar/vino-blanco-piattelli-chardonnay-750-ml-2/p"
+    ],
+    "Carrefour": [
+     18300.0,
+     "https://www.carrefour.com.ar/vino-blanco-chardonnay-piattelli-mendoza-750-ml-761553/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Blanco Dulce Canciller Blend",
+   "m": "CANCILLER",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/822759/Vino-Canciller-Blend-Blanco-Dulce-750cc-5-1-1008808.jpg?v=638508243246870000",
+   "cadena": "Jumbo",
+   "precio": 1800.0,
+   "link": "https://www.jumbo.com.ar/vino-blanco-dulce-canciller-blend/p",
+   "referencia": 3600.0,
+   "precio_2da": 3490.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 48.4,
+   "score": 2421,
+   "pr": {
+    "Vea": [
+     3490.0,
+     "https://www.vea.com.ar/vino-blanco-dulce-canciller-blend/p"
+    ],
+    "Jumbo": [
+     1800.0,
+     "https://www.jumbo.com.ar/vino-blanco-dulce-canciller-blend/p"
+    ],
+    "Carrefour": [
+     3700.0,
+     "https://www.carrefour.com.ar/vino-blanco-dulce-blend-canciller-v-en-botella-750-cc/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Chardonnay 750 Cc Puramun",
+   "m": "PURAMUN",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/788656/Vino-Puramun-Chardonnay-1-889175.jpg?v=638254641757400000",
+   "cadena": "Jumbo",
+   "precio": 7975.0,
+   "link": "https://www.jumbo.com.ar/vino-chardonnay-750-cc-puramun/p",
+   "referencia": 15950.0,
+   "precio_2da": 15449.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 48.4,
+   "score": 2419,
+   "pr": {
+    "Vea": [
+     15690.0,
+     "https://www.vea.com.ar/vino-chardonnay-750-cc-puramun/p"
+    ],
+    "Jumbo": [
+     7975.0,
+     "https://www.jumbo.com.ar/vino-chardonnay-750-cc-puramun/p"
+    ],
+    "Carrefour": [
+     15449.0,
+     "https://www.carrefour.com.ar/vino-blanco-resero-brick-1-lt-566932/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Colon Selecto Dulce Fresco Naranja 750ml",
+   "m": "COLON",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/935969/Vino-Colon-Selecto-Dulce-Fresco-Naranja-750ml-2-1066664.jpg?v=639286257702130000",
+   "cadena": "Jumbo",
+   "precio": 4370.0,
+   "link": "https://www.jumbo.com.ar/vino-colon-selecto-dulce-fresco-naranja-750ml/p",
+   "referencia": 8740.0,
+   "precio_2da": 8455.19,
+   "baja_pct": 50.0,
+   "brecha_pct": 48.3,
+   "score": 2416,
+   "pr": {
+    "Vea": [
+     8740.0,
+     "https://www.vea.com.ar/vino-colon-selecto-dulce-fresco-naranja-750ml/p"
+    ],
+    "Jumbo": [
+     4370.0,
+     "https://www.jumbo.com.ar/vino-colon-selecto-dulce-fresco-naranja-750ml/p"
+    ],
+    "Comodín": [
+     8455.19,
+     "https://www.comodinencasa.com.ar/vino-colon-selecto-dulce-fresco-750cc-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Fond De Cave Cabernet Sauvignon 750 Cc",
+   "m": "FOND DE CAVE",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/887742/Vino-Tinto-Fond-De-Cave-Cabernet-Sauvignon-750-Cc-1-247965.jpg?v=638969169896730000",
+   "cadena": "Jumbo",
+   "precio": 5825.0,
+   "link": "https://www.jumbo.com.ar/vino-tinto-fond-de-cave-cabernet-sauvignon-750-cc/p",
+   "referencia": 11650,
+   "precio_2da": 11229.0,
    "baja_pct": 50.0,
    "brecha_pct": 48.1,
-   "score": 2403,
+   "score": 2406,
    "pr": {
-    "Vea": [
-     6690.0,
-     "https://www.vea.com.ar/vino-benjamin-sauvignon-blanc-750cc/p"
-    ],
     "Jumbo": [
-     3475.0,
-     "https://www.jumbo.com.ar/vino-benjamin-sauvignon-blanc-750cc/p"
+     5825.0,
+     "https://www.jumbo.com.ar/vino-tinto-fond-de-cave-cabernet-sauvignon-750-cc/p"
+    ],
+    "ChangoMás": [
+     11229.0,
+     "https://www.masonline.com.ar/vino-cabernet-sauvignon-fond-de-cave-750cc-2/p"
     ],
     "Carrefour": [
-     6700.0,
-     "https://www.carrefour.com.ar/vino-blanco-torrentes-benjamin-750-ml-722941/p"
+     11339.0,
+     "https://www.carrefour.com.ar/vino-tinto-cabernet-sauvignon-fond-de-cave-750-cc/p"
     ]
    }
   },
   {
-   "n": "Shampoo Chicle 350 Ml Kids Algabo",
-   "m": "ALGABO",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/862713/Shampoo-Chicle-350-Ml-Kids-Algabo-1-101223.jpg?v=638797450283970000",
+   "n": "Aperitivo cocktail con alcohol rose Emilia en botella 750 cc.",
+   "m": "Emilia",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823259/7790070764027_02.jpg?v=639083181989670000",
    "cadena": "Jumbo",
-   "precio": 2225.0,
-   "link": "https://www.jumbo.com.ar/shampoo-chicle-350-ml-kids-algabo/p",
-   "referencia": 4450.0,
-   "precio_2da": 4199.0,
+   "precio": 6225.0,
+   "link": "https://www.jumbo.com.ar/espumante-emilia-cocktail-rose-x-750-cc/p",
+   "referencia": 12450.0,
+   "precio_2da": 11990.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 48.1,
+   "score": 2404,
+   "pr": {
+    "Carrefour": [
+     12120.0,
+     "https://www.carrefour.com.ar/aperitivo-con-alcohol-cocktail-rose-emilia-750-ml-746900/p"
+    ],
+    "Vea": [
+     11990.0,
+     "https://www.vea.com.ar/espumante-emilia-cocktail-rose-x-750-cc/p"
+    ],
+    "Jumbo": [
+     6225.0,
+     "https://www.jumbo.com.ar/espumante-emilia-cocktail-rose-x-750-cc/p"
+    ],
+    "ChangoMás": [
+     12000.0,
+     "https://www.masonline.com.ar/cocktail-espumante-emilia-rose-a-base-de-vino-750-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Aperitivo cocktail con alcohol sangria Emilia en botella 750 cc.",
+   "m": "Emilia",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823112/7790070764034_02.jpg?v=639083181896570000",
+   "cadena": "Jumbo",
+   "precio": 6225.0,
+   "link": "https://www.jumbo.com.ar/espumante-emilia-cocktail-sangria-x-750-cc/p",
+   "referencia": 12450.0,
+   "precio_2da": 11990.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 48.1,
+   "score": 2404,
+   "pr": {
+    "Carrefour": [
+     12120.0,
+     "https://www.carrefour.com.ar/aperitivo-con-alcohol-cocktail-rose-emilia-750-ml-746901/p"
+    ],
+    "Vea": [
+     11990.0,
+     "https://www.vea.com.ar/espumante-emilia-cocktail-sangria-x-750-cc/p"
+    ],
+    "Jumbo": [
+     6225.0,
+     "https://www.jumbo.com.ar/espumante-emilia-cocktail-sangria-x-750-cc/p"
+    ],
+    "ChangoMás": [
+     12000.0,
+     "https://www.masonline.com.ar/cocktail-espumante-emilia-sangria-a-base-de-vino-750-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Cabernet Franc 750 Cc Santa Julia",
+   "m": "SANTA JULIA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/799271/Vino-Santa-Julia-Cabernet-Franc-750cc-1-999190.jpg?v=638345361793700000",
+   "cadena": "Jumbo",
+   "precio": 3600.0,
+   "link": "https://www.jumbo.com.ar/vino-santa-julia-cabernet-franc-750cc/p",
+   "referencia": 7200.0,
+   "precio_2da": 6905.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.9,
+   "score": 2393,
+   "pr": {
+    "Vea": [
+     6990.0,
+     "https://www.vea.com.ar/vino-santa-julia-cabernet-franc-750cc/p"
+    ],
+    "Jumbo": [
+     3600.0,
+     "https://www.jumbo.com.ar/vino-santa-julia-cabernet-franc-750cc/p"
+    ],
+    "Carrefour": [
+     6905.0,
+     "https://www.carrefour.com.ar/vino-tinto-santa-julia-cabernet-franc-en-botella-750-cc-730293/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino tinto Malbec Trapiche Reserva 750 ml",
+   "m": "Trapiche",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/185289/7790240094459_01.jpg?v=637468594564970000",
+   "cadena": "Jumbo",
+   "precio": 6475.0,
+   "link": "https://www.jumbo.com.ar/vino-trapiche-reserva-malbec-750cc/p",
+   "referencia": 12950.0,
+   "precio_2da": 12390.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.7,
+   "score": 2387,
+   "pr": {
+    "Carrefour": [
+     12480.0,
+     "https://www.carrefour.com.ar/vino-tinto-malbec-trapiche-reserva-750-cc/p"
+    ],
+    "Vea": [
+     12390.0,
+     "https://www.vea.com.ar/vino-trapiche-reserva-malbec-750cc/p"
+    ],
+    "Jumbo": [
+     6475.0,
+     "https://www.jumbo.com.ar/vino-trapiche-reserva-malbec-750cc/p"
+    ],
+    "ChangoMás": [
+     12479.0,
+     "https://www.masonline.com.ar/vino-malbec-trapiche-reserva-750-cc-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Blanco Sauvignon Blanc 750 Cc Santa Julia",
+   "m": "SANTA JULIA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/799273/Vino-Santa-Julia-Sauvignon-Blanc-750cc-1-999192.jpg?v=638345361799170000",
+   "cadena": "Jumbo",
+   "precio": 3550.0,
+   "link": "https://www.jumbo.com.ar/vino-santa-julia-sauvignon-blanc-750cc/p",
+   "referencia": 7100.0,
+   "precio_2da": 6790.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.7,
+   "score": 2386,
+   "pr": {
+    "Vea": [
+     6790.0,
+     "https://www.vea.com.ar/vino-santa-julia-sauvignon-blanc-750cc/p"
+    ],
+    "Jumbo": [
+     3550.0,
+     "https://www.jumbo.com.ar/vino-santa-julia-sauvignon-blanc-750cc/p"
+    ],
+    "Carrefour": [
+     6849.0,
+     "https://www.carrefour.com.ar/vino-blanco-sauvignon-blanc-santa-julia-750-ml-695135/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino tinto Malbec Los Árboles 750 ml",
+   "m": "Los Arboles",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/267717/7791250000935_01.jpg?v=638066354620370000",
+   "cadena": "Jumbo",
+   "precio": 3450.0,
+   "link": "https://www.jumbo.com.ar/vino-tinto-los-arboles-seleccion-malbec-750-cc/p",
+   "referencia": 6900.0,
+   "precio_2da": 6579.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.6,
+   "score": 2378,
+   "pr": {
+    "Carrefour": [
+     6585.0,
+     "https://www.carrefour.com.ar/vino-tinto-malbec-seleccion-los-arboles-750-cc-40129/p"
+    ],
+    "Vea": [
+     6590.0,
+     "https://www.vea.com.ar/vino-tinto-los-arboles-seleccion-malbec-750-cc/p"
+    ],
+    "Jumbo": [
+     3450.0,
+     "https://www.jumbo.com.ar/vino-tinto-los-arboles-seleccion-malbec-750-cc/p"
+    ],
+    "ChangoMás": [
+     6579.0,
+     "https://www.masonline.com.ar/vino-malbec-los-arboles-750-cc-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Chardonnay Viognier Dulce Natural 750 Cc Partridge",
+   "m": "PARTRIDGE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/646250/Vino-Chardonay-Viognier-Dulce-Partridge-750c-1-872144.jpg?v=637582880759430000",
+   "cadena": "Jumbo",
+   "precio": 4375.0,
+   "link": "https://www.jumbo.com.ar/vino-chardonnay-viognier-dulce-natural-750-cc-partridge/p",
+   "referencia": 8750.0,
+   "precio_2da": 8339.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.5,
+   "score": 2377,
+   "pr": {
+    "Vea": [
+     8590.0,
+     "https://www.vea.com.ar/vino-chardonnay-viognier-dulce-natural-750-cc-partridge/p"
+    ],
+    "Jumbo": [
+     4375.0,
+     "https://www.jumbo.com.ar/vino-chardonnay-viognier-dulce-natural-750-cc-partridge/p"
+    ],
+    "Carrefour": [
+     8339.0,
+     "https://www.carrefour.com.ar/vino-blanco-las-perdices-riesling-750-ml-696824/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Chardonnay Reserva Trapiche 750 Cc",
+   "m": "TRAPICHE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/849109/Vino-Trapiche-Reserva-Chardonnay-750cc-1-1030890.jpg?v=638699709858670000",
+   "cadena": "Jumbo",
+   "precio": 6550.0,
+   "link": "https://www.jumbo.com.ar/vino-trapiche-reserva-chardonnay-750cc-3/p",
+   "referencia": 13100.0,
+   "precio_2da": 12479.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.5,
+   "score": 2376,
+   "pr": {
+    "Vea": [
+     12690.0,
+     "https://www.vea.com.ar/vino-trapiche-reserva-chardonnay-750cc-3/p"
+    ],
+    "Jumbo": [
+     6550.0,
+     "https://www.jumbo.com.ar/vino-trapiche-reserva-chardonnay-750cc-3/p"
+    ],
+    "Carrefour": [
+     12599.0,
+     "https://www.carrefour.com.ar/vino-blanco-chardonnay-reserva-trapiche-750-ml-757172/p"
+    ],
+    "ChangoMás": [
+     12479.0,
+     "https://www.masonline.com.ar/vino-tinto-trapiche-reserva-chardonnay-750-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Malbec 750 Cc Ruca Malen Capitulo Uno",
+   "m": "RUCA MALEN",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/921303/Vino-Ruca-Malen-Capitulo-Uno-Malbec-750-1-1061118.jpg?v=639193559823400000",
+   "cadena": "Jumbo",
+   "precio": 6300.0,
+   "link": "https://www.jumbo.com.ar/vino-ruca-malen-capitulo-uno-malbec-750-2/p",
+   "referencia": 12600.0,
+   "precio_2da": 11999.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.5,
+   "score": 2375,
+   "pr": {
+    "Jumbo": [
+     6300.0,
+     "https://www.jumbo.com.ar/vino-ruca-malen-capitulo-uno-malbec-750-2/p"
+    ],
+    "Carrefour": [
+     11999.0,
+     "https://www.carrefour.com.ar/vino-tinto-ruca-malen-malbec-cap-1-750-cc-717706/p"
+    ],
+    "ChangoMás": [
+     12000.0,
+     "https://www.masonline.com.ar/vino-tinto-ruca-malen-capitulo-uno-malbec-750ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino tinto Malbec Alambrado 750 ml",
+   "m": "Alambrado",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/300105/7791728002690_01.jpg?v=638133806791170000",
+   "cadena": "Jumbo",
+   "precio": 5825.0,
+   "link": "https://www.jumbo.com.ar/vino-alambrado-malbec-x-750-cc/p",
+   "referencia": 11650.0,
+   "precio_2da": 11069.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.4,
+   "score": 2369,
+   "pr": {
+    "Carrefour": [
+     11069.0,
+     "https://www.carrefour.com.ar/vino-tinto-malbec-alambrado-750-cc/p"
+    ],
+    "Vea": [
+     11190.0,
+     "https://www.vea.com.ar/vino-alambrado-malbec-x-750-cc/p"
+    ],
+    "Jumbo": [
+     5825.0,
+     "https://www.jumbo.com.ar/vino-alambrado-malbec-x-750-cc/p"
+    ],
+    "ChangoMás": [
+     18499.0,
+     "https://www.masonline.com.ar/vino-tinto-alambrado-malbec-750-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Cabernet Sauvignon 750 Cc Perro Callejero",
+   "m": "PERRO",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/829140/Vino-Perro-Callejero-Cabernet-Sauvignon-750-Cc-1-1021295.jpg?v=638578750978970000",
+   "cadena": "Jumbo",
+   "precio": 5425.0,
+   "link": "https://www.jumbo.com.ar/vino-perro-callejero-cabernet-sauvignon-750-cc/p",
+   "referencia": 10850.0,
+   "precio_2da": 10299.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.3,
+   "score": 2366,
+   "pr": {
+    "Jumbo": [
+     5425.0,
+     "https://www.jumbo.com.ar/vino-perro-callejero-cabernet-sauvignon-750-cc/p"
+    ],
+    "Carrefour": [
+     10399.0,
+     "https://www.carrefour.com.ar/vino-tinto-cabernet-sauvignon-perro-callejero-en-botella-750-cc-748289/p"
+    ],
+    "ChangoMás": [
+     10299.0,
+     "https://www.masonline.com.ar/vino-tinto-perro-callejero-cabernet-sauvignon/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino blanco Chardonnay Emilia 750 ml",
+   "m": "Emilia",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/821044/7790070760746_02.jpg?v=639083181326470000",
+   "cadena": "Jumbo",
+   "precio": 4750.0,
+   "link": "https://www.jumbo.com.ar/vino-emilia-chardonnay-750ml/p",
+   "referencia": 9500.0,
+   "precio_2da": 9000.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.2,
+   "score": 2361,
+   "pr": {
+    "Carrefour": [
+     9090.0,
+     "https://www.carrefour.com.ar/vino-blanco-sauvignon-blanc-emilia-750-ml-722949/p"
+    ],
+    "Vea": [
+     9190.0,
+     "https://www.vea.com.ar/vino-emilia-chardonnay-750ml/p"
+    ],
+    "Jumbo": [
+     4750.0,
+     "https://www.jumbo.com.ar/vino-emilia-chardonnay-750ml/p"
+    ],
+    "ChangoMás": [
+     9000.0,
+     "https://www.masonline.com.ar/vino-blanco-emilia-chardonnay-750-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Emilia Dulce Nat Mb-rosé 750cc",
+   "m": "EMILIA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/791469/Vino-Emilia-Dulce-Nat-Mb-ros-750cc-1-986817.jpg?v=638288338064800000",
+   "cadena": "Jumbo",
+   "precio": 4750.0,
+   "link": "https://www.jumbo.com.ar/vino-emilia-dulce-nat-mb-rose-750cc/p",
+   "referencia": 9500.0,
+   "precio_2da": 9000.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.2,
+   "score": 2361,
+   "pr": {
+    "Vea": [
+     9190.0,
+     "https://www.vea.com.ar/vino-emilia-dulce-nat-mb-rose-750cc/p"
+    ],
+    "Jumbo": [
+     4750.0,
+     "https://www.jumbo.com.ar/vino-emilia-dulce-nat-mb-rose-750cc/p"
+    ],
+    "Carrefour": [
+     9090.0,
+     "https://www.carrefour.com.ar/vino-roaso-malbec-dulce-natural-emilia-750-ml-725350/p"
+    ],
+    "ChangoMás": [
+     9000.0,
+     "https://www.masonline.com.ar/vino-rosado-emilia-dulce-natural-750-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino tinto Malbec Bonarda Colón 750 ml",
+   "m": "Colón",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/820815/7790168904403_01.jpg?v=639083150713430000",
+   "cadena": "Jumbo",
+   "precio": 3050.0,
+   "link": "https://www.jumbo.com.ar/vino-colon-malbec-bonarda-750-cc/p",
+   "referencia": 6100.0,
+   "precio_2da": 5755.0,
    "baja_pct": 50.0,
    "brecha_pct": 47.0,
-   "score": 2351,
+   "score": 2350,
+   "pr": {
+    "Carrefour": [
+     5755.0,
+     "https://www.carrefour.com.ar/vino-tinto-colon-malbec-bonarda-en-botella-750-cc_729804/p"
+    ],
+    "Vea": [
+     6190.0,
+     "https://www.vea.com.ar/vino-colon-malbec-bonarda-750-cc/p"
+    ],
+    "Jumbo": [
+     3050.0,
+     "https://www.jumbo.com.ar/vino-colon-malbec-bonarda-750-cc/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Cabernet Sauvignon y Syrah 750 Cc Colón",
+   "m": "COLON",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/801583/Vino-Colon-Cabernet-Sauv-Syrah-750-Cc-1-1000589.jpg?v=638373334973200000",
+   "cadena": "Jumbo",
+   "precio": 3050.0,
+   "link": "https://www.jumbo.com.ar/vino-colon-cabernet-sauvignon-syrah-750-cc-2/p",
+   "referencia": 6100.0,
+   "precio_2da": 5755.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.0,
+   "score": 2350,
    "pr": {
     "Vea": [
-     4199.0,
-     "https://www.vea.com.ar/shampoo-chicle-350-ml-kids-algabo/p"
+     6190.0,
+     "https://www.vea.com.ar/vino-colon-cabernet-sauvignon-syrah-750-cc-2/p"
     ],
     "Jumbo": [
-     2225.0,
-     "https://www.jumbo.com.ar/shampoo-chicle-350-ml-kids-algabo/p"
+     3050.0,
+     "https://www.jumbo.com.ar/vino-colon-cabernet-sauvignon-syrah-750-cc-2/p"
     ],
-    "Comodín": [
-     4333.69,
-     "https://www.comodinencasa.com.ar/shampoo-algabo-kids-chicle-350ml/p"
+    "Carrefour": [
+     5755.0,
+     "https://www.carrefour.com.ar/vino-tinto-colon-cabernet-sauvignon-syrah-en-botella-750-cc_729805/p"
     ]
    }
   },
   {
-   "n": "Aromatizante Placer Floral Y Frutos Rojos Minigel 70 Gr Glade",
-   "m": "GLADE",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/900134/Aromatizante-Gel-Hogar-Floral-Y-Frutos-Rojos-70gr-Glade-1-778446.jpg?v=639074797217930000",
+   "n": "Espumante Salentein Extra Brut 750 Ml",
+   "m": "SALENTEIN",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/927966/12411431003.jpg?v=639245829167330000",
    "cadena": "Jumbo",
-   "precio": 2299.0,
-   "link": "https://www.jumbo.com.ar/aromatizante-placer-floral-y-frutos-rojos-minigel-70-gr-glade/p",
-   "referencia": 5400.0,
-   "precio_2da": 3392.35,
-   "baja_pct": 57.4,
-   "brecha_pct": 32.2,
-   "score": 1851,
+   "precio": 9500.0,
+   "link": "https://www.jumbo.com.ar/espumante-salentein-extra-brut-750-ml/p",
+   "referencia": 19000.0,
+   "precio_2da": 17899.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 46.9,
+   "score": 2346,
    "pr": {
-    "Jumbo": [
-     2299.0,
-     "https://www.jumbo.com.ar/aromatizante-placer-floral-y-frutos-rojos-minigel-70-gr-glade/p"
+    "Vea": [
+     18390.0,
+     "https://www.vea.com.ar/espumante-salentein-extra-brut-750-ml/p"
     ],
-    "Comodín": [
-     4972.29,
-     "https://www.comodinencasa.com.ar/aromatizante-glade-frut-roj-minigel-70gr/p"
+    "Jumbo": [
+     9500.0,
+     "https://www.jumbo.com.ar/espumante-salentein-extra-brut-750-ml/p"
     ],
     "ChangoMás": [
-     5019.0,
-     "https://www.masonline.com.ar/aromatizante-de-ambientes-glade-mini-gel-hogar-placer-floral-y-frutos-rojos-70gr-2/p"
+     17899.0,
+     "https://www.masonline.com.ar/espumante-salentein-extra-brut-750ml-2/p"
     ],
     "Carrefour": [
-     3392.35,
-     "https://www.carrefour.com.ar/aromatizante-de-ambientes-glade-mini-gel-hogar-placer-floral-y-frutos-rojos-70-g-653113/p"
+     17900.0,
+     "https://www.carrefour.com.ar/espumante-salentein-extra-brut-750-cc-719770/p"
     ]
    }
   },
   {
-   "n": "Shampoo Tio Nacho Vegetal 415ml",
-   "m": "Tio Nacho",
-   "i": "https://alberdisa.vteximg.com.br/arquivos/ids/183273/52587 Shampoo Tio Nacho Vegetal 415ml.jpg?v=639238664865900000",
-   "cadena": "Carrefour",
-   "precio": 7139.4,
-   "link": "https://www.carrefour.com.ar/shampoo-tio-nacho-keratina-vegetal-415-ml-777813/p",
-   "referencia": 11899.0,
-   "precio_2da": 12379.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 42.3,
-   "score": 1693,
+   "n": "Espumante Alyda Brut Nature 750cc",
+   "m": "ALYDA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/790979/Espumante-Alyda-Brut-Nature-1-987532.jpg?v=638283153695370000",
+   "cadena": "Jumbo",
+   "precio": 15350.0,
+   "link": "https://www.jumbo.com.ar/espumante-alyda-brut-nature-750cc/p",
+   "referencia": 30700.0,
+   "precio_2da": 28900.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 46.9,
+   "score": 2344,
    "pr": {
-    "Comodín": [
-     12856.49,
-     "https://www.comodinencasa.com.ar/shampoo-tio-nacho-vegetal-415ml/p"
+    "Vea": [
+     29790.0,
+     "https://www.vea.com.ar/espumante-alyda-brut-nature-750cc/p"
+    ],
+    "Jumbo": [
+     15350.0,
+     "https://www.jumbo.com.ar/espumante-alyda-brut-nature-750cc/p"
     ],
     "Carrefour": [
-     7139.4,
-     "https://www.carrefour.com.ar/shampoo-tio-nacho-keratina-vegetal-415-ml-777813/p"
+     28900.0,
+     "https://www.carrefour.com.ar/espumante-alyda-brut-nature-750-cc-721821/p"
+    ]
+   }
+  },
+  {
+   "n": "Espumante Salentein Doux 750 Ml",
+   "m": "SALENTEIN",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/927965/12411492002.jpg?v=639245828797000000",
+   "cadena": "Jumbo",
+   "precio": 9525.0,
+   "link": "https://www.jumbo.com.ar/espumante-salentein-doux-750-ml/p",
+   "referencia": 19050.0,
+   "precio_2da": 17900.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 46.8,
+   "score": 2339,
+   "pr": {
+    "Vea": [
+     18490.0,
+     "https://www.vea.com.ar/espumante-salentein-doux-750-ml/p"
+    ],
+    "Jumbo": [
+     9525.0,
+     "https://www.jumbo.com.ar/espumante-salentein-doux-750-ml/p"
+    ],
+    "Carrefour": [
+     17900.0,
+     "https://www.carrefour.com.ar/espumante-salentein-doux-en-botella-750-cc-719773/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto 1125 Ml Viñas De Balbo",
+   "m": "VIÑAS DE BALBO",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/915233/Vino-Vi-as-De-Balbo-Gran-Tinto-1125ml-3-1058495.jpg?v=639144669722700000",
+   "cadena": "Jumbo",
+   "precio": 2325.0,
+   "link": "https://www.jumbo.com.ar/vino-tinto-1125-ml-vinas-de-balbo/p",
+   "referencia": 4650.0,
+   "precio_2da": 4369.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 46.8,
+   "score": 2339,
+   "pr": {
+    "Jumbo": [
+     2325.0,
+     "https://www.jumbo.com.ar/vino-tinto-1125-ml-vinas-de-balbo/p"
+    ],
+    "Carrefour": [
+     4409.0,
+     "https://www.carrefour.com.ar/vino-tinto-gran-vinas-de-balbo-en-botella-1125-ml-775509/p"
     ],
     "ChangoMás": [
-     12379.0,
-     "https://www.masonline.com.ar/shampoo-tio-nacho-reparacion-profunda-415-ml/p"
+     4369.0,
+     "https://www.masonline.com.ar/vino-tinto-vinas-de-balbo-magnum-gran-tinto-1125-l/p"
+    ]
+   }
+  },
+  {
+   "n": "Espumante Las Perdices Extra Brut 750ml",
+   "m": "LAS PERDICES",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/674834/Espumante-Las-Perdices-Champenoise-Corto-750cc-1-880327.jpg?v=637720041807830000",
+   "cadena": "Jumbo",
+   "precio": 8475.0,
+   "link": "https://www.jumbo.com.ar/espumante-las-perdices-extra-brut-750ml/p",
+   "referencia": 16950.0,
+   "precio_2da": 15909.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 46.7,
+   "score": 2336,
+   "pr": {
+    "Vea": [
+     16490.0,
+     "https://www.vea.com.ar/espumante-las-perdices-extra-brut-750ml/p"
+    ],
+    "Jumbo": [
+     8475.0,
+     "https://www.jumbo.com.ar/espumante-las-perdices-extra-brut-750ml/p"
+    ],
+    "Carrefour": [
+     15909.0,
+     "https://www.carrefour.com.ar/espumante-extra-brut-las-perdices-botella-750-cc-696827/p"
+    ]
+   }
+  },
+  {
+   "n": "Espumante Nieto Senetiner Brut Nature 750 Ml",
+   "m": "NIETO & SENETINER",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/786367/Espumante-Nieto-Senetiner-Brut-Nature-750cc-1-971986.jpg?v=638234014286730000",
+   "cadena": "Jumbo",
+   "precio": 9850.0,
+   "link": "https://www.jumbo.com.ar/espumante-nieto-senetiner-brut-nature-750-ml/p",
+   "referencia": 19700.0,
+   "precio_2da": 18450.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 46.6,
+   "score": 2331,
+   "pr": {
+    "Vea": [
+     19190.0,
+     "https://www.vea.com.ar/espumante-nieto-senetiner-brut-nature-750-ml/p"
+    ],
+    "Jumbo": [
+     9850.0,
+     "https://www.jumbo.com.ar/espumante-nieto-senetiner-brut-nature-750-ml/p"
+    ],
+    "Carrefour": [
+     18635.0,
+     "https://www.carrefour.com.ar/espumante-nieto-senetiner-brut-nature-750-cc-721781/p"
+    ],
+    "ChangoMás": [
+     18450.0,
+     "https://www.masonline.com.ar/espumante-nieto-senetiner-brut-nature-750-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Blanco Sauvignon Blanc 750 Cc Las Perdices",
+   "m": "LAS PERDICES",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/766833/Vino-Blanco-Las-Perdices-Sauvignon-750-Cc-1-9375.jpg?v=638108625702000000",
+   "cadena": "Jumbo",
+   "precio": 6750.0,
+   "link": "https://www.jumbo.com.ar/vino-blanco-sauvignon-blanc-750-cc-las-perdices/p",
+   "referencia": 13500.0,
+   "precio_2da": 12570.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 46.3,
+   "score": 2315,
+   "pr": {
+    "Jumbo": [
+     6750.0,
+     "https://www.jumbo.com.ar/vino-blanco-sauvignon-blanc-750-cc-las-perdices/p"
+    ],
+    "Carrefour": [
+     12570.0,
+     "https://www.carrefour.com.ar/vino-blanco-sauvignon-blanc-las-perdices-en-lata-269-ml-699922/p"
+    ],
+    "ChangoMás": [
+     12679.0,
+     "https://www.masonline.com.ar/vino-blanco-las-perdices-sauvignon-blanc-750-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Norton Malbec 750 Ml Select",
+   "m": "SELECT",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/878665/Vino-Norton-Malbec-750-Ml-Select-1-987113.jpg?v=638894217756570000",
+   "cadena": "Jumbo",
+   "precio": 4475.0,
+   "link": "https://www.jumbo.com.ar/vino-norton-malbec-750-ml-select/p",
+   "referencia": 8950.0,
+   "precio_2da": 8309.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 46.1,
+   "score": 2307,
+   "pr": {
+    "Vea": [
+     8650.0,
+     "https://www.vea.com.ar/vino-norton-malbec-750-ml-select/p"
+    ],
+    "Jumbo": [
+     4475.0,
+     "https://www.jumbo.com.ar/vino-norton-malbec-750-ml-select/p"
+    ],
+    "Carrefour": [
+     8309.0,
+     "https://www.carrefour.com.ar/vino-tinto-norton-malbec-barrel-select-750-cc-722899/p"
+    ]
+   }
+  },
+  {
+   "n": "Aperitivo cocktail con alcohol clarea Emilia en botella 750 cc.",
+   "m": "Emilia",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823423/7790070764010_02.jpg?v=639083182067370000",
+   "cadena": "Jumbo",
+   "precio": 6475.0,
+   "link": "https://www.jumbo.com.ar/espumante-emilia-cocktail-clarea-x-750-cc/p",
+   "referencia": 12950.0,
+   "precio_2da": 12000.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 46.0,
+   "score": 2302,
+   "pr": {
+    "Carrefour": [
+     12120.0,
+     "https://www.carrefour.com.ar/aperitivo-con-alcohol-cocktail-clarea-emilia-750-ml-746899/p"
+    ],
+    "Vea": [
+     12490.0,
+     "https://www.vea.com.ar/espumante-emilia-cocktail-clarea-x-750-cc/p"
+    ],
+    "Jumbo": [
+     6475.0,
+     "https://www.jumbo.com.ar/espumante-emilia-cocktail-clarea-x-750-cc/p"
+    ],
+    "ChangoMás": [
+     12000.0,
+     "https://www.masonline.com.ar/cocktail-espumante-emilia-clarea-a-base-de-vino-750-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Espumante Salentein Blanc De Blancs 750 Ml",
+   "m": "SALENTEIN",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/927962/12410382002.jpg?v=639245827923300000",
+   "cadena": "Jumbo",
+   "precio": 10225.0,
+   "link": "https://www.jumbo.com.ar/espumante-salentein-blanc-de-blancs-750-ml/p",
+   "referencia": 20450.0,
+   "precio_2da": 18949.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 46.0,
+   "score": 2302,
+   "pr": {
+    "Vea": [
+     19890.0,
+     "https://www.vea.com.ar/espumante-salentein-blanc-de-blancs-750-ml/p"
+    ],
+    "Jumbo": [
+     10225.0,
+     "https://www.jumbo.com.ar/espumante-salentein-blanc-de-blancs-750-ml/p"
+    ],
+    "Carrefour": [
+     18950.0,
+     "https://www.carrefour.com.ar/espumante-salentein-blanc-de-blancs-750-ml-719772/p"
+    ],
+    "ChangoMás": [
+     18949.0,
+     "https://www.masonline.com.ar/espumante-salentein-blanc-de-blancs-750ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Espumante Salentein Brut Rose 750 Ml",
+   "m": "SALENTEIN",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/927964/12411453002.jpg?v=639245828455170000",
+   "cadena": "Jumbo",
+   "precio": 9825.0,
+   "link": "https://www.jumbo.com.ar/espumante-salentein-brut-rose-750-ml/p",
+   "referencia": 19650.0,
+   "precio_2da": 18199.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 46.0,
+   "score": 2301,
+   "pr": {
+    "Vea": [
+     18990.0,
+     "https://www.vea.com.ar/espumante-salentein-brut-rose-750-ml/p"
+    ],
+    "Jumbo": [
+     9825.0,
+     "https://www.jumbo.com.ar/espumante-salentein-brut-rose-750-ml/p"
+    ],
+    "Carrefour": [
+     18200.0,
+     "https://www.carrefour.com.ar/espumante-salentein-brut-rose-750-ml-719771/p"
+    ],
+    "ChangoMás": [
+     18199.0,
+     "https://www.masonline.com.ar/espumante-salentein-brut-rose-750ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino rosado Santa Julia 750 ml",
+   "m": "Santa Julia",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823557/7791728247855_02.jpg?v=639083182077700000",
+   "cadena": "Jumbo",
+   "precio": 3550.0,
+   "link": "https://www.jumbo.com.ar/vino-santa-julia-rose-750cc/p",
+   "referencia": 7100.0,
+   "precio_2da": 6559.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 45.9,
+   "score": 2294,
+   "pr": {
+    "Carrefour": [
+     6849.0,
+     "https://www.carrefour.com.ar/vino-rosado-santa-julia-750-ml-730290/p"
+    ],
+    "Vea": [
+     6790.0,
+     "https://www.vea.com.ar/vino-santa-julia-rose-750cc/p"
+    ],
+    "Jumbo": [
+     3550.0,
+     "https://www.jumbo.com.ar/vino-santa-julia-rose-750cc/p"
+    ],
+    "ChangoMás": [
+     6559.0,
+     "https://www.masonline.com.ar/vino-rosado-santa-julia-750-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino blanco Chardonnay Santa Julia 750 ml",
+   "m": "Santa Julia",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823121/7791728247800_02.jpg?v=639083181901470000",
+   "cadena": "Jumbo",
+   "precio": 3550.0,
+   "link": "https://www.jumbo.com.ar/vino-santa-julia-chardonnay-750cc/p",
+   "referencia": 7100.0,
+   "precio_2da": 6559.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 45.9,
+   "score": 2294,
+   "pr": {
+    "Carrefour": [
+     6705.0,
+     "https://www.carrefour.com.ar/vino-blanco-chardonnay-roble-santa-julia-750-ml-129666/p"
+    ],
+    "Vea": [
+     6790.0,
+     "https://www.vea.com.ar/vino-santa-julia-chardonnay-750cc/p"
+    ],
+    "Jumbo": [
+     3550.0,
+     "https://www.jumbo.com.ar/vino-santa-julia-chardonnay-750cc/p"
+    ],
+    "ChangoMás": [
+     6559.0,
+     "https://www.masonline.com.ar/vino-blanco-santa-julia-chardonnay-750-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino tinto Dulce Santa Julia 750 ml",
+   "m": "Santa Julia",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823366/7791728248265_02.jpg?v=639083182057500000",
+   "cadena": "Jumbo",
+   "precio": 4550.0,
+   "link": "https://www.jumbo.com.ar/vino-tinto-dulce-750-ml-santa-julia/p",
+   "referencia": 9100.0,
+   "precio_2da": 8389.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 45.8,
+   "score": 2288,
+   "pr": {
+    "Carrefour": [
+     8389.0,
+     "https://www.carrefour.com.ar/vino-tinto-dulce-santa-julia-en-botella-750-cc-730274/p"
+    ],
+    "Vea": [
+     8790.0,
+     "https://www.vea.com.ar/vino-tinto-dulce-750-ml-santa-julia/p"
+    ],
+    "Jumbo": [
+     4550.0,
+     "https://www.jumbo.com.ar/vino-tinto-dulce-750-ml-santa-julia/p"
+    ],
+    "ChangoMás": [
+     8389.0,
+     "https://www.masonline.com.ar/vino-tinto-dulce-santa-julia-750-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Malbec 750 Ml Las Perdices",
+   "m": "LAS PERDICES",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/645908/Vino-Tinto-Las-Perdices-Malbec-750-Cc-1-9401.jpg?v=637582878949530000",
+   "cadena": "Jumbo",
+   "precio": 6750.0,
+   "link": "https://www.jumbo.com.ar/vino-las-perdices-malbec-750-ml/p",
+   "referencia": 13500.0,
+   "precio_2da": 12445.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 45.8,
+   "score": 2288,
+   "pr": {
+    "Vea": [
+     12990.0,
+     "https://www.vea.com.ar/vino-las-perdices-malbec-750-ml/p"
+    ],
+    "Jumbo": [
+     6750.0,
+     "https://www.jumbo.com.ar/vino-las-perdices-malbec-750-ml/p"
+    ],
+    "Carrefour": [
+     12445.0,
+     "https://www.carrefour.com.ar/vino-tinto-las-perdices-malbec-botella-750-cc-696812/p"
+    ],
+    "ChangoMás": [
+     12679.0,
+     "https://www.masonline.com.ar/vino-tinto-las-perdices-malbec-750-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Malbec 750 Ml Colon",
+   "m": "COLON",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/766885/Vino-Colon-Selecto-Malbec-1-870158.jpg?v=638108625906030000",
+   "cadena": "Jumbo",
+   "precio": 3450.0,
+   "link": "https://www.jumbo.com.ar/vino-colon-selecto-malbec-750-ml/p",
+   "referencia": 6900.0,
+   "precio_2da": 6350.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 45.7,
+   "score": 2283,
+   "pr": {
+    "Vea": [
+     6890.0,
+     "https://www.vea.com.ar/vino-colon-selecto-malbec-750-ml/p"
+    ],
+    "Jumbo": [
+     3450.0,
+     "https://www.jumbo.com.ar/vino-colon-selecto-malbec-750-ml/p"
+    ],
+    "Comodín": [
+     6863.99,
+     "https://www.comodinencasa.com.ar/vino-colon-selecto-malbec-750cc/p"
+    ],
+    "Carrefour": [
+     6350.0,
+     "https://www.carrefour.com.ar/vino-tinto-malbec-colon-selecto-750-cc/p"
+    ]
+   }
+  },
+  {
+   "n": "Mascarilla Elvive Rt5 Keratin 300 Gr",
+   "m": "ELVIVE",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/792662/Mascarilla-Elvive-Repara-Total-300ml-1-994976.jpg?v=638297949751970000",
+   "cadena": "Jumbo",
+   "precio": 6775.0,
+   "link": "https://www.jumbo.com.ar/mascarilla-elvive-rt5-keratin-300-gr/p",
+   "referencia": 13550.0,
+   "precio_2da": 12469.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 45.7,
+   "score": 2283,
+   "pr": {
+    "Jumbo": [
+     6775.0,
+     "https://www.jumbo.com.ar/mascarilla-elvive-rt5-keratin-300-gr/p"
+    ],
+    "Carrefour": [
+     12469.0,
+     "https://www.carrefour.com.ar/mascarilla-elvive-rt5-keratin-300-grs-726156/p"
+    ],
+    "ChangoMás": [
+     12469.0,
+     "https://www.masonline.com.ar/tratamiento-capilar-elvive-reparacion-total-5-300ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Chenin Dulce Lata X 269 Ml Santa Julia",
+   "m": "SANTA JULIA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/933849/Vino-Chenin-Dulce-Lata-X-269-Ml-Santa-Julia-1-1066218.jpg?v=639277726047200000",
+   "cadena": "Jumbo",
+   "precio": 1725.0,
+   "link": "https://www.jumbo.com.ar/vino-chenin-dulce-lata-x-269-ml-santa-julia/p",
+   "referencia": 3450.0,
+   "precio_2da": 3160.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 45.4,
+   "score": 2271,
+   "pr": {
+    "Vea": [
+     3290.0,
+     "https://www.vea.com.ar/vino-chenin-dulce-lata-x-269-ml-santa-julia/p"
+    ],
+    "Jumbo": [
+     1725.0,
+     "https://www.jumbo.com.ar/vino-chenin-dulce-lata-x-269-ml-santa-julia/p"
+    ],
+    "Carrefour": [
+     3160.0,
+     "https://www.carrefour.com.ar/vino-blanco-chenin-dulce-santa-julia-en-lata-269-ml-764482/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Malbec 750 Ml Santa Julia",
+   "m": "SANTA JULIA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/921721/Vino-Santa-Julia-Malbec-750-Ml-1-1061462.jpg?v=639195754927200000",
+   "cadena": "Jumbo",
+   "precio": 3600.0,
+   "link": "https://www.jumbo.com.ar/vino-santa-julia-malbec-750-ml-2/p",
+   "referencia": 7200.0,
+   "precio_2da": 6559.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 45.1,
+   "score": 2256,
+   "pr": {
+    "Vea": [
+     6990.0,
+     "https://www.vea.com.ar/vino-santa-julia-malbec-750-ml-2/p"
+    ],
+    "Jumbo": [
+     3600.0,
+     "https://www.jumbo.com.ar/vino-santa-julia-malbec-750-ml-2/p"
+    ],
+    "Carrefour": [
+     6849.0,
+     "https://www.carrefour.com.ar/vino-tinto-santa-julia-malbec-750-cc-723491/p"
+    ],
+    "ChangoMás": [
+     6559.0,
+     "https://www.masonline.com.ar/vino-tinto-santa-julia-malbec-750-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Dulce Tinto Lata 269 Ml Santa Julia",
+   "m": "SANTA JULIA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/610429/Vino-Santa-Julia-Dulce-Tinto-Lata-269cc-1-854771.jpg?v=637392787768700000",
+   "cadena": "Jumbo",
+   "precio": 1575.0,
+   "link": "https://www.jumbo.com.ar/vino-dulce-tinto-lata-269-ml-santa-julia/p",
+   "referencia": 3150.0,
+   "precio_2da": 2859.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 44.9,
+   "score": 2246,
+   "pr": {
+    "Vea": [
+     3200.0,
+     "https://www.vea.com.ar/vino-dulce-tinto-lata-269-ml-santa-julia/p"
+    ],
+    "Jumbo": [
+     1575.0,
+     "https://www.jumbo.com.ar/vino-dulce-tinto-lata-269-ml-santa-julia/p"
+    ],
+    "Carrefour": [
+     2859.0,
+     "https://www.carrefour.com.ar/vino-tinto-dulce-santa-julia-lata-269-cc-40142/p"
+    ],
+    "ChangoMás": [
+     2859.0,
+     "https://www.masonline.com.ar/vino-tinto-dulce-lata-santa-julia-269-cc-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Blanco Chardonnay 750 Ml Colon",
+   "m": "COLON",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/639712/Vino-Colon-Selecto-Chardonnay-1-870160.jpg?v=637552632920130000",
+   "cadena": "Jumbo",
+   "precio": 3500.0,
+   "link": "https://www.jumbo.com.ar/vino-colon-selecto-chardonnay-0-75-lt/p",
+   "referencia": 7000.0,
+   "precio_2da": 6349.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 44.9,
+   "score": 2244,
+   "pr": {
+    "Vea": [
+     6890.0,
+     "https://www.vea.com.ar/vino-colon-selecto-chardonnay-0-75-lt/p"
+    ],
+    "Jumbo": [
+     3500.0,
+     "https://www.jumbo.com.ar/vino-colon-selecto-chardonnay-0-75-lt/p"
+    ],
+    "ChangoMás": [
+     6349.0,
+     "https://www.masonline.com.ar/vino-selecto-chardonnay-colon-750-cc-2/p"
+    ],
+    "Carrefour": [
+     6409.0,
+     "https://www.carrefour.com.ar/vino-blanco-chenin-sauvignon-blanc-colon-selecto-750-ml-681443/p"
+    ]
+   }
+  },
+  {
+   "n": "Nestlé leche condensada descremada orgánica 395 grs",
+   "m": "Nestlé",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/903869/8445290883858_E01.jpg?v=639198118737200000",
+   "cadena": "Jumbo",
+   "precio": 3200.0,
+   "link": "https://www.jumbo.com.ar/leche-condensada-descremada-organica-395-grs-nestle/p",
+   "referencia": 6400.0,
+   "precio_2da": 5800.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 44.8,
+   "score": 2241,
+   "pr": {
+    "Carrefour": [
+     5800.0,
+     "https://www.carrefour.com.ar/nestle-leche-condensada-descremada-organica-395-grs-727277/p"
+    ],
+    "Jumbo": [
+     3200.0,
+     "https://www.jumbo.com.ar/leche-condensada-descremada-organica-395-grs-nestle/p"
+    ],
+    "ChangoMás": [
+     6019.0,
+     "https://www.masonline.com.ar/leche-condensada-nestle-descremada-395-g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Malbec 750 Ml Finjamos Demencia.",
+   "m": "LAGARDE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/925238/Vino-Malbec-750-Ml-Finjamos-Demencia-1-1061042.jpg?v=639229226652300000",
+   "cadena": "Jumbo",
+   "precio": 3600.0,
+   "link": "https://www.jumbo.com.ar/vino-malbec-750-ml-finjamos-demencia/p",
+   "referencia": 7200.0,
+   "precio_2da": 6400.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 43.8,
+   "score": 2188,
+   "pr": {
+    "Vea": [
+     6900.0,
+     "https://www.vea.com.ar/vino-malbec-750-ml-finjamos-demencia/p"
+    ],
+    "Jumbo": [
+     3600.0,
+     "https://www.jumbo.com.ar/vino-malbec-750-ml-finjamos-demencia/p"
+    ],
+    "Carrefour": [
+     6400.0,
+     "https://www.carrefour.com.ar/vino-tinto-malbec-finjamos-demencia-en-botella-750-ml-753715/p"
+    ],
+    "ChangoMás": [
+     6969.0,
+     "https://www.masonline.com.ar/vino-tinto-finjamos-demencia-malbec-750-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino tinto Malbec Nampe 750 ml",
+   "m": "Nampe",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/822008/7791843008911_02.jpg?v=639083181618270000",
+   "cadena": "Jumbo",
+   "precio": 2425.0,
+   "link": "https://www.jumbo.com.ar/vino-nampe-malbec-750cc/p",
+   "referencia": 4850,
+   "precio_2da": 4307.69,
+   "baja_pct": 50.0,
+   "brecha_pct": 43.7,
+   "score": 2185,
+   "pr": {
+    "Carrefour": [
+     4629.0,
+     "https://www.carrefour.com.ar/vino-tinto-malbec-nampe-750-cc/p"
+    ],
+    "Vea": [
+     4650.0,
+     "https://www.vea.com.ar/vino-nampe-malbec-750cc/p"
+    ],
+    "Jumbo": [
+     2425.0,
+     "https://www.jumbo.com.ar/vino-nampe-malbec-750cc/p"
+    ],
+    "Comodín": [
+     4307.69,
+     "https://www.comodinencasa.com.ar/vino-nampe-malbec-x-750-cc/p"
+    ],
+    "ChangoMás": [
+     4629.0,
+     "https://www.masonline.com.ar/vino-malbec-nampe-750-cc-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino tinto Cabernet Sauvignon Nampe 750 ml",
+   "m": "Nampe",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823483/7791843008935_02.jpg?v=639083182069400000",
+   "cadena": "Jumbo",
+   "precio": 2425.0,
+   "link": "https://www.jumbo.com.ar/vino-nampe-cabernet-sauvignon-750cc/p",
+   "referencia": 4850,
+   "precio_2da": 4307.69,
+   "baja_pct": 50.0,
+   "brecha_pct": 43.7,
+   "score": 2185,
+   "pr": {
+    "Carrefour": [
+     4675.0,
+     "https://www.carrefour.com.ar/vino-tinto-cabernet-sauvignon-nampe-750-cc/p"
+    ],
+    "Vea": [
+     4650.0,
+     "https://www.vea.com.ar/vino-nampe-cabernet-sauvignon-750cc/p"
+    ],
+    "Jumbo": [
+     2425.0,
+     "https://www.jumbo.com.ar/vino-nampe-cabernet-sauvignon-750cc/p"
+    ],
+    "Comodín": [
+     4307.69,
+     "https://www.comodinencasa.com.ar/vino-nampe-cabernet-x-750-cc/p"
+    ],
+    "ChangoMás": [
+     4629.0,
+     "https://www.masonline.com.ar/vino-cabernet-sauvignon-nampe-750-cc-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Espumante Emilia Brut Rosé 750 Ml",
+   "m": "EMILIA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/799249/Espumante-Emilia-Brut-rose-1-999085.jpg?v=638345361714530000",
+   "cadena": "Jumbo",
+   "precio": 7200.0,
+   "link": "https://www.jumbo.com.ar/espumante-emilia-brut-rose-750-ml/p",
+   "referencia": 14400.0,
+   "precio_2da": 12749.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 43.5,
+   "score": 2176,
+   "pr": {
+    "Vea": [
+     13990.0,
+     "https://www.vea.com.ar/espumante-emilia-brut-rose-750-ml/p"
+    ],
+    "Jumbo": [
+     7200.0,
+     "https://www.jumbo.com.ar/espumante-emilia-brut-rose-750-ml/p"
+    ],
+    "ChangoMás": [
+     12749.0,
+     "https://www.masonline.com.ar/vino-espumante-dulce-emilia-750-cc-2/p"
+    ],
+    "Carrefour": [
+     12879.0,
+     "https://www.carrefour.com.ar/espumante-brut-rose-emilia-en-botella-750-cc-729638/p"
+    ]
+   }
+  },
+  {
+   "n": "Mascarilla Hidratación Ligera Hialurónico Pure 300 Grs Elvive",
+   "m": "ELVIVE",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/828230/Mascarilla-Elvive-Hialuronico-Pure-300-Gr-1-972349.jpg?v=638567627412530000",
+   "cadena": "Jumbo",
+   "precio": 6775.0,
+   "link": "https://www.jumbo.com.ar/mascarilla-elvive-hialuronico-pure-300-gr/p",
+   "referencia": 13550.0,
+   "precio_2da": 11989.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 43.5,
+   "score": 2174,
+   "pr": {
+    "Jumbo": [
+     6775.0,
+     "https://www.jumbo.com.ar/mascarilla-elvive-hialuronico-pure-300-gr/p"
+    ],
+    "Comodín": [
+     12791.99,
+     "https://www.comodinencasa.com.ar/crema-tratamiento-elvive-ha-pure-300gr/p"
+    ],
+    "ChangoMás": [
+     11989.0,
+     "https://www.masonline.com.ar/crema-de-tratamiento-elvive-l-oreal-paris-hialuronico-pure-300ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Espumante Curvee Brut Rose 269 Cc Mumm",
+   "m": "MUMM",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/926873/12411702001- 1.jpg?v=639241311680500000",
+   "cadena": "Jumbo",
+   "precio": 2250.0,
+   "link": "https://www.jumbo.com.ar/espumante-curvee-brut-rose-269-cc-mumm/p",
+   "referencia": 4500.0,
+   "precio_2da": 3979.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 43.5,
+   "score": 2173,
+   "pr": {
+    "Vea": [
+     4290.0,
+     "https://www.vea.com.ar/espumante-curvee-brut-rose-269-cc-mumm/p"
+    ],
+    "Jumbo": [
+     2250.0,
+     "https://www.jumbo.com.ar/espumante-curvee-brut-rose-269-cc-mumm/p"
+    ],
+    "Carrefour": [
+     3979.0,
+     "https://www.carrefour.com.ar/espumante-brut-rose-mumm-cuvee-reserv-en-lata-269-cc-745761/p"
+    ],
+    "ChangoMás": [
+     4139.0,
+     "https://www.masonline.com.ar/espumante-mumm-rose-269-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Malbec 750 Ml Alma Mora",
+   "m": "ALMA MORA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/921744/Vino-Alma-Mora-Select-Reserve-Malbec-750ml-1-1061493.jpg?v=639195861754330000",
+   "cadena": "Jumbo",
+   "precio": 5000.0,
+   "link": "https://www.jumbo.com.ar/vino-alma-mora-select-reserve-malbec-750ml-2/p",
+   "referencia": 10000.0,
+   "precio_2da": 8693.39,
+   "baja_pct": 50.0,
+   "brecha_pct": 42.5,
+   "score": 2124,
+   "pr": {
+    "Vea": [
+     9590.0,
+     "https://www.vea.com.ar/vino-alma-mora-select-reserve-malbec-750ml-2/p"
+    ],
+    "Jumbo": [
+     5000.0,
+     "https://www.jumbo.com.ar/vino-alma-mora-select-reserve-malbec-750ml-2/p"
+    ],
+    "Comodín": [
+     8693.39,
+     "https://www.comodinencasa.com.ar/vino-alma-mora-reserva-malbec-x-750cc/p"
+    ],
+    "ChangoMás": [
+     10419.0,
+     "https://www.masonline.com.ar/vino-malbec-alma-mora-reserva-x750cc-2/p"
+    ],
+    "Carrefour": [
+     10419.0,
+     "https://www.carrefour.com.ar/vino-tinto-malbec-alma-mora-reserva-750-cc/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Alma Mora Select Reserve Cabernet Sauvignon 750 Ml",
+   "m": "ALMA MORA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/766864/Vino-Alma-Mora-Select-Reserve-Cabernet-Sauvignon-750-Ml-1-243874.jpg?v=638108625826270000",
+   "cadena": "Jumbo",
+   "precio": 5000.0,
+   "link": "https://www.jumbo.com.ar/vino-alma-mora-select-reserve-cabernet-sauvignon-750-ml/p",
+   "referencia": 10000.0,
+   "precio_2da": 8693.39,
+   "baja_pct": 50.0,
+   "brecha_pct": 42.5,
+   "score": 2124,
+   "pr": {
+    "Vea": [
+     9590.0,
+     "https://www.vea.com.ar/vino-alma-mora-select-reserve-cabernet-sauvignon-750-ml/p"
+    ],
+    "Jumbo": [
+     5000.0,
+     "https://www.jumbo.com.ar/vino-alma-mora-select-reserve-cabernet-sauvignon-750-ml/p"
+    ],
+    "Comodín": [
+     8693.39,
+     "https://www.comodinencasa.com.ar/vino-alma-mora-reserva-cab-sauv-x-750cc/p"
+    ],
+    "Carrefour": [
+     10525.0,
+     "https://www.carrefour.com.ar/vino-tinto-cabernet-sauvignon-alma-mora-reserva-750-cc/p"
+    ]
+   }
+  },
+  {
+   "n": "Acondicionador Tresemmé Hydra Micro Molecular 250 ml",
+   "m": "Tresemmé",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/912706/7891150197855_01.jpg?v=639220606304500000",
+   "cadena": "Comodín",
+   "precio": 5034.89,
+   "link": "https://www.comodinencasa.com.ar/acondicionador-tresemme-hydra-mm-250ml/p",
+   "referencia": 8391.49,
+   "precio_2da": 10590.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 52.5,
+   "score": 2098,
+   "pr": {
+    "Carrefour": [
+     10800.0,
+     "https://www.carrefour.com.ar/acondicionador-tresemme-hydra-micro-molecular-250-ml-783772/p"
+    ],
+    "Vea": [
+     10590.0,
+     "https://www.vea.com.ar/acondicionador-tresemme-hydra-micro-molec-250m/p"
+    ],
+    "Jumbo": [
+     10900.0,
+     "https://www.jumbo.com.ar/acondicionador-tresemme-hydra-micro-molec-250m/p"
+    ],
+    "Comodín": [
+     5034.89,
+     "https://www.comodinencasa.com.ar/acondicionador-tresemme-hydra-mm-250ml/p"
+    ],
+    "ChangoMás": [
+     10819.0,
+     "https://www.masonline.com.ar/acondicionador-tresemme-hydra-250ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Espumante Navarro Correas Extra Brut 355 Cc",
+   "m": "NAVARRO CORREAS",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/894723/Espumante-Spark-Extra-Brut-X-355-Cc-Navarro-Correas-1-1053136.jpg?v=639027058671900000",
+   "cadena": "Jumbo",
+   "precio": 3550.0,
+   "link": "https://www.jumbo.com.ar/espumante-spark-extra-brut-x-355-cc-navarro-correas/p",
+   "referencia": 7100.0,
+   "precio_2da": 6110.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 41.9,
+   "score": 2095,
+   "pr": {
+    "Vea": [
+     7190.0,
+     "https://www.vea.com.ar/espumante-spark-extra-brut-x-355-cc-navarro-correas/p"
+    ],
+    "Jumbo": [
+     3550.0,
+     "https://www.jumbo.com.ar/espumante-spark-extra-brut-x-355-cc-navarro-correas/p"
+    ],
+    "Carrefour": [
+     6110.0,
+     "https://www.carrefour.com.ar/espumante-extra-brut-navarro-correas-en-lata-355-ml-767603/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Malbec 750 Ml Perro Callejero",
+   "m": "PERRO",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/795405/Vino-Perro-Callejero-Malbec-1-995591.jpg?v=638309290270900000",
+   "cadena": "Jumbo",
+   "precio": 5250.0,
+   "link": "https://www.jumbo.com.ar/vino-malbec-750-ml-perro-callejero/p",
+   "referencia": 10500.0,
+   "precio_2da": 8985.59,
+   "baja_pct": 50.0,
+   "brecha_pct": 41.6,
+   "score": 2079,
+   "pr": {
+    "Vea": [
+     10390.0,
+     "https://www.vea.com.ar/vino-malbec-750-ml-perro-callejero/p"
+    ],
+    "Jumbo": [
+     5250.0,
+     "https://www.jumbo.com.ar/vino-malbec-750-ml-perro-callejero/p"
+    ],
+    "Comodín": [
+     8985.59,
+     "https://www.comodinencasa.com.ar/vino-perro-callejero-blend-malbec-750cc/p"
+    ],
+    "Carrefour": [
+     10300.0,
+     "https://www.carrefour.com.ar/vino-tinto-perro-callejero-blend-de-malbec-750-cc-730737/p"
+    ],
+    "ChangoMás": [
+     9789.0,
+     "https://www.masonline.com.ar/vino-tinto-perro-callejero-blend-de-malbec-750-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino tinto Malbec Emilia 750 ml",
+   "m": "Emilia",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/822145/7790070760722_02.jpg?v=639083181685030000",
+   "cadena": "Jumbo",
+   "precio": 4750.0,
+   "link": "https://www.jumbo.com.ar/vino-emilia-malbec-750cc/p",
+   "referencia": 9500.0,
+   "precio_2da": 8100.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 41.4,
+   "score": 2068,
+   "pr": {
+    "Carrefour": [
+     9000.0,
+     "https://www.carrefour.com.ar/vinto-tinto-emilia-malbec-750-cc-721777/p"
+    ],
+    "Vea": [
+     9190.0,
+     "https://www.vea.com.ar/vino-emilia-malbec-750cc/p"
+    ],
+    "Jumbo": [
+     4750.0,
+     "https://www.jumbo.com.ar/vino-emilia-malbec-750cc/p"
+    ],
+    "ChangoMás": [
+     8100.0,
+     "https://www.masonline.com.ar/vino-tinto-emilia-malbec-750ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Nescafé Dolca Original 100 grs",
+   "m": "Dolca",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849650/8445291082199_01.jpg?v=639119693404200000",
+   "cadena": "Carrefour",
+   "precio": 5477.45,
+   "link": "https://www.carrefour.com.ar/nescafe-dolca-original-100-grs-729429/p",
+   "referencia": 9959.0,
+   "precio_2da": 9950.0,
+   "baja_pct": 45.0,
+   "brecha_pct": 45.0,
+   "score": 2023,
+   "pr": {
+    "Carrefour": [
+     5477.45,
+     "https://www.carrefour.com.ar/nescafe-dolca-original-100-grs-729429/p"
+    ],
+    "Vea": [
+     9990.0,
+     "https://www.vea.com.ar/cafe-original100-grs-nescafe-dolca/p"
+    ],
+    "Jumbo": [
+     9950.0,
+     "https://www.jumbo.com.ar/cafe-original100-grs-nescafe-dolca/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Emilia Dulce Natural Moscatel 750cc",
+   "m": "EMILIA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/791467/Vino-Emilia-Dulce-Natural-Moscatel-750cc-1-986810.jpg?v=638288338057570000",
+   "cadena": "Jumbo",
+   "precio": 4750.0,
+   "link": "https://www.jumbo.com.ar/vino-emilia-dulce-natural-moscatel-750cc/p",
+   "referencia": 9500.0,
+   "precio_2da": 7977.39,
+   "baja_pct": 50.0,
+   "brecha_pct": 40.5,
+   "score": 2023,
+   "pr": {
+    "Vea": [
+     9190.0,
+     "https://www.vea.com.ar/vino-emilia-dulce-natural-moscatel-750cc/p"
+    ],
+    "Jumbo": [
+     4750.0,
+     "https://www.jumbo.com.ar/vino-emilia-dulce-natural-moscatel-750cc/p"
+    ],
+    "Comodín": [
+     7977.39,
+     "https://www.comodinencasa.com.ar/vino-emilia-dulce-natural-moscatel-750ml/p"
+    ],
+    "Carrefour": [
+     9090.0,
+     "https://www.carrefour.com.ar/vino-blanco-dulce-chenin-chardonnay-estancion-mendoza-750-ml-740442/p"
+    ],
+    "ChangoMás": [
+     9000.0,
+     "https://www.masonline.com.ar/vino-blanco-emilia-dulce-natural-750-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Mosquita Muerta Blend De Tintas 750 Cc",
+   "m": "Mosquita Muerta",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/829141/Vino-Mosquita-Muerta-Blend-De-Tintas-750-Cc-1-1021296.jpg?v=638578750981470000",
+   "cadena": "Jumbo",
+   "precio": 12625.0,
+   "link": "https://www.jumbo.com.ar/vino-mosquita-muerta-blend-de-tintas-750-cc/p",
+   "referencia": 25250.0,
+   "precio_2da": 20633.59,
+   "baja_pct": 50.0,
+   "brecha_pct": 38.8,
+   "score": 1941,
+   "pr": {
+    "Jumbo": [
+     12625.0,
+     "https://www.jumbo.com.ar/vino-mosquita-muerta-blend-de-tintas-750-cc/p"
+    ],
+    "Comodín": [
+     20633.59,
+     "https://www.comodinencasa.com.ar/vino-mosquita-muerta-blend-tintas-750cc/p"
+    ],
+    "ChangoMás": [
+     23599.0,
+     "https://www.masonline.com.ar/vino-tinto-mosquita-muerta-blend-750-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Maní con chocolate semiamargo Bariloche 80 grs",
+   "m": "Bariloche",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/956643/7792430904555_E02.jpg?v=639281003995300000",
+   "cadena": "Carrefour",
+   "precio": 2405.0,
+   "link": "https://www.carrefour.com.ar/mani-de-chocolate-semiamargo-bariloche-80-grs-787558/p",
+   "referencia": 3700.0,
+   "precio_2da": 5290.0,
+   "baja_pct": 35.0,
+   "brecha_pct": 54.5,
+   "score": 1909,
+   "pr": {
+    "Carrefour": [
+     2405.0,
+     "https://www.carrefour.com.ar/mani-de-chocolate-semiamargo-bariloche-80-grs-787558/p"
+    ],
+    "Vea": [
+     5290.0,
+     "https://www.vea.com.ar/mani-con-chocolate-estuche-bariloche-premium-x/p"
+    ],
+    "Jumbo": [
+     5550.0,
+     "https://www.jumbo.com.ar/mani-con-chocolate-estuche-bariloche-premium-x/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino tinto Cabernet Sauvignon Emilia 750 ml",
+   "m": "Emilia",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/822151/7790070760760_02.jpg?v=639083181690030000",
+   "cadena": "Jumbo",
+   "precio": 4750.0,
+   "link": "https://www.jumbo.com.ar/vino-emilia-cabernet-sauvignon-750cc/p",
+   "referencia": 9500.0,
+   "precio_2da": 7532.79,
+   "baja_pct": 50.0,
+   "brecha_pct": 36.9,
+   "score": 1847,
+   "pr": {
+    "Carrefour": [
+     9090.0,
+     "https://www.carrefour.com.ar/vino-tinto-emilia-cabernet-sauvignon-750-cc-721780/p"
+    ],
+    "Vea": [
+     9190.0,
+     "https://www.vea.com.ar/vino-emilia-cabernet-sauvignon-750cc/p"
+    ],
+    "Jumbo": [
+     4750.0,
+     "https://www.jumbo.com.ar/vino-emilia-cabernet-sauvignon-750cc/p"
+    ],
+    "Comodín": [
+     7532.79,
+     "https://www.comodinencasa.com.ar/vino-emilia-cabernet-sauvignon-x-750-cc/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Tinto Alma Mora Cabernet Sauvignon 750 Cc",
+   "m": "ALMA MORA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/581068/Vino-Tinto-Alma-Mora-Cabernet-Sauvignon-750-Cc-1-14746.jpg?v=637225176336600000",
+   "cadena": "Jumbo",
+   "precio": 3805.0,
+   "link": "https://www.jumbo.com.ar/vino-tinto-alma-mora-cabernet-sauvignon-750-cc/p",
+   "referencia": 7567.0,
+   "precio_2da": 5790.0,
+   "baja_pct": 49.7,
+   "brecha_pct": 34.3,
+   "score": 1704,
+   "pr": {
+    "Vea": [
+     5790.0,
+     "https://www.vea.com.ar/vino-tinto-alma-mora-cabernet-sauvignon-750-cc/p"
+    ],
+    "Jumbo": [
+     3805.0,
+     "https://www.jumbo.com.ar/vino-tinto-alma-mora-cabernet-sauvignon-750-cc/p"
+    ],
+    "ChangoMás": [
+     7799.0,
+     "https://www.masonline.com.ar/vino-cabernet-sauvignon-alma-mora-750-cc-2/p"
+    ],
+    "Carrefour": [
+     8410.0,
+     "https://www.carrefour.com.ar/vino-tinto-cabernet-sauvignon-alma-mora-750-cc/p"
+    ],
+    "Comodín": [
+     7420.39,
+     "https://www.comodinencasa.com.ar/vino-alma-mora-cabern-suavig-x-750-cc/p"
     ]
    }
   },
@@ -190,180 +2198,122 @@
    }
   },
   {
-   "n": "Shampoo Control Caspa X 415 Ml Tio Nacho",
-   "m": "Tio Nacho",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/906484/Shampoo-Control-Caspa-X-415-Ml-Tio-Nacho-1-1038091.jpg?v=639123827189700000",
-   "cadena": "Carrefour",
-   "precio": 7140.0,
-   "link": "https://www.carrefour.com.ar/shampoo-anticaspa-tio-nacho-propoleo-415-ml-761569/p",
-   "referencia": 11900.0,
-   "precio_2da": 12290.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 41.9,
-   "score": 1676,
-   "pr": {
-    "Vea": [
-     12290.0,
-     "https://www.vea.com.ar/shampoo-control-caspa-x-415-ml-tio-nacho-2/p"
-    ],
-    "Jumbo": [
-     12700.0,
-     "https://www.jumbo.com.ar/shampoo-control-caspa-x-415-ml-tio-nacho-2/p"
-    ],
-    "Carrefour": [
-     7140.0,
-     "https://www.carrefour.com.ar/shampoo-anticaspa-tio-nacho-propoleo-415-ml-761569/p"
-    ]
-   }
-  },
-  {
-   "n": "Bebida isotónica Gatorade Naranja 1,25 lts",
-   "m": "Gatorade",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/372563/7792170110551_E01.jpg?v=638303146069700000",
-   "cadena": "Carrefour",
-   "precio": 2400.0,
-   "link": "https://www.carrefour.com.ar/bebida-isotonica-gatorade-naranja-125-lts-449921/p",
-   "referencia": 4120.0,
-   "precio_2da": 3999.0,
-   "baja_pct": 41.7,
-   "brecha_pct": 40.0,
-   "score": 1669,
-   "pr": {
-    "Carrefour": [
-     2400.0,
-     "https://www.carrefour.com.ar/bebida-isotonica-gatorade-naranja-125-lts-449921/p"
-    ],
-    "Vea": [
-     4312.0,
-     "https://www.vea.com.ar/isotonico-gatorade-naranja-1-25lt/p"
-    ],
-    "Jumbo": [
-     4360.0,
-     "https://www.jumbo.com.ar/isotonico-gatorade-naranja-1-25lt/p"
-    ],
-    "ChangoMás": [
-     3999.0,
-     "https://www.masonline.com.ar/bebida-isotonica-naranja-gatorade-1-25-lt-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Acondicionador Engrosador Doypack 400 Ml Tio Nacho",
-   "m": "Tio Nacho",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/916169/7798140257752-1.jpg?v=639155929120730000",
-   "cadena": "Carrefour",
-   "precio": 4980.0,
-   "link": "https://www.carrefour.com.ar/acondicionador-tio-nacho-engrosador-recargable-doypack-400-ml-724443/p",
-   "referencia": 8300.0,
-   "precio_2da": 8359.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 40.4,
-   "score": 1617,
-   "pr": {
-    "Jumbo": [
-     8450.0,
-     "https://www.jumbo.com.ar/acondicionador-engrosador-doypack-400-ml-tio-nacho/p"
-    ],
-    "Comodín": [
-     8598.79,
-     "https://www.comodinencasa.com.ar/acondicionador-tio-nacho-engros-dp-400ml/p"
-    ],
-    "Carrefour": [
-     4980.0,
-     "https://www.carrefour.com.ar/acondicionador-tio-nacho-engrosador-recargable-doypack-400-ml-724443/p"
-    ],
-    "ChangoMás": [
-     8359.0,
-     "https://www.masonline.com.ar/acondicionador-tio-nacho-engrosador-400-ml-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Bebida Frizzante Sabor Blue 473 Cc Frizze",
-   "m": "FRIZZE",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/863164/Frizante-Frizze-Blue-473cc-1-879974.jpg?v=638798097661800000",
+   "n": "Vino Dada Art 1 Vainilla 750cc",
+   "m": "DADA",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/639566/Vino-Tinto-Dad-N-1-Vainilla-750-Cc-1-239844.jpg?v=637552632264400000",
    "cadena": "Jumbo",
-   "precio": 1450.0,
-   "link": "https://www.jumbo.com.ar/frizante-frizze-blue-473cc/p",
-   "referencia": 2175.0,
-   "precio_2da": 2789.0,
+   "precio": 4025.0,
+   "link": "https://www.jumbo.com.ar/vino-dada-art-1-vainilla-750cc/p",
+   "referencia": 8050.0,
+   "precio_2da": 5991.75,
+   "baja_pct": 50.0,
+   "brecha_pct": 32.8,
+   "score": 1641,
+   "pr": {
+    "Jumbo": [
+     4025.0,
+     "https://www.jumbo.com.ar/vino-dada-art-1-vainilla-750cc/p"
+    ],
+    "Comodín": [
+     7053.29,
+     "https://www.comodinencasa.com.ar/vino-finca-las-moras-dada-vainilla-x750c/p"
+    ],
+    "Carrefour": [
+     8069.0,
+     "https://www.carrefour.com.ar/vino-tinto-malbec-bonarda-dada-n1-750-cc/p"
+    ],
+    "ChangoMás": [
+     5991.75,
+     "https://www.masonline.com.ar/vino-tinto-bonarda-malbec-1-vainilla-dada-750cc-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Chocolate KitKat Blanco 41.5gr",
+   "m": "Kitkat",
+   "i": "https://alberdisa.vteximg.com.br/arquivos/ids/174133/Chocolate-KitKat-Blanco-41.5gr.png?v=638150030720000000",
+   "cadena": "Carrefour",
+   "precio": 1533.95,
+   "link": "https://www.carrefour.com.ar/oblea-kitkat-white-4-fingers-41-5-grs-725004/p",
+   "referencia": 2789.0,
+   "precio_2da": 2409.69,
+   "baja_pct": 45.0,
+   "brecha_pct": 36.3,
+   "score": 1635,
+   "pr": {
+    "Comodín": [
+     2409.69,
+     "https://www.comodinencasa.com.ar/chocolate-kitkat-blanco-41-5gr-2/p"
+    ],
+    "Carrefour": [
+     1533.95,
+     "https://www.carrefour.com.ar/oblea-kitkat-white-4-fingers-41-5-grs-725004/p"
+    ],
+    "ChangoMás": [
+     2899.0,
+     "https://www.masonline.com.ar/oblea-kitkat-white-4-fingers-41-5gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Shampoo Chicle 350 Ml Kids Algabo",
+   "m": "ALGABO",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/862713/Shampoo-Chicle-350-Ml-Kids-Algabo-1-101223.jpg?v=638797450283970000",
+   "cadena": "Jumbo",
+   "precio": 2225.0,
+   "link": "https://www.jumbo.com.ar/shampoo-chicle-350-ml-kids-algabo/p",
+   "referencia": 3337.5,
+   "precio_2da": 4199.0,
    "baja_pct": 33.3,
-   "brecha_pct": 48.0,
-   "score": 1600,
+   "brecha_pct": 47.0,
+   "score": 1567,
    "pr": {
     "Vea": [
-     2790.0,
-     "https://www.vea.com.ar/frizante-frizze-blue-473cc/p"
+     4199.0,
+     "https://www.vea.com.ar/shampoo-chicle-350-ml-kids-algabo/p"
     ],
     "Jumbo": [
-     1450.0,
-     "https://www.jumbo.com.ar/frizante-frizze-blue-473cc/p"
+     2225.0,
+     "https://www.jumbo.com.ar/shampoo-chicle-350-ml-kids-algabo/p"
     ],
-    "Carrefour": [
-     2789.0,
-     "https://www.carrefour.com.ar/frizante-frizze-blue-evolution-lata-473-cc/p"
+    "Comodín": [
+     4333.69,
+     "https://www.comodinencasa.com.ar/shampoo-algabo-kids-chicle-350ml/p"
     ]
    }
   },
   {
-   "n": "Shampoo Dove Oleo Nutricion 200 Ml",
-   "m": "DOVE",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/919899/13711211001.jpg?v=639179987113430000",
-   "cadena": "Carrefour",
-   "precio": 3234.0,
-   "link": "https://www.carrefour.com.ar/shampoo-dove-nutricion-tri-oleos-200-ml-718524/p",
-   "referencia": 5390.0,
-   "precio_2da": 5379.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 39.9,
-   "score": 1595,
+   "n": "Vino tinto Malbec Alma Mora 750 ml",
+   "m": "Alma Mora",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823626/7790240042108_02.jpg?v=639083182079970000",
+   "cadena": "Jumbo",
+   "precio": 3805.0,
+   "link": "https://www.jumbo.com.ar/vino-alma-mora-malbec-750cc/p",
+   "referencia": 7567.0,
+   "precio_2da": 5517.0,
+   "baja_pct": 49.7,
+   "brecha_pct": 31.0,
+   "score": 1543,
    "pr": {
+    "Carrefour": [
+     8410.0,
+     "https://www.carrefour.com.ar/vino-tinto-malbec-alma-mora-750-cc/p"
+    ],
     "Vea": [
-     6690.0,
-     "https://www.vea.com.ar/shampoo-dove-oleo-nutricion-200-ml/p"
+     5517.0,
+     "https://www.vea.com.ar/vino-alma-mora-malbec-750cc/p"
+    ],
+    "Jumbo": [
+     3805.0,
+     "https://www.jumbo.com.ar/vino-alma-mora-malbec-750cc/p"
     ],
     "Comodín": [
-     5774.09,
-     "https://www.comodinencasa.com.ar/shampoo-dove-oleo-nutricion-200ml/p"
-    ],
-    "Carrefour": [
-     3234.0,
-     "https://www.carrefour.com.ar/shampoo-dove-nutricion-tri-oleos-200-ml-718524/p"
+     7420.39,
+     "https://www.comodinencasa.com.ar/vino-alma-mora-malbec-x-750-cc/p"
     ],
     "ChangoMás": [
-     5379.0,
-     "https://www.masonline.com.ar/shampoo-dove-oleo-nutricion-200-ml-2-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Acondicionadorpantene Restauracion 700ml",
-   "m": "PANTENE",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/917142/Acondicionadorpantene-Restauracion-700ml-1-1058403.jpg?v=639160222344200000",
-   "cadena": "Carrefour",
-   "precio": 10374.0,
-   "link": "https://www.carrefour.com.ar/acondicionador-pantene-restauracion-700-ml-778780/p",
-   "referencia": 17290.0,
-   "precio_2da": 16987.39,
-   "baja_pct": 40.0,
-   "brecha_pct": 38.9,
-   "score": 1557,
-   "pr": {
-    "Vea": [
-     18990.0,
-     "https://www.vea.com.ar/acondicionadorpantene-restauracion-700ml/p"
-    ],
-    "Comodín": [
-     16987.39,
-     "https://www.comodinencasa.com.ar/acondicionador-pantene-restaurac-700ml/p"
-    ],
-    "ChangoMás": [
-     17279.0,
-     "https://www.masonline.com.ar/acondicionador-pantene-restauracion-700ml/p"
-    ],
-    "Carrefour": [
-     10374.0,
-     "https://www.carrefour.com.ar/acondicionador-pantene-restauracion-700-ml-778780/p"
+     7799.0,
+     "https://www.masonline.com.ar/vino-malbec-alma-mora-750-cc-2/p"
     ]
    }
   },
@@ -391,6 +2341,149 @@
     "ChangoMás": [
      2399.0,
      "https://www.masonline.com.ar/fideos-tallarin-lucchetti-500-g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Puramun Malbec 750 Ml",
+   "m": "PURAMUN",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/788657/Vino-Puramun-Malbec-750-Ml-1-889779.jpg?v=638254641761770000",
+   "cadena": "Jumbo",
+   "precio": 7950.0,
+   "link": "https://www.jumbo.com.ar/vino-puramun-malbec-750-ml/p",
+   "referencia": 15900.0,
+   "precio_2da": 11474.25,
+   "baja_pct": 50.0,
+   "brecha_pct": 30.7,
+   "score": 1536,
+   "pr": {
+    "Jumbo": [
+     7950.0,
+     "https://www.jumbo.com.ar/vino-puramun-malbec-750-ml/p"
+    ],
+    "ChangoMás": [
+     11474.25,
+     "https://www.masonline.com.ar/vino-puramun-malbec-750ml-2/p"
+    ],
+    "Carrefour": [
+     15300.0,
+     "https://www.carrefour.com.ar/vino-tinto-puramun-malbec-750-cc-699014/p"
+    ]
+   }
+  },
+  {
+   "n": "Oblea Kitkat Dark 4 Fingers 41,5 grs",
+   "m": "Kit Kat",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/779682/7891000379073_E01.jpg?v=639010590494270000",
+   "cadena": "Carrefour",
+   "precio": 1595.0,
+   "link": "https://www.carrefour.com.ar/oblea-kitkat-dark-4-fingers-41-5-grs-725005/p",
+   "referencia": 2900.0,
+   "precio_2da": 2409.69,
+   "baja_pct": 45.0,
+   "brecha_pct": 33.8,
+   "score": 1521,
+   "pr": {
+    "Carrefour": [
+     1595.0,
+     "https://www.carrefour.com.ar/oblea-kitkat-dark-4-fingers-41-5-grs-725005/p"
+    ],
+    "Comodín": [
+     2409.69,
+     "https://www.comodinencasa.com.ar/chocolate-kitkat-dark-41-5gr-2/p"
+    ],
+    "ChangoMás": [
+     2899.0,
+     "https://www.masonline.com.ar/oblea-kitkat-dark-4-fingers-41-5gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Lavandina Anti Splash 2 Lts Ayudín",
+   "m": "AYUDIN",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/678951/Lavandina-Ayud-n-Anti-splash-2-L-1-858272.jpg?v=637739051347970000",
+   "cadena": "Carrefour",
+   "precio": 2600.0,
+   "link": "https://www.carrefour.com.ar/lavandina-ayudin-anti-splash-2-l/p",
+   "referencia": 4000.0,
+   "precio_2da": 4590.0,
+   "baja_pct": 35.0,
+   "brecha_pct": 43.4,
+   "score": 1517,
+   "pr": {
+    "Vea": [
+     4590.0,
+     "https://www.vea.com.ar/lavandina-ayudin-anti-splash-2lt/p"
+    ],
+    "Jumbo": [
+     4850.0,
+     "https://www.jumbo.com.ar/lavandina-ayudin-anti-splash-2lt/p"
+    ],
+    "Comodín": [
+     4701.89,
+     "https://www.comodinencasa.com.ar/lavandina-ayudin-tradicional-antisp-2lt/p"
+    ],
+    "Carrefour": [
+     2600.0,
+     "https://www.carrefour.com.ar/lavandina-ayudin-anti-splash-2-l/p"
+    ]
+   }
+  },
+  {
+   "n": "Lavandina Ayudin Glaciar Triple Poder 2l",
+   "m": "AYUDIN",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/624185/Lav-Ayudin-Pureza-Glaciar-Triple-Pod-2l-1-858806.jpg?v=637505976781630000",
+   "cadena": "Carrefour",
+   "precio": 2080.0,
+   "link": "https://www.carrefour.com.ar/lavandina-ayudin-triple-poder-pureza-glaciar-2-l-675804/p",
+   "referencia": 3200.0,
+   "precio_2da": 3660.79,
+   "baja_pct": 35.0,
+   "brecha_pct": 43.2,
+   "score": 1511,
+   "pr": {
+    "Vea": [
+     3890.0,
+     "https://www.vea.com.ar/lavandina-ayudin-glaciar-triple-poder-2l/p"
+    ],
+    "Jumbo": [
+     4400.0,
+     "https://www.jumbo.com.ar/lavandina-ayudin-glaciar-triple-poder-2l/p"
+    ],
+    "Comodín": [
+     3660.79,
+     "https://www.comodinencasa.com.ar/lavandina-ayudin-frag-multis-pureza-2lt/p"
+    ],
+    "Carrefour": [
+     2080.0,
+     "https://www.carrefour.com.ar/lavandina-ayudin-triple-poder-pureza-glaciar-2-l-675804/p"
+    ]
+   }
+  },
+  {
+   "n": "Shampoo Fructis Recarga Nutritiva 200 ml",
+   "m": "Fructis",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/921558/7509552922288_01.jpg?v=639238663574900000",
+   "cadena": "Carrefour",
+   "precio": 4103.4,
+   "link": "https://www.carrefour.com.ar/shampoo-fructis-recarga-nutritiva-200-ml-728197/p",
+   "referencia": 6839.0,
+   "precio_2da": 6589.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 37.7,
+   "score": 1509,
+   "pr": {
+    "Carrefour": [
+     4103.4,
+     "https://www.carrefour.com.ar/shampoo-fructis-recarga-nutritiva-200-ml-728197/p"
+    ],
+    "ChangoMás": [
+     6589.0,
+     "https://www.masonline.com.ar/shampoo-fructis-recarga-nutritiva-200ml-2/p"
+    ],
+    "Comodín": [
+     7064.79,
+     "https://www.comodinencasa.com.ar/shampoo-fructis-recarga-nutritiva-200ml/p"
     ]
    }
   },
