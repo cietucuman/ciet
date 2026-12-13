@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-12",
- "actualizado": "2026-12-12 05:01",
+ "actualizado": "2026-12-12 18:48",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -21,7 +21,7 @@
   "2026-12-11",
   "2026-12-12"
  ],
- "total": 75,
+ "total": 86,
  "ofertas": [
   {
    "n": "Salsa Inglesa Vanoli 180 Ml",
@@ -116,13 +116,13 @@
    "precio": 525.0,
    "link": "https://www.jumbo.com.ar/jabon-lux-botan-rosas-francesas-x120g/p",
    "referencia": 1137.5,
-   "precio_2da": 1244.25,
+   "precio_2da": 1200.0,
    "baja_pct": 53.8,
-   "brecha_pct": 57.8,
-   "score": 3113,
+   "brecha_pct": 56.2,
+   "score": 3029,
    "pr": {
     "Carrefour": [
-     1244.25,
+     1200.0,
      "https://www.carrefour.com.ar/jabon-en-barra-lux-rodas-francesas-120-grs-740517/p"
     ],
     "Jumbo": [
@@ -163,6 +163,122 @@
    }
   },
   {
+   "n": "Cepillo de dientes Kolynos master plus 1 uni",
+   "m": "Kolynos",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/477728/7753442000390_01.jpg?v=638441171476030000",
+   "cadena": "Jumbo",
+   "precio": 795.0,
+   "link": "https://www.jumbo.com.ar/cepillo-dental-kolynos-master/p",
+   "referencia": 2650.0,
+   "precio_2da": 1245.0,
+   "baja_pct": 70.0,
+   "brecha_pct": 36.1,
+   "score": 2530,
+   "pr": {
+    "Carrefour": [
+     2500.0,
+     "https://www.carrefour.com.ar/cepillo-de-dientes-kolynos-master-plus-1-uni-727090/p"
+    ],
+    "Vea": [
+     1245.0,
+     "https://www.vea.com.ar/cepillo-dental-kolynos-master/p"
+    ],
+    "Jumbo": [
+     795.0,
+     "https://www.jumbo.com.ar/cepillo-dental-kolynos-master/p"
+    ],
+    "Comodín": [
+     3085.69,
+     "https://www.comodinencasa.com.ar/cepillo-dental-kolynos-master-plus/p"
+    ],
+    "ChangoMás": [
+     1695.85,
+     "https://www.masonline.com.ar/cepillo-de-dientes-kolynos-master-plus-1u-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Maní Tostado Sin Sal Mani King 100 Gr",
+   "m": "MANI KING",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/788473/Man-Mani-King-Tostado-Sin-Sal-X-100g-1-976834.jpg?v=638253789976300000",
+   "cadena": "Vea",
+   "precio": 745.0,
+   "link": "https://www.vea.com.ar/mani-tostado-sin-sal-mani-king-100-gr/p",
+   "referencia": 1490.0,
+   "precio_2da": 1500.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 50.3,
+   "score": 2517,
+   "pr": {
+    "Vea": [
+     745.0,
+     "https://www.vea.com.ar/mani-tostado-sin-sal-mani-king-100-gr/p"
+    ],
+    "Jumbo": [
+     1500.0,
+     "https://www.jumbo.com.ar/mani-tostado-sin-sal-mani-king-100-gr/p"
+    ],
+    "ChangoMás": [
+     1549.0,
+     "https://www.masonline.com.ar/mani-tostado-mani-king-sin-piel-100-g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Maní Tostado sin Piel 350 Grs Mani King",
+   "m": "MANI KING",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/789934/Man-Mani-King-Tostado-Sin-Piel-X350g-1-986070.jpg?v=638270193715500000",
+   "cadena": "Vea",
+   "precio": 2345.0,
+   "link": "https://www.vea.com.ar/mani-tostado-sin-piel-mani-king-350-gr/p",
+   "referencia": 4690.0,
+   "precio_2da": 4700.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 50.1,
+   "score": 2505,
+   "pr": {
+    "Vea": [
+     2345.0,
+     "https://www.vea.com.ar/mani-tostado-sin-piel-mani-king-350-gr/p"
+    ],
+    "Jumbo": [
+     4800.0,
+     "https://www.jumbo.com.ar/mani-tostado-sin-piel-mani-king-350-gr/p"
+    ],
+    "Carrefour": [
+     4700.0,
+     "https://www.carrefour.com.ar/mani-pelado-tostado-king-sin-sal-dp-350-g-727373/p"
+    ]
+   }
+  },
+  {
+   "n": "Maní salado con piel King 100 g.",
+   "m": "King",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/904469/7798151953391_E02.jpg?v=639199035052270000",
+   "cadena": "Vea",
+   "precio": 745.0,
+   "link": "https://www.vea.com.ar/mani-salado-con-piel-mani-king-100-gr/p",
+   "referencia": 1490.0,
+   "precio_2da": 1490.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 50.0,
+   "score": 2500,
+   "pr": {
+    "Carrefour": [
+     1490.0,
+     "https://www.carrefour.com.ar/mani-salado-con-piel-king-100-g-723559/p"
+    ],
+    "Vea": [
+     745.0,
+     "https://www.vea.com.ar/mani-salado-con-piel-mani-king-100-gr/p"
+    ],
+    "ChangoMás": [
+     1549.0,
+     "https://www.masonline.com.ar/mani-salado-mani-king-con-piel-100-g-2/p"
+    ]
+   }
+  },
+  {
    "n": "Alfajor De Pasta De Maní Y Chocolate 150 Gr X 3 Un Happy Food",
    "m": "happy food",
    "i": "https://veaargentina.vtexassets.com/arquivos/ids/777279/Alfajor-Con-Mani-Happy-Food-X3-150gr-1-956774.jpg?v=638174289895970000",
@@ -186,33 +302,6 @@
     "Carrefour": [
      5190.0,
      "https://www.carrefour.com.ar/alfajor-happy-food-relleno-de-mani-sin-tacc-3x-50-g-699926/p"
-    ]
-   }
-  },
-  {
-   "n": "Maní Tostado Sin Sal Mani King 100 Gr",
-   "m": "MANI KING",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/788473/Man-Mani-King-Tostado-Sin-Sal-X-100g-1-976834.jpg?v=638253789976300000",
-   "cadena": "Vea",
-   "precio": 745.0,
-   "link": "https://www.vea.com.ar/mani-tostado-sin-sal-mani-king-100-gr/p",
-   "referencia": 1490.0,
-   "precio_2da": 1489.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 50.0,
-   "score": 2498,
-   "pr": {
-    "Vea": [
-     745.0,
-     "https://www.vea.com.ar/mani-tostado-sin-sal-mani-king-100-gr/p"
-    ],
-    "Jumbo": [
-     1500.0,
-     "https://www.jumbo.com.ar/mani-tostado-sin-sal-mani-king-100-gr/p"
-    ],
-    "ChangoMás": [
-     1489.0,
-     "https://www.masonline.com.ar/mani-tostado-mani-king-sin-piel-100-g-2/p"
     ]
    }
   },
@@ -395,6 +484,37 @@
    }
   },
   {
+   "n": "Maní frito salado Maní King 100 g.",
+   "m": "Maní King",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/904467/7798151953384_E02.jpg?v=639199034707700000",
+   "cadena": "Vea",
+   "precio": 745.0,
+   "link": "https://www.vea.com.ar/mani-salado-sin-piel-mani-king-100-gr/p",
+   "referencia": 1490.0,
+   "precio_2da": 1320.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 43.6,
+   "score": 2178,
+   "pr": {
+    "Carrefour": [
+     1320.0,
+     "https://www.carrefour.com.ar/mani-frito-salado-mani-king-100-g-723557/p"
+    ],
+    "Vea": [
+     745.0,
+     "https://www.vea.com.ar/mani-salado-sin-piel-mani-king-100-gr/p"
+    ],
+    "Jumbo": [
+     1500.0,
+     "https://www.jumbo.com.ar/mani-salado-sin-piel-mani-king-100-gr/p"
+    ],
+    "Comodín": [
+     1397.79,
+     "https://www.comodinencasa.com.ar/mani-maniking-frito-salado-sin-piel-100g/p"
+    ]
+   }
+  },
+  {
    "n": "Alfajores Cachafaz mixto 12 u.",
    "m": "Cachafaz",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/915510/7798128000509_E02.jpg?v=639226798909700000",
@@ -488,6 +608,33 @@
    }
   },
   {
+   "n": "Vino Malbec 0% Alcohol 750 Ml Nieto Senetiner",
+   "m": "NIETO & SENETINER",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/924248/Vino-Senetiner-0malbec-pinot-Noir-750ml-Nieto-2-1062028.jpg?v=639286448128530000",
+   "cadena": "Carrefour",
+   "precio": 6900.0,
+   "link": "https://www.carrefour.com.ar/vino-tinto-sin-alcohol-nieto-senetiner-pinot-noir-750-ml-779221/p",
+   "referencia": 11500.0,
+   "precio_2da": 13672.19,
+   "baja_pct": 40.0,
+   "brecha_pct": 49.5,
+   "score": 1981,
+   "pr": {
+    "Jumbo": [
+     16013.99,
+     "https://www.jumbo.com.ar/vino-malbec-0-alcohol-750-ml-nieto-senetiner/p"
+    ],
+    "Comodín": [
+     13672.19,
+     "https://www.comodinencasa.com.ar/vino-nieto-senetiner-0-alcohol-m-p-750ml/p"
+    ],
+    "Carrefour": [
+     6900.0,
+     "https://www.carrefour.com.ar/vino-tinto-sin-alcohol-nieto-senetiner-pinot-noir-750-ml-779221/p"
+    ]
+   }
+  },
+  {
    "n": "Vino tinto Cabernet Sauvignon Emilia 750 ml",
    "m": "Emilia",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/822151/7790070760760_02.jpg?v=639083181690030000",
@@ -523,64 +670,118 @@
    }
   },
   {
-   "n": "Shampoo Dove Ritual De Reparación Coco 200 Ml",
-   "m": "DOVE",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/935071/13711213001.jpg?v=639282795383930000",
+   "n": "Shampoo Fructis Recarga Nutritiva 350 ml",
+   "m": "Fructis",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/921566/7509552922271_01.jpg?v=639238666843030000",
    "cadena": "Carrefour",
-   "precio": 3234.0,
-   "link": "https://www.carrefour.com.ar/shampoo-dove-humectacion-coco-y-antioxi-200-ml-718526/p",
-   "referencia": 5390.0,
-   "precio_2da": 5981.09,
+   "precio": 4800.0,
+   "link": "https://www.carrefour.com.ar/shampoo-fructis-recarga-nutritiva-350-ml-728204/p",
+   "referencia": 8000.0,
+   "precio_2da": 9305.99,
    "baja_pct": 40.0,
-   "brecha_pct": 45.9,
-   "score": 1837,
+   "brecha_pct": 48.4,
+   "score": 1937,
    "pr": {
-    "Vea": [
-     6690.0,
-     "https://www.vea.com.ar/shampoo-dove-ritual-de-reparacion-coco-200-ml/p"
+    "Carrefour": [
+     4800.0,
+     "https://www.carrefour.com.ar/shampoo-fructis-recarga-nutritiva-350-ml-728204/p"
     ],
     "Jumbo": [
-     7000.0,
-     "https://www.jumbo.com.ar/shampoo-dove-ritual-de-reparacion-coco-200-ml/p"
+     9400.0,
+     "https://www.jumbo.com.ar/shampoo-fructis-regarga-nutritiva-350ml/p"
     ],
     "Comodín": [
-     5981.09,
-     "https://www.comodinencasa.com.ar/shampoo-dove-ritual-de-reparac-200ml/p"
-    ],
-    "Carrefour": [
-     3234.0,
-     "https://www.carrefour.com.ar/shampoo-dove-humectacion-coco-y-antioxi-200-ml-718526/p"
+     9305.99,
+     "https://www.comodinencasa.com.ar/shampoo-fructis-recarga-nutritiva-350ml/p"
     ]
    }
   },
   {
-   "n": "Pasta dental Colgate triple acción extra blancura 90 grs",
-   "m": "Colgate",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/990463/7509546056098_01.jpg?v=639306106787870000",
-   "cadena": "ChangoMás",
-   "precio": 2404.35,
-   "link": "https://www.masonline.com.ar/crema-dental-colgate-triple-accion-extra-blancura-75ml/p",
-   "referencia": 3699.0,
-   "precio_2da": 4893.19,
-   "baja_pct": 35.0,
-   "brecha_pct": 50.9,
-   "score": 1780,
+   "n": "Vino Tinto Malbec Reserva 750 Cc Santa Julia",
+   "m": "SANTA JULIA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/800535/Vino-Santa-Julia-Rva-Malbec-750cc-1-1000062.jpg?v=638355731093900000",
+   "cadena": "Vea",
+   "precio": 5100.0,
+   "link": "https://www.vea.com.ar/vino-santa-julia-rva-malbec-750cc/p",
+   "referencia": 8500.01,
+   "precio_2da": 9889.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 48.4,
+   "score": 1937,
    "pr": {
-    "Carrefour": [
-     5400.0,
-     "https://www.carrefour.com.ar/pasta-dental-colgate-triple-accion-extra-blancura-90-grs-552635/p"
+    "Vea": [
+     5100.0,
+     "https://www.vea.com.ar/vino-santa-julia-rva-malbec-750cc/p"
     ],
-    "Jumbo": [
-     5200.0,
-     "https://www.jumbo.com.ar/pasta-dental-triple-accion-extra-blancura-90-grs-colgate/p"
+    "Carrefour": [
+     10009.0,
+     "https://www.carrefour.com.ar/vino-tinto-santa-julia-reserva-malbec-en-botella-750-cc-730270/p"
     ],
     "ChangoMás": [
-     2404.35,
-     "https://www.masonline.com.ar/crema-dental-colgate-triple-accion-extra-blancura-75ml/p"
+     9889.0,
+     "https://www.masonline.com.ar/vino-tinto-santa-julia-reserva-malbec-750-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Papel higiénico hoja simple Elegante 4 x 30 m.",
+   "m": "Elegante",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/420259/7793344904143-_02.jpg?v=638362625874330000",
+   "cadena": "Carrefour",
+   "precio": 1425.0,
+   "link": "https://www.carrefour.com.ar/papel-higienico-hoja-simple-elegante-4-x-30-m/p",
+   "referencia": 2669.0,
+   "precio_2da": 2349.0,
+   "baja_pct": 46.6,
+   "brecha_pct": 39.3,
+   "score": 1833,
+   "pr": {
+    "Carrefour": [
+     1425.0,
+     "https://www.carrefour.com.ar/papel-higienico-hoja-simple-elegante-4-x-30-m/p"
+    ],
+    "Vea": [
+     2590.0,
+     "https://www.vea.com.ar/papel-higienico-elegante-simple-hoja-4x30m/p"
+    ],
+    "Jumbo": [
+     2600.0,
+     "https://www.jumbo.com.ar/papel-higienico-elegante-simple-hoja-4x30m/p"
+    ],
+    "ChangoMás": [
+     2349.0,
+     "https://www.masonline.com.ar/papel-higienico-elegante-blanco-hoja-simple-3x30mts-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Shampoo Dove Regeneración + Retinol 650 ml",
+   "m": "Dove",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/978344/7791293052007_01.jpg?v=639289004617870000",
+   "cadena": "Carrefour",
+   "precio": 9534.0,
+   "link": "https://www.carrefour.com.ar/shampoo-dove-regeneracion-retinol-650-ml-778718/p",
+   "referencia": 17695.0,
+   "precio_2da": 15445.09,
+   "baja_pct": 46.1,
+   "brecha_pct": 38.3,
+   "score": 1765,
+   "pr": {
+    "Carrefour": [
+     9534.0,
+     "https://www.carrefour.com.ar/shampoo-dove-regeneracion-retinol-650-ml-778718/p"
+    ],
+    "Vea": [
+     17390.0,
+     "https://www.vea.com.ar/shampoo-regeneracion-retinol-650-ml-dove/p"
     ],
     "Comodín": [
-     4893.19,
-     "https://www.comodinencasa.com.ar/crema-dental-colgate-t-a-xtra-blanc-90g/p"
+     15445.09,
+     "https://www.comodinencasa.com.ar/shampoo-dove-regeneracion-650ml/p"
+    ],
+    "ChangoMás": [
+     17699.0,
+     "https://www.masonline.com.ar/shampoo-dove-regeneracion-650-ml/p"
     ]
    }
   },
@@ -608,6 +809,33 @@
     "Jumbo": [
      2000.0,
      "https://www.jumbo.com.ar/chocolate-leche-suave-y-cremoso-x-22-gr-nestle/p"
+    ]
+   }
+  },
+  {
+   "n": "Gomitas Yummy Moritas 30 G",
+   "m": "YUMMY",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/701613/Gomitas-Yummy-Moritas-30-G-1-888342.jpg?v=637889278085270000",
+   "cadena": "Vea",
+   "precio": 486.0,
+   "link": "https://www.vea.com.ar/gomitas-yummy-moritas-30-g-2/p",
+   "referencia": 810.0,
+   "precio_2da": 850.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 42.8,
+   "score": 1713,
+   "pr": {
+    "Vea": [
+     486.0,
+     "https://www.vea.com.ar/gomitas-yummy-moritas-30-g-2/p"
+    ],
+    "Jumbo": [
+     850.0,
+     "https://www.jumbo.com.ar/gomitas-yummy-moritas-30-g-2/p"
+    ],
+    "ChangoMás": [
+     869.0,
+     "https://www.masonline.com.ar/gomitas-moritas-yummy-30g-2/p"
     ]
    }
   },
@@ -643,6 +871,37 @@
    }
   },
   {
+   "n": "Alfajor Terrabusi blanco glaseado pack 6 uni",
+   "m": "Terrabusi",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/825749/7622300742621_E01.jpg?v=639086663097130000",
+   "cadena": "Vea",
+   "precio": 3345.0,
+   "link": "https://www.vea.com.ar/alfajor-terrabusi-blanco-glaseado-228-gr-6-u/p",
+   "referencia": 5017.5,
+   "precio_2da": 6709.0,
+   "baja_pct": 33.3,
+   "brecha_pct": 50.1,
+   "score": 1671,
+   "pr": {
+    "Carrefour": [
+     6709.0,
+     "https://www.carrefour.com.ar/alfajor-terrabusi-blanco-glaseado-pack-6-uni-520833/p"
+    ],
+    "Vea": [
+     3345.0,
+     "https://www.vea.com.ar/alfajor-terrabusi-blanco-glaseado-228-gr-6-u/p"
+    ],
+    "Jumbo": [
+     8500.0,
+     "https://www.jumbo.com.ar/alfajor-terrabusi-blanco-glaseado-228-gr-6-u/p"
+    ],
+    "ChangoMás": [
+     7769.0,
+     "https://www.masonline.com.ar/alfajor-glaseado-terrabusi-6u-228gr-2/p"
+    ]
+   }
+  },
+  {
    "n": "Shampoo Herbolaria Milenaria Doypack 400 Ml Tio Nacho",
    "m": "Tio Nacho",
    "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/916153/7798140257714-1.jpg?v=639155924780800000",
@@ -659,17 +918,44 @@
      8250.0,
      "https://www.jumbo.com.ar/shampoo-herbolaria-milenaria-doypack-400-ml-tio-nacho/p"
     ],
-    "Carrefour": [
-     4800.0,
-     "https://www.carrefour.com.ar/shampoo-tio-nacho-herbolaria-milenaria-recargable-doypack-400-ml-724446/p"
-    ],
     "Comodín": [
      8598.79,
      "https://www.comodinencasa.com.ar/shampoo-tio-nacho-herbolaria-dp-400ml/p"
     ],
+    "Carrefour": [
+     4800.0,
+     "https://www.carrefour.com.ar/shampoo-tio-nacho-herbolaria-milenaria-recargable-doypack-400-ml-724446/p"
+    ],
     "ChangoMás": [
      8039.0,
      "https://www.masonline.com.ar/shampoo-tio-nacho-herbolaria-400-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Alfajor Happy Food de dulce leche 50 g. x 3 uni",
+   "m": "Happy Food",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/915582/7798308250069_02.jpg?v=639227396377770000",
+   "cadena": "Vea",
+   "precio": 2595.0,
+   "link": "https://www.vea.com.ar/alfajor-dulce-de-leche-150-gr-x-3-un-happy-food/p",
+   "referencia": 3892.5,
+   "precio_2da": 5190.0,
+   "baja_pct": 33.3,
+   "brecha_pct": 50.0,
+   "score": 1667,
+   "pr": {
+    "Carrefour": [
+     5190.0,
+     "https://www.carrefour.com.ar/alfajor-happy-food-de-dulce-leche-50-g-x-3-uni-699927-699927/p"
+    ],
+    "Vea": [
+     2595.0,
+     "https://www.vea.com.ar/alfajor-dulce-de-leche-150-gr-x-3-un-happy-food/p"
+    ],
+    "Jumbo": [
+     5350.0,
+     "https://www.jumbo.com.ar/alfajor-dulce-de-leche-150-gr-x-3-un-happy-food/p"
     ]
    }
   },
@@ -825,33 +1111,6 @@
    }
   },
   {
-   "n": "Detergente en Polvo Lavado Matic 3 Kg Ace",
-   "m": "ACE",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/893022/Detergente-En-Polvo-Baja-Espuma-3000-G-Ace-1-1035330.jpg?v=639003731981230000",
-   "cadena": "ChangoMás",
-   "precio": 7859.4,
-   "link": "https://www.masonline.com.ar/jabon-en-polvo-ace-baja-espuma-3-kg/p",
-   "referencia": 13099.0,
-   "precio_2da": 13190.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 40.4,
-   "score": 1617,
-   "pr": {
-    "Vea": [
-     13190.0,
-     "https://www.vea.com.ar/detergente-polvo-ace-baja-espuma-3000gr/p"
-    ],
-    "Jumbo": [
-     13800.0,
-     "https://www.jumbo.com.ar/detergente-polvo-ace-baja-espuma-3000gr/p"
-    ],
-    "ChangoMás": [
-     7859.4,
-     "https://www.masonline.com.ar/jabon-en-polvo-ace-baja-espuma-3-kg/p"
-    ]
-   }
-  },
-  {
    "n": "Acondicionador Engrosador Doypack 400 Ml Tio Nacho",
    "m": "Tio Nacho",
    "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/916169/7798140257752-1.jpg?v=639155929120730000",
@@ -972,33 +1231,6 @@
    }
   },
   {
-   "n": "Alfajor Happy Food de dulce leche 50 g. x 3 uni",
-   "m": "Happy Food",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/915582/7798308250069_02.jpg?v=639227396377770000",
-   "cadena": "Vea",
-   "precio": 2595.0,
-   "link": "https://www.vea.com.ar/alfajor-dulce-de-leche-150-gr-x-3-un-happy-food/p",
-   "referencia": 3892.5,
-   "precio_2da": 5000.0,
-   "baja_pct": 33.3,
-   "brecha_pct": 48.1,
-   "score": 1603,
-   "pr": {
-    "Carrefour": [
-     5000.0,
-     "https://www.carrefour.com.ar/alfajor-happy-food-de-dulce-leche-50-g-x-3-uni-699927-699927/p"
-    ],
-    "Vea": [
-     2595.0,
-     "https://www.vea.com.ar/alfajor-dulce-de-leche-150-gr-x-3-un-happy-food/p"
-    ],
-    "Jumbo": [
-     5350.0,
-     "https://www.jumbo.com.ar/alfajor-dulce-de-leche-150-gr-x-3-un-happy-food/p"
-    ]
-   }
-  },
-  {
    "n": "Zorro Evolution Diluible Quitamanchas 500 ml",
    "m": "Zorro",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/777308/7790990001509_01.jpg?v=639005549055200000",
@@ -1053,37 +1285,6 @@
     "Carrefour": [
      6600.0,
      "https://www.carrefour.com.ar/tableta-de-chocolate-con-leche-nestle-suave-y-cremoso-80-grs-778393/p"
-    ]
-   }
-  },
-  {
-   "n": "Zorro Evolution Diluible Fragancia Duradera 500 ml",
-   "m": "Zorro",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/777306/7790990003909_01.jpg?v=639005548343130000",
-   "cadena": "ChangoMás",
-   "precio": 5969.4,
-   "link": "https://www.masonline.com.ar/jabon-zorro-concentrado-500ml/p",
-   "referencia": 9949.0,
-   "precio_2da": 9959.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 40.1,
-   "score": 1602,
-   "pr": {
-    "Carrefour": [
-     9959.0,
-     "https://www.carrefour.com.ar/zorro-evolution-diluible-fragancia-duradera-500-ml-763615/p"
-    ],
-    "Vea": [
-     10890.0,
-     "https://www.vea.com.ar/detergente-liquido-para-diluir-evolucion-x-500-ml-zorro/p"
-    ],
-    "Jumbo": [
-     11400.0,
-     "https://www.jumbo.com.ar/detergente-liquido-para-diluir-evolucion-x-500-ml-zorro/p"
-    ],
-    "ChangoMás": [
-     5969.4,
-     "https://www.masonline.com.ar/jabon-zorro-concentrado-500ml/p"
     ]
    }
   },
@@ -1150,6 +1351,60 @@
    }
   },
   {
+   "n": "Zorro Evolution Diluible Fragancia Duradera 500 ml",
+   "m": "Zorro",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/777306/7790990003909_01.jpg?v=639005548343130000",
+   "cadena": "ChangoMás",
+   "precio": 5969.4,
+   "link": "https://www.masonline.com.ar/jabon-zorro-concentrado-500ml/p",
+   "referencia": 9949.0,
+   "precio_2da": 9959.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.1,
+   "score": 1602,
+   "pr": {
+    "Carrefour": [
+     9959.0,
+     "https://www.carrefour.com.ar/zorro-evolution-diluible-fragancia-duradera-500-ml-763615/p"
+    ],
+    "Jumbo": [
+     11400.0,
+     "https://www.jumbo.com.ar/detergente-liquido-para-diluir-evolucion-x-500-ml-zorro/p"
+    ],
+    "ChangoMás": [
+     5969.4,
+     "https://www.masonline.com.ar/jabon-zorro-concentrado-500ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Aperitivo cocktail con alcohol con spritz Emilia en botella 750 cc.",
+   "m": "Emilia",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/821081/7790070764041_02.jpg?v=639083181331630000",
+   "cadena": "Vea",
+   "precio": 7194.0,
+   "link": "https://www.vea.com.ar/espumante-emilia-cocktail-spritz-x-750-cc/p",
+   "referencia": 11990.0,
+   "precio_2da": 12000.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.0,
+   "score": 1602,
+   "pr": {
+    "Carrefour": [
+     12120.0,
+     "https://www.carrefour.com.ar/aperitivo-con-alcohol-cocktail-con-spritz-emilia-750-ml-746902/p"
+    ],
+    "Vea": [
+     7194.0,
+     "https://www.vea.com.ar/espumante-emilia-cocktail-spritz-x-750-cc/p"
+    ],
+    "ChangoMás": [
+     12000.0,
+     "https://www.masonline.com.ar/cocktail-espumante-emilia-spritz-a-base-de-vino-750-ml/p"
+    ]
+   }
+  },
+  {
    "n": "Kinder Chocolate 12,5 grs",
    "m": "Kinder",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/909688/80050315_E01.jpg?v=639213662107800000",
@@ -1173,33 +1428,6 @@
     "Jumbo": [
      1150.0,
      "https://www.jumbo.com.ar/chocolate-kinder-12-5-gr/p"
-    ]
-   }
-  },
-  {
-   "n": "Chocolate Milka aireado con leche 110 g.",
-   "m": "Milka",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/914756/7622201812744_E01.jpg?v=639223050348400000",
-   "cadena": "Vea",
-   "precio": 6354.0,
-   "link": "https://www.vea.com.ar/chocolate-milka-aireado-con-leche-110-gr-2/p",
-   "referencia": 10590.0,
-   "precio_2da": 10590.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 40.0,
-   "score": 1600,
-   "pr": {
-    "Carrefour": [
-     10590.0,
-     "https://www.carrefour.com.ar/chocolate-milka-aireado-con-leche-110-g-680427/p"
-    ],
-    "Vea": [
-     6354.0,
-     "https://www.vea.com.ar/chocolate-milka-aireado-con-leche-110-gr-2/p"
-    ],
-    "Jumbo": [
-     10950.0,
-     "https://www.jumbo.com.ar/chocolate-milka-aireado-con-leche-110-gr-2/p"
     ]
    }
   },
@@ -1401,6 +1629,41 @@
    }
   },
   {
+   "n": "Acondicionador Dove Regeneración Extrema 200 Ml",
+   "m": "DOVE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/919747/13720894001.jpg?v=639179976100000000",
+   "cadena": "Carrefour",
+   "precio": 3234.0,
+   "link": "https://www.carrefour.com.ar/acondicionador-dove-regeneracion-retinol-200-ml-718530/p",
+   "referencia": 5390.0,
+   "precio_2da": 5379.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 39.9,
+   "score": 1595,
+   "pr": {
+    "Vea": [
+     6390.0,
+     "https://www.vea.com.ar/acondicionador-dove-regeneracion-extrema-200-ml-2/p"
+    ],
+    "Jumbo": [
+     7000.0,
+     "https://www.jumbo.com.ar/acondicionador-dove-regeneracion-extrema-200-ml-2/p"
+    ],
+    "Comodín": [
+     5981.09,
+     "https://www.comodinencasa.com.ar/acondicionador-dove-regenera-ext-200ml/p"
+    ],
+    "ChangoMás": [
+     5379.0,
+     "https://www.masonline.com.ar/acondicionador-dove-regeneracion-extrema-200-ml-2/p"
+    ],
+    "Carrefour": [
+     3234.0,
+     "https://www.carrefour.com.ar/acondicionador-dove-regeneracion-retinol-200-ml-718530/p"
+    ]
+   }
+  },
+  {
    "n": "Pastillas Naranja Tic Tac 100 U",
    "m": "TIC TAC",
    "i": "https://veaargentina.vtexassets.com/arquivos/ids/785397/Pastillas-Tic-Tac-Naranja-100-U-1-19185.jpg?v=638224401751630000",
@@ -1451,37 +1714,6 @@
     "ChangoMás": [
      2531.4,
      "https://www.masonline.com.ar/jabon-liquido-zorro-quitamanchas-800-ml-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino Malbec 0% Alcohol 750 Ml Nieto Senetiner",
-   "m": "NIETO & SENETINER",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/924248/Vino-Senetiner-0malbec-pinot-Noir-750ml-Nieto-2-1062028.jpg?v=639286448128530000",
-   "cadena": "Carrefour",
-   "precio": 6900.0,
-   "link": "https://www.carrefour.com.ar/vino-tinto-sin-alcohol-nieto-senetiner-pinot-noir-750-ml-779221/p",
-   "referencia": 11500.0,
-   "precio_2da": 11399.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 39.5,
-   "score": 1579,
-   "pr": {
-    "Jumbo": [
-     16013.99,
-     "https://www.jumbo.com.ar/vino-malbec-0-alcohol-750-ml-nieto-senetiner/p"
-    ],
-    "Comodín": [
-     13672.19,
-     "https://www.comodinencasa.com.ar/vino-nieto-senetiner-0-alcohol-m-p-750ml/p"
-    ],
-    "Carrefour": [
-     6900.0,
-     "https://www.carrefour.com.ar/vino-tinto-sin-alcohol-nieto-senetiner-pinot-noir-750-ml-779221/p"
-    ],
-    "ChangoMás": [
-     11399.0,
-     "https://www.masonline.com.ar/vino-tinto-nieto-senetiner-0-blend-malbec-pinot-noir-750ml/p"
     ]
    }
   },
@@ -1594,6 +1826,33 @@
    }
   },
   {
+   "n": "Crema Goicoechea Ultranutritiva 400 ml",
+   "m": "Goicoechea",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/901260/7798140251583_02.jpg?v=639195477992030000",
+   "cadena": "Carrefour",
+   "precio": 8405.4,
+   "link": "https://www.carrefour.com.ar/crema-goicoechea-ultranutritiva-400-ml-619802/p",
+   "referencia": 13469.0,
+   "precio_2da": 14459.19,
+   "baja_pct": 37.6,
+   "brecha_pct": 41.9,
+   "score": 1574,
+   "pr": {
+    "Carrefour": [
+     8405.4,
+     "https://www.carrefour.com.ar/crema-goicoechea-ultranutritiva-400-ml-619802/p"
+    ],
+    "Jumbo": [
+     14600.0,
+     "https://www.jumbo.com.ar/crema-ultranutritiva-400-ml-goicoechea/p"
+    ],
+    "Comodín": [
+     14459.19,
+     "https://www.comodinencasa.com.ar/crema-goicoechea-ultranutritiva-x-400ml/p"
+    ]
+   }
+  },
+  {
    "n": "Chocolate Milka con leche 20 g.",
    "m": "Milka",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/914670/7622210795625_E01.jpg?v=639222498061870000",
@@ -1617,6 +1876,37 @@
     "ChangoMás": [
      1869.0,
      "https://www.masonline.com.ar/tableta-chocolate-lup-leche-milka-20-gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Pasta dental Odol 180 g.",
+   "m": "Odol",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/595959/7509546687278_01.jpg?v=638669269717070000",
+   "cadena": "Comodín",
+   "precio": 3999.0,
+   "link": "https://www.comodinencasa.com.ar/crema-dental-odol-doble-protecc-x-180gr/p",
+   "referencia": 7781.29,
+   "precio_2da": 5899.0,
+   "baja_pct": 48.6,
+   "brecha_pct": 32.2,
+   "score": 1566,
+   "pr": {
+    "Carrefour": [
+     5899.0,
+     "https://www.carrefour.com.ar/pasta-dental-odol-180-g-717587/p"
+    ],
+    "Jumbo": [
+     6750.0,
+     "https://www.jumbo.com.ar/crema-dental-odol-doble-efecto-180g/p"
+    ],
+    "Comodín": [
+     3999.0,
+     "https://www.comodinencasa.com.ar/crema-dental-odol-doble-protecc-x-180gr/p"
+    ],
+    "ChangoMás": [
+     5899.0,
+     "https://www.masonline.com.ar/crema-dental-doble-accion-odol-180g-2/p"
     ]
    }
   },
@@ -1704,7 +1994,7 @@
      "https://www.jumbo.com.ar/mate-cocido-nobleza-gaucha-en-saquitos-25u/p"
     ],
     "Comodín": [
-     1351.99,
+     1459.09,
      "https://www.comodinencasa.com.ar/mate-cocido-nobleza-gaucha-saq-25-saq/p"
     ],
     "ChangoMás": [
@@ -1858,13 +2148,48 @@
      19000.0,
      "https://www.jumbo.com.ar/espumante-salentein-extra-brut-750-ml/p"
     ],
-    "ChangoMás": [
-     17899.0,
-     "https://www.masonline.com.ar/espumante-salentein-extra-brut-750ml-2/p"
-    ],
     "Carrefour": [
      17900.0,
      "https://www.carrefour.com.ar/espumante-salentein-extra-brut-750-cc-719770/p"
+    ],
+    "ChangoMás": [
+     17899.0,
+     "https://www.masonline.com.ar/espumante-salentein-extra-brut-750ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Shampoo Dove Reconstaminoacido 650ml",
+   "m": "DOVE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/935035/13710774169.jpg?v=639282792943900000",
+   "cadena": "Carrefour",
+   "precio": 9534.0,
+   "link": "https://www.carrefour.com.ar/shampoo-dove-recontruccion-aminoacido-650-ml-778717/p",
+   "referencia": 15890.0,
+   "precio_2da": 15445.09,
+   "baja_pct": 40.0,
+   "brecha_pct": 38.3,
+   "score": 1531,
+   "pr": {
+    "Vea": [
+     17390.0,
+     "https://www.vea.com.ar/shampoo-dove-reconstaminoacido-650ml/p"
+    ],
+    "Jumbo": [
+     18600.0,
+     "https://www.jumbo.com.ar/shampoo-dove-reconstaminoacido-650ml/p"
+    ],
+    "Comodín": [
+     15445.09,
+     "https://www.comodinencasa.com.ar/shampoo-dove-reconstruccion-650ml/p"
+    ],
+    "ChangoMás": [
+     15879.0,
+     "https://www.masonline.com.ar/shampoo-dove-reconstruccion-650-ml/p"
+    ],
+    "Carrefour": [
+     9534.0,
+     "https://www.carrefour.com.ar/shampoo-dove-recontruccion-aminoacido-650-ml-778717/p"
     ]
    }
   },
@@ -1923,6 +2248,33 @@
     "ChangoMás": [
      8789.4,
      "https://www.masonline.com.ar/cacao-en-polvo-nesquik-sin-tacc-800-g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Espumante Salentein Doux 750 Ml",
+   "m": "SALENTEIN",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/927965/12411492002.jpg?v=639245828797000000",
+   "cadena": "Vea",
+   "precio": 11094.0,
+   "link": "https://www.vea.com.ar/espumante-salentein-doux-750-ml/p",
+   "referencia": 18490.0,
+   "precio_2da": 17900.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 38.0,
+   "score": 1521,
+   "pr": {
+    "Vea": [
+     11094.0,
+     "https://www.vea.com.ar/espumante-salentein-doux-750-ml/p"
+    ],
+    "Jumbo": [
+     19050.0,
+     "https://www.jumbo.com.ar/espumante-salentein-doux-750-ml/p"
+    ],
+    "Carrefour": [
+     17900.0,
+     "https://www.carrefour.com.ar/espumante-salentein-doux-en-botella-750-cc-719773/p"
     ]
    }
   },
@@ -2043,37 +2395,6 @@
    }
   },
   {
-   "n": "Caramelos Pico Dulce Lheritier 150 Gr",
-   "m": "PICO DULCE",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/878675/Caramelos-Pico-Dulce-Lheritier-150-Gr-1-4996.jpg?v=638894865638530000",
-   "cadena": "Vea",
-   "precio": 1680.0,
-   "link": "https://www.vea.com.ar/caramelos-pico-dulce-lheritier-150-gr/p",
-   "referencia": 2800.0,
-   "precio_2da": 2700.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 37.8,
-   "score": 1511,
-   "pr": {
-    "Vea": [
-     1680.0,
-     "https://www.vea.com.ar/caramelos-pico-dulce-lheritier-150-gr/p"
-    ],
-    "Jumbo": [
-     2900.0,
-     "https://www.jumbo.com.ar/caramelos-pico-dulce-lheritier-150-gr/p"
-    ],
-    "Carrefour": [
-     2700.0,
-     "https://www.carrefour.com.ar/caramelos-masticables-pico-dulce-150-g/p"
-    ],
-    "ChangoMás": [
-     2809.0,
-     "https://www.masonline.com.ar/caramelo-masticable-pico-dulce-150gr-2/p"
-    ]
-   }
-  },
-  {
    "n": "Pastillas DRF anis 23 g.",
    "m": "DRF",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/915858/7792222002841_02.jpg?v=639227484961200000",
@@ -2097,6 +2418,33 @@
     "Jumbo": [
      600.0,
      "https://www.jumbo.com.ar/pastillas-de-anis-drf-23g/p"
+    ]
+   }
+  },
+  {
+   "n": "Gomitas Billiken yummy ositos 30 g.",
+   "m": "Billiken",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/915816/7798186032627_02.jpg?v=639227477488730000",
+   "cadena": "Vea",
+   "precio": 486.0,
+   "link": "https://www.vea.com.ar/gomitas-ositos-yummy30-gr-2/p",
+   "referencia": 810.0,
+   "precio_2da": 779.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 37.6,
+   "score": 1504,
+   "pr": {
+    "Carrefour": [
+     779.0,
+     "https://www.carrefour.com.ar/gomitas-billiken-yummy-ositos-30-g/p"
+    ],
+    "Vea": [
+     486.0,
+     "https://www.vea.com.ar/gomitas-ositos-yummy30-gr-2/p"
+    ],
+    "Jumbo": [
+     850.0,
+     "https://www.jumbo.com.ar/gomitas-ositos-yummy30-gr-2/p"
     ]
    }
   },
@@ -2155,37 +2503,6 @@
     "ChangoMás": [
      2273.4,
      "https://www.masonline.com.ar/jabon-liquido-zorro-bicarbonato-800ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Acondicionador Tresemme keratina antifrizz 250 cc.",
-   "m": "Tresemmé",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/987498/7791293049922_01.jpg?v=639301822439200000",
-   "cadena": "ChangoMás",
-   "precio": 4469.4,
-   "link": "https://www.masonline.com.ar/acondicionador-tresemme-keratina-antifrizz-250ml-2-2/p",
-   "referencia": 7449.0,
-   "precio_2da": 7155.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 37.5,
-   "score": 1501,
-   "pr": {
-    "Carrefour": [
-     7155.0,
-     "https://www.carrefour.com.ar/acondicionador-tresemme-keratina-antifrizz-250-cc-730397/p"
-    ],
-    "Vea": [
-     7990.0,
-     "https://www.vea.com.ar/acondicionador-keratina-antifrizz-x-250-ml-tresemme/p"
-    ],
-    "Jumbo": [
-     8450.0,
-     "https://www.jumbo.com.ar/acondicionador-keratina-antifrizz-x-250-ml-tresemme/p"
-    ],
-    "ChangoMás": [
-     4469.4,
-     "https://www.masonline.com.ar/acondicionador-tresemme-keratina-antifrizz-250ml-2-2/p"
     ]
    }
   },
