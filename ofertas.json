@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-14",
- "actualizado": "2026-12-14 02:28",
+ "actualizado": "2026-12-14 16:10",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -21,7 +21,7 @@
   "2026-12-13",
   "2026-12-14"
  ],
- "total": 26,
+ "total": 24,
  "ofertas": [
   {
    "n": "Cerveza artesanal Antares Espiritu Lager 473 ml",
@@ -78,56 +78,29 @@
    }
   },
   {
-   "n": "Mascarilla Elvive Rt5 Keratin 300 Gr",
-   "m": "ELVIVE",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/792662/Mascarilla-Elvive-Repara-Total-300ml-1-994976.jpg?v=638297949751970000",
-   "cadena": "Jumbo",
-   "precio": 6775.0,
-   "link": "https://www.jumbo.com.ar/mascarilla-elvive-rt5-keratin-300-gr/p",
-   "referencia": 13550.0,
-   "precio_2da": 12469.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 45.7,
-   "score": 2283,
+   "n": "Vino Malbec 0% Alcohol 750 Ml Nieto Senetiner",
+   "m": "NIETO & SENETINER",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/924248/Vino-Senetiner-0malbec-pinot-Noir-750ml-Nieto-2-1062028.jpg?v=639286448128530000",
+   "cadena": "Carrefour",
+   "precio": 6900.0,
+   "link": "https://www.carrefour.com.ar/vino-tinto-sin-alcohol-nieto-senetiner-pinot-noir-750-ml-779221/p",
+   "referencia": 11500.0,
+   "precio_2da": 13672.19,
+   "baja_pct": 40.0,
+   "brecha_pct": 49.5,
+   "score": 1981,
    "pr": {
     "Jumbo": [
-     6775.0,
-     "https://www.jumbo.com.ar/mascarilla-elvive-rt5-keratin-300-gr/p"
-    ],
-    "Carrefour": [
-     12469.0,
-     "https://www.carrefour.com.ar/mascarilla-elvive-rt5-keratin-300-grs-726156/p"
-    ],
-    "ChangoMás": [
-     12469.0,
-     "https://www.masonline.com.ar/tratamiento-capilar-elvive-reparacion-total-5-300ml-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Mascarilla Hidratación Ligera Hialurónico Pure 300 Grs Elvive",
-   "m": "ELVIVE",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/828230/Mascarilla-Elvive-Hialuronico-Pure-300-Gr-1-972349.jpg?v=638567627412530000",
-   "cadena": "Jumbo",
-   "precio": 6775.0,
-   "link": "https://www.jumbo.com.ar/mascarilla-elvive-hialuronico-pure-300-gr/p",
-   "referencia": 13550.0,
-   "precio_2da": 12353.19,
-   "baja_pct": 50.0,
-   "brecha_pct": 45.2,
-   "score": 2258,
-   "pr": {
-    "Jumbo": [
-     6775.0,
-     "https://www.jumbo.com.ar/mascarilla-elvive-hialuronico-pure-300-gr/p"
+     16013.99,
+     "https://www.jumbo.com.ar/vino-malbec-0-alcohol-750-ml-nieto-senetiner/p"
     ],
     "Comodín": [
-     12353.19,
-     "https://www.comodinencasa.com.ar/crema-tratamiento-elvive-ha-pure-300gr/p"
+     13672.19,
+     "https://www.comodinencasa.com.ar/vino-nieto-senetiner-0-alcohol-m-p-750ml/p"
     ],
-    "ChangoMás": [
-     12469.0,
-     "https://www.masonline.com.ar/crema-de-tratamiento-elvive-l-oreal-paris-hialuronico-pure-300ml-2/p"
+    "Carrefour": [
+     6900.0,
+     "https://www.carrefour.com.ar/vino-tinto-sin-alcohol-nieto-senetiner-pinot-noir-750-ml-779221/p"
     ]
    }
   },
@@ -194,6 +167,60 @@
    }
   },
   {
+   "n": "Pan Dulce Buon Natale 400 Grs",
+   "m": "Buon Natale",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/414907/Pan-Dulce-Buon-Natale-X400g-paq-gr-400-1-240932.jpg?v=636442108232900000",
+   "cadena": "ChangoMás",
+   "precio": 2899.0,
+   "link": "https://www.masonline.com.ar/pan-dulce-buon-natale-cf-nevares-400-gr-2/p",
+   "referencia": 4899.0,
+   "precio_2da": 4890.0,
+   "baja_pct": 40.8,
+   "brecha_pct": 40.7,
+   "score": 1662,
+   "pr": {
+    "Vea": [
+     4890.0,
+     "https://www.vea.com.ar/pan-dulce-buon-natale-400-gr/p"
+    ],
+    "Jumbo": [
+     5050.0,
+     "https://www.jumbo.com.ar/pan-dulce-buon-natale-400-gr/p"
+    ],
+    "ChangoMás": [
+     2899.0,
+     "https://www.masonline.com.ar/pan-dulce-buon-natale-cf-nevares-400-gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Nescafé Dolca Suave 170 grs",
+   "m": "Dolca",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849661/8445291082137_01.jpg?v=639119695583130000",
+   "cadena": "Carrefour",
+   "precio": 5885.0,
+   "link": "https://www.carrefour.com.ar/nescafe-dolca-suave-170-grs-729426/p",
+   "referencia": 8199.95,
+   "precio_2da": 14250.0,
+   "baja_pct": 28.2,
+   "brecha_pct": 58.7,
+   "score": 1657,
+   "pr": {
+    "Carrefour": [
+     5885.0,
+     "https://www.carrefour.com.ar/nescafe-dolca-suave-170-grs-729426/p"
+    ],
+    "Jumbo": [
+     14250.0,
+     "https://www.jumbo.com.ar/cafe-suave-170-grs-nescafe-dolca-2/p"
+    ],
+    "ChangoMás": [
+     15509.0,
+     "https://www.masonline.com.ar/cafe-instantaneo-dolca-suave-origenes-170gr-2/p"
+    ]
+   }
+  },
+  {
    "n": "Mayonesa Sabor Asado X 250 Grs Hellmanns",
    "m": "HELLMANN´S",
    "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/896188/Mayonesa-Sabor-Asado-X-250-Grs-Hellmanns-1-1054237.jpg?v=639052113924030000",
@@ -225,60 +252,29 @@
    }
   },
   {
-   "n": "Jabon líquido Ace clásico Doypack 800 ml",
-   "m": "Ace",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/776446/7790990002964_01.jpg?v=639005423523330000",
-   "cadena": "ChangoMás",
-   "precio": 2327.4,
-   "link": "https://www.masonline.com.ar/jabon-liquido-para-ropa-ace-clasico-800ml/p",
-   "referencia": 3879.0,
-   "precio_2da": 3900.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 40.3,
-   "score": 1613,
-   "pr": {
-    "Carrefour": [
-     3900.0,
-     "https://www.carrefour.com.ar/jabon-liquido-ace-clasico-doypack-800-ml-753886/p"
-    ],
-    "Vea": [
-     4490.0,
-     "https://www.vea.com.ar/jabon-liquido-ace-clasico-dp-800ml/p"
-    ],
-    "Jumbo": [
-     4200.0,
-     "https://www.jumbo.com.ar/jabon-liquido-ace-clasico-dp-800ml/p"
-    ],
-    "ChangoMás": [
-     2327.4,
-     "https://www.masonline.com.ar/jabon-liquido-para-ropa-ace-clasico-800ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Shampoo Dove Bond Intense Repair 200ml",
-   "m": "Dove",
-   "i": "https://alberdisa.vteximg.com.br/arquivos/ids/179738/shampoo.png?v=638619161888300000",
+   "n": "Chocolate KitKat Blanco 41.5gr",
+   "m": "Kitkat",
+   "i": "https://alberdisa.vteximg.com.br/arquivos/ids/174133/Chocolate-KitKat-Blanco-41.5gr.png?v=638150030720000000",
    "cadena": "Carrefour",
-   "precio": 4235.4,
-   "link": "https://www.carrefour.com.ar/shampoo-dove-bond-repair-peptido-200-ml-743827/p",
-   "referencia": 7409.0,
-   "precio_2da": 6790.19,
-   "baja_pct": 42.8,
-   "brecha_pct": 37.6,
-   "score": 1612,
+   "precio": 1533.95,
+   "link": "https://www.carrefour.com.ar/oblea-kitkat-white-4-fingers-41-5-grs-725004/p",
+   "referencia": 2789.0,
+   "precio_2da": 2409.69,
+   "baja_pct": 45.0,
+   "brecha_pct": 36.3,
+   "score": 1635,
    "pr": {
     "Comodín": [
-     6790.19,
-     "https://www.comodinencasa.com.ar/shampoo-dove-bond-intense-repair-200ml/p"
-    ],
-    "ChangoMás": [
-     7049.0,
-     "https://www.masonline.com.ar/shampoo-dove-bond-intense-repair-200ml-2/p"
+     2409.69,
+     "https://www.comodinencasa.com.ar/chocolate-kitkat-blanco-41-5gr-2/p"
     ],
     "Carrefour": [
-     4235.4,
-     "https://www.carrefour.com.ar/shampoo-dove-bond-repair-peptido-200-ml-743827/p"
+     1533.95,
+     "https://www.carrefour.com.ar/oblea-kitkat-white-4-fingers-41-5-grs-725004/p"
+    ],
+    "ChangoMás": [
+     2899.0,
+     "https://www.masonline.com.ar/oblea-kitkat-white-4-fingers-41-5gr-2/p"
     ]
    }
   },
@@ -318,37 +314,6 @@
    }
   },
   {
-   "n": "Zorro Evolution Diluible Quitamanchas 500 ml",
-   "m": "Zorro",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/777308/7790990001509_01.jpg?v=639005549055200000",
-   "cadena": "ChangoMás",
-   "precio": 5087.4,
-   "link": "https://www.masonline.com.ar/jabon-diluible-evolution-zorro-500ml-2/p",
-   "referencia": 8479.0,
-   "precio_2da": 8490.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 40.1,
-   "score": 1603,
-   "pr": {
-    "Carrefour": [
-     8490.0,
-     "https://www.carrefour.com.ar/zorro-evolution-diluible-quitamanchas-500-ml-703001/p"
-    ],
-    "Vea": [
-     10890.0,
-     "https://www.vea.com.ar/jabon-liquido-diluible-quitamanchas-500-ml-zorro/p"
-    ],
-    "Jumbo": [
-     11400.0,
-     "https://www.jumbo.com.ar/jabon-liquido-diluible-quitamanchas-500-ml-zorro/p"
-    ],
-    "ChangoMás": [
-     5087.4,
-     "https://www.masonline.com.ar/jabon-diluible-evolution-zorro-500ml-2/p"
-    ]
-   }
-  },
-  {
    "n": "Limpiador Multisuperficies Cif Original Ultra Brillo Gatillo 400 ml",
    "m": "Cif",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/923814/7791290792753_01.jpg?v=639240404413530000",
@@ -380,60 +345,6 @@
    }
   },
   {
-   "n": "Zorro Lavavajillas Limón 500 ml",
-   "m": "Zorro",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/776911/7790990999868_01.jpg?v=639005494222670000",
-   "cadena": "ChangoMás",
-   "precio": 1547.4,
-   "link": "https://www.masonline.com.ar/lavavajillas-zorro-ultra-limon-500-ml-2/p",
-   "referencia": 2579.0,
-   "precio_2da": 2579.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 40.0,
-   "score": 1600,
-   "pr": {
-    "Carrefour": [
-     2579.0,
-     "https://www.carrefour.com.ar/zorro-lavavajillas-limon-500-ml-677336/p"
-    ],
-    "Jumbo": [
-     3000.0,
-     "https://www.jumbo.com.ar/detergente-lavavajilas-limon-500-ml-zorro/p"
-    ],
-    "ChangoMás": [
-     1547.4,
-     "https://www.masonline.com.ar/lavavajillas-zorro-ultra-limon-500-ml-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Detergente para Ropa Lavado Matic 800 Ml Zorro",
-   "m": "ZORRO",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/892923/Detergente-Liquido-Zorro-Plus-Dp-800ml-1-985353.jpg?v=639003731512570000",
-   "cadena": "ChangoMás",
-   "precio": 2027.4,
-   "link": "https://www.masonline.com.ar/jabon-liquido-para-la-ropa-zorro-plus-800-ml-2/p",
-   "referencia": 3379.0,
-   "precio_2da": 3379.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 40.0,
-   "score": 1600,
-   "pr": {
-    "Vea": [
-     3790.0,
-     "https://www.vea.com.ar/jabon-liquido-clasico-800-ml-zorro/p"
-    ],
-    "ChangoMás": [
-     2027.4,
-     "https://www.masonline.com.ar/jabon-liquido-para-la-ropa-zorro-plus-800-ml-2/p"
-    ],
-    "Carrefour": [
-     3379.0,
-     "https://www.carrefour.com.ar/zorro-liquido-clasico-800-ml-723643/p"
-    ]
-   }
-  },
-  {
    "n": "Toallitas Xtra Triple Proteccion Suave Noche Seca 8 Un Always",
    "m": "ALWAYS",
    "i": "https://veaargentina.vtexassets.com/arquivos/ids/791978/Always-Xtra-Triple-Protecci-n-Noche-Seca-8x12it-Toa-Fem-Always-Xtra-Noche-Seca-8u-1-989509.jpg?v=638291901772170000",
@@ -461,6 +372,33 @@
    }
   },
   {
+   "n": "Shampoo Dove Uv Repair 200Ml",
+   "m": "Dove",
+   "i": "https://alberdisa.vteximg.com.br/arquivos/ids/183856/23679.jpg?v=639256265610170000",
+   "cadena": "Carrefour",
+   "precio": 3594.0,
+   "link": "https://www.carrefour.com.ar/shampoo-dove-uv-repair-glow-200-ml-768590/p",
+   "referencia": 5990.0,
+   "precio_2da": 5979.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 39.9,
+   "score": 1596,
+   "pr": {
+    "Comodín": [
+     6790.19,
+     "https://www.comodinencasa.com.ar/shampoo-dove-uv-repair-200ml/p"
+    ],
+    "Carrefour": [
+     3594.0,
+     "https://www.carrefour.com.ar/shampoo-dove-uv-repair-glow-200-ml-768590/p"
+    ],
+    "ChangoMás": [
+     5979.0,
+     "https://www.masonline.com.ar/shampoo-dove-uv-repair-glow-200-ml/p"
+    ]
+   }
+  },
+  {
    "n": "Toallitas Femeninas Ultrafina x 8 Un Always",
    "m": "ALWAYS",
    "i": "https://veaargentina.vtexassets.com/arquivos/ids/859492/Toalla-Femenina-Ultra-Seca-S1-Brazil-8-Unidades-Always-Toalla-Femenina-Always-Ultfina-Sec-S1-8u-1-1035562.jpg?v=638779198575370000",
@@ -484,60 +422,6 @@
     "ChangoMás": [
      7169.0,
      "https://www.masonline.com.ar/toallas-femeninas-always-ultrafinas-seca-8u/p"
-    ]
-   }
-  },
-  {
-   "n": "Jabon Líquido Evolution Quitamanchas Dp 800ml",
-   "m": "ZORRO",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/892887/Jabon-L-quido-Evolution-Quitamanchas-Dp-800ml-1-941783.jpg?v=639003731354700000",
-   "cadena": "ChangoMás",
-   "precio": 2531.4,
-   "link": "https://www.masonline.com.ar/jabon-liquido-zorro-quitamanchas-800-ml-2/p",
-   "referencia": 4219.0,
-   "precio_2da": 4190.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 39.6,
-   "score": 1583,
-   "pr": {
-    "Vea": [
-     4190.0,
-     "https://www.vea.com.ar/jabon-liquido-evolution-quitamanchas-dp-800ml/p"
-    ],
-    "Jumbo": [
-     4250.0,
-     "https://www.jumbo.com.ar/jabon-liquido-evolution-quitamanchas-dp-800ml/p"
-    ],
-    "ChangoMás": [
-     2531.4,
-     "https://www.masonline.com.ar/jabon-liquido-zorro-quitamanchas-800-ml-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Suavizante para Ropa Oriental 900 Ml Zorro",
-   "m": "ZORRO",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/892934/Suavizante-Zorro-Oriental-Dp-900ml-1-999653.jpg?v=639003731561100000",
-   "cadena": "ChangoMás",
-   "precio": 2243.4,
-   "link": "https://www.masonline.com.ar/suavizante-oriental-zorro-dp-900-ml-2/p",
-   "referencia": 3739.0,
-   "precio_2da": 3700.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 39.4,
-   "score": 1575,
-   "pr": {
-    "Jumbo": [
-     4300.0,
-     "https://www.jumbo.com.ar/suavizante-zorro-oriental-dp-900ml/p"
-    ],
-    "ChangoMás": [
-     2243.4,
-     "https://www.masonline.com.ar/suavizante-oriental-zorro-dp-900-ml-2/p"
-    ],
-    "Carrefour": [
-     3700.0,
-     "https://www.carrefour.com.ar/zorro-deluxe-suavizante-oriental-900-ml-730460/p"
     ]
    }
   },
@@ -735,6 +619,37 @@
    }
   },
   {
+   "n": "Shampoo Bond Intense Repair 200 Ml Dove",
+   "m": "DOVE",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/935004/13710774166.jpg?v=639282790948230000",
+   "cadena": "Carrefour",
+   "precio": 4235.4,
+   "link": "https://www.carrefour.com.ar/shampoo-dove-bond-repair-peptido-200-ml-743827/p",
+   "referencia": 7059.0,
+   "precio_2da": 6790.19,
+   "baja_pct": 40.0,
+   "brecha_pct": 37.6,
+   "score": 1505,
+   "pr": {
+    "Jumbo": [
+     7850.0,
+     "https://www.jumbo.com.ar/shampoo-dove-bond-intense-repair-200-ml-2/p"
+    ],
+    "Comodín": [
+     6790.19,
+     "https://www.comodinencasa.com.ar/shampoo-dove-bond-intense-repair-200ml/p"
+    ],
+    "ChangoMás": [
+     7049.0,
+     "https://www.masonline.com.ar/shampoo-dove-bond-intense-repair-200ml-2/p"
+    ],
+    "Carrefour": [
+     4235.4,
+     "https://www.carrefour.com.ar/shampoo-dove-bond-repair-peptido-200-ml-743827/p"
+    ]
+   }
+  },
+  {
    "n": "Toallitas Xtra Triple Proteccion Seca 16 Un Always",
    "m": "ALWAYS",
    "i": "https://veaargentina.vtexassets.com/arquivos/ids/791976/Toallas-Femeninas-Always-Toa-Fem-Always-Xtra-Triple-Prot-Seca-16u-1-989501.jpg?v=638291901765430000",
@@ -762,6 +677,33 @@
     "ChangoMás": [
      9479.0,
      "https://www.masonline.com.ar/toalla-femeninas-always-triple-proteccion-dia-seca-16un-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Chicles Beldent Infinit Menta 13,3 Gr",
+   "m": "BELDENT",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/923928/7622201421496.jpg?v=639223204994000000",
+   "cadena": "Carrefour",
+   "precio": 845.0,
+   "link": "https://www.carrefour.com.ar/chicles-beldent-infinit-menta-13-3-g/p",
+   "referencia": 1300.0,
+   "precio_2da": 1479.0,
+   "baja_pct": 35.0,
+   "brecha_pct": 42.9,
+   "score": 1500,
+   "pr": {
+    "Jumbo": [
+     1750.0,
+     "https://www.jumbo.com.ar/chicles-beldent-infinit-menta-13-3-gr-2/p"
+    ],
+    "ChangoMás": [
+     1479.0,
+     "https://www.masonline.com.ar/chicle-beldent-infinit-menta-13-3g-2/p"
+    ],
+    "Carrefour": [
+     845.0,
+     "https://www.carrefour.com.ar/chicles-beldent-infinit-menta-13-3-g/p"
     ]
    }
   }
