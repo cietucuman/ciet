@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-15",
- "actualizado": "2026-12-15 18:43",
+ "fecha": "2026-12-16",
+ "actualizado": "2026-12-16 16:21",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -9,7 +9,6 @@
   "ventana_dias": 7
  },
  "dias_historia": [
-  "2026-12-05",
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
@@ -19,41 +18,11 @@
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "total": 21,
  "ofertas": [
-  {
-   "n": "Acondicionador Liso Infinito 200 Ml Pantene",
-   "m": "PANTENE",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/808460/Aco-Pantene-Provmir-Liso-Infinito-200ml-1-1006948.jpg?v=638422478386030000",
-   "cadena": "Jumbo",
-   "precio": 2220.0,
-   "link": "https://www.jumbo.com.ar/acondicionador-pro-v-miracles-liso-infinito-200-ml-pantene-2/p",
-   "referencia": 7400.0,
-   "precio_2da": 4314.0,
-   "baja_pct": 70.0,
-   "brecha_pct": 48.5,
-   "score": 3398,
-   "pr": {
-    "Vea": [
-     4314.0,
-     "https://www.vea.com.ar/acondicionador-pro-v-miracles-liso-infinito-200-ml-pantene-2/p"
-    ],
-    "Jumbo": [
-     2220.0,
-     "https://www.jumbo.com.ar/acondicionador-pro-v-miracles-liso-infinito-200-ml-pantene-2/p"
-    ],
-    "ChangoMás": [
-     7259.0,
-     "https://www.masonline.com.ar/acondicionador-pantene-liso-200-ml-2/p"
-    ],
-    "Comodín": [
-     6413.69,
-     "https://www.comodinencasa.com.ar/acondicionador-pantene-prom-liso-i-200ml/p"
-    ]
-   }
-  },
   {
    "n": "Bebida isotónica Gatorade Manzana 1,25 lts",
    "m": "Gatorade",
@@ -179,6 +148,33 @@
    }
   },
   {
+   "n": "Bebida Frizzante Sabor Blue 473 Cc Frizze",
+   "m": "FRIZZE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/863164/Frizante-Frizze-Blue-473cc-1-879974.jpg?v=638798097661800000",
+   "cadena": "Vea",
+   "precio": 1390.0,
+   "link": "https://www.vea.com.ar/frizante-frizze-blue-473cc/p",
+   "referencia": 2790.0,
+   "precio_2da": 2789.0,
+   "baja_pct": 50.2,
+   "brecha_pct": 50.2,
+   "score": 2517,
+   "pr": {
+    "Vea": [
+     1390.0,
+     "https://www.vea.com.ar/frizante-frizze-blue-473cc/p"
+    ],
+    "Jumbo": [
+     2900.0,
+     "https://www.jumbo.com.ar/frizante-frizze-blue-473cc/p"
+    ],
+    "Carrefour": [
+     2789.0,
+     "https://www.carrefour.com.ar/frizante-frizze-blue-evolution-lata-473-cc/p"
+    ]
+   }
+  },
+  {
    "n": "Jugo En Polvo Verao Naranja 7gr",
    "m": "VERAO",
    "i": "https://veaargentina.vtexassets.com/arquivos/ids/775668/Jugo-En-Polvo-Verao-Naranja-7gr-1-941067.jpg?v=638163166846800000",
@@ -206,6 +202,68 @@
    }
   },
   {
+   "n": "Vino blanco Chardonnay Emilia 750 ml",
+   "m": "Emilia",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/821044/7790070760746_02.jpg?v=639083181326470000",
+   "cadena": "Jumbo",
+   "precio": 4750.0,
+   "link": "https://www.jumbo.com.ar/vino-emilia-chardonnay-750ml/p",
+   "referencia": 9500.0,
+   "precio_2da": 9090.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.7,
+   "score": 2387,
+   "pr": {
+    "Carrefour": [
+     9090.0,
+     "https://www.carrefour.com.ar/vino-blanco-sauvignon-blanc-emilia-750-ml-722949/p"
+    ],
+    "Vea": [
+     9190.0,
+     "https://www.vea.com.ar/vino-emilia-chardonnay-750ml/p"
+    ],
+    "Jumbo": [
+     4750.0,
+     "https://www.jumbo.com.ar/vino-emilia-chardonnay-750ml/p"
+    ],
+    "ChangoMás": [
+     9699.0,
+     "https://www.masonline.com.ar/vino-blanco-emilia-chardonnay-750-ml-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino Emilia Dulce Nat Mb-rosé 750cc",
+   "m": "EMILIA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/791469/Vino-Emilia-Dulce-Nat-Mb-ros-750cc-1-986817.jpg?v=638288338064800000",
+   "cadena": "Jumbo",
+   "precio": 4750.0,
+   "link": "https://www.jumbo.com.ar/vino-emilia-dulce-nat-mb-rose-750cc/p",
+   "referencia": 9500.0,
+   "precio_2da": 9090.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.7,
+   "score": 2387,
+   "pr": {
+    "Vea": [
+     9190.0,
+     "https://www.vea.com.ar/vino-emilia-dulce-nat-mb-rose-750cc/p"
+    ],
+    "Jumbo": [
+     4750.0,
+     "https://www.jumbo.com.ar/vino-emilia-dulce-nat-mb-rose-750cc/p"
+    ],
+    "Carrefour": [
+     9090.0,
+     "https://www.carrefour.com.ar/vino-roaso-malbec-dulce-natural-emilia-750-ml-725350/p"
+    ],
+    "ChangoMás": [
+     9699.0,
+     "https://www.masonline.com.ar/vino-rosado-emilia-dulce-natural-750-ml/p"
+    ]
+   }
+  },
+  {
    "n": "Cerveza artesanal Antares Honey 473 ml",
    "m": "Antares",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/794097/7798091030299_01.jpg?v=639046450714770000",
@@ -229,6 +287,37 @@
     "ChangoMás": [
      4739.0,
      "https://www.masonline.com.ar/cerveza-honey-lata-antares-473-cc-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino tinto Malbec Emilia 750 ml",
+   "m": "Emilia",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/822145/7790070760722_02.jpg?v=639083181685030000",
+   "cadena": "Jumbo",
+   "precio": 4750.0,
+   "link": "https://www.jumbo.com.ar/vino-emilia-malbec-750cc/p",
+   "referencia": 9500.0,
+   "precio_2da": 8729.1,
+   "baja_pct": 50.0,
+   "brecha_pct": 45.6,
+   "score": 2279,
+   "pr": {
+    "Carrefour": [
+     9000.0,
+     "https://www.carrefour.com.ar/vinto-tinto-emilia-malbec-750-cc-721777/p"
+    ],
+    "Vea": [
+     9190.0,
+     "https://www.vea.com.ar/vino-emilia-malbec-750cc/p"
+    ],
+    "Jumbo": [
+     4750.0,
+     "https://www.jumbo.com.ar/vino-emilia-malbec-750cc/p"
+    ],
+    "ChangoMás": [
+     8729.1,
+     "https://www.masonline.com.ar/vino-tinto-emilia-malbec-750ml-2/p"
     ]
    }
   },
@@ -264,68 +353,126 @@
    }
   },
   {
-   "n": "Bebida isotónica Powerade Manzana 995 ml",
-   "m": "Powerade",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/787246/7790895006036_01.jpg?v=639029544077230000",
-   "cadena": "ChangoMás",
-   "precio": 1599.0,
-   "link": "https://www.masonline.com.ar/bebida-isotonica-manzana-powerade-995-cc-2/p",
-   "referencia": 3699.0,
-   "precio_2da": 2405.0,
-   "baja_pct": 56.8,
-   "brecha_pct": 33.5,
-   "score": 1903,
+   "n": "Vino Emilia Dulce Natural Moscatel 750cc",
+   "m": "EMILIA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/791467/Vino-Emilia-Dulce-Natural-Moscatel-750cc-1-986810.jpg?v=638288338057570000",
+   "cadena": "Jumbo",
+   "precio": 4750.0,
+   "link": "https://www.jumbo.com.ar/vino-emilia-dulce-natural-moscatel-750cc/p",
+   "referencia": 9500.0,
+   "precio_2da": 7977.39,
+   "baja_pct": 50.0,
+   "brecha_pct": 40.5,
+   "score": 2023,
    "pr": {
-    "Carrefour": [
-     2405.0,
-     "https://www.carrefour.com.ar/bebida-isotonica-powerade-manzana-995-ml-570807/p"
-    ],
     "Vea": [
-     2593.5,
-     "https://www.vea.com.ar/isotonico-powerade-manzana-995cc/p"
+     9190.0,
+     "https://www.vea.com.ar/vino-emilia-dulce-natural-moscatel-750cc/p"
     ],
     "Jumbo": [
-     2665.0,
-     "https://www.jumbo.com.ar/isotonico-powerade-manzana-995cc/p"
+     4750.0,
+     "https://www.jumbo.com.ar/vino-emilia-dulce-natural-moscatel-750cc/p"
     ],
     "Comodín": [
-     3848.0,
-     "https://www.comodinencasa.com.ar/bebida-isotonica-powerade-manzana-995cc/p"
+     7977.39,
+     "https://www.comodinencasa.com.ar/vino-emilia-dulce-natural-moscatel-750ml/p"
+    ],
+    "Carrefour": [
+     9090.0,
+     "https://www.carrefour.com.ar/vino-blanco-dulce-chenin-chardonnay-estancion-mendoza-750-ml-740442/p"
     ],
     "ChangoMás": [
-     1599.0,
-     "https://www.masonline.com.ar/bebida-isotonica-manzana-powerade-995-cc-2/p"
+     9699.0,
+     "https://www.masonline.com.ar/vino-blanco-emilia-dulce-natural-750-ml-2/p"
     ]
    }
   },
   {
-   "n": "Bebida isotónica Powerade Mountain Blast 995 ml",
-   "m": "Powerade",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/787244/7790895006029_01.jpg?v=639029543843400000",
+   "n": "Papas Gourmet Crispers con Piel 600 Grs Mc Cain",
+   "m": "MC CAIN",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/853366/Papas-Gourmet-Crispers-X-600-Gr-Mc-Cain-1-1031068.jpg?v=638731569683430000",
    "cadena": "ChangoMás",
-   "precio": 1599.0,
-   "link": "https://www.masonline.com.ar/bebida-isotonica-mountain-blast-powerade-995-cc-2/p",
-   "referencia": 3699.0,
-   "precio_2da": 2405.0,
-   "baja_pct": 56.8,
-   "brecha_pct": 33.5,
-   "score": 1903,
+   "precio": 5449.0,
+   "link": "https://www.masonline.com.ar/papas-gourmet-mc-cain-crispers-600-g/p",
+   "referencia": 9929.0,
+   "precio_2da": 9790.0,
+   "baja_pct": 45.1,
+   "brecha_pct": 44.3,
+   "score": 2001,
    "pr": {
-    "Carrefour": [
-     2405.0,
-     "https://www.carrefour.com.ar/bebida-isotonica-powerade-mountain-blast-995-ml-570806/p"
+    "Vea": [
+     9790.0,
+     "https://www.vea.com.ar/papas-gourmet-crispers-x-600-gr-mc-cain/p"
     ],
     "Jumbo": [
-     2665.0,
-     "https://www.jumbo.com.ar/isotonico-powerade-mountain-blast-995cc/p"
-    ],
-    "Comodín": [
-     3848.0,
-     "https://www.comodinencasa.com.ar/bebida-isotonica-powerade-mountain-995cc/p"
+     10100.0,
+     "https://www.jumbo.com.ar/papas-gourmet-crispers-x-600-gr-mc-cain/p"
     ],
     "ChangoMás": [
-     1599.0,
-     "https://www.masonline.com.ar/bebida-isotonica-mountain-blast-powerade-995-cc-2/p"
+     5449.0,
+     "https://www.masonline.com.ar/papas-gourmet-mc-cain-crispers-600-g/p"
+    ]
+   }
+  },
+  {
+   "n": "Pasta dental Oral B extra blanco 70 g.",
+   "m": "Oral B",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/990547/7500435150248_01.jpg?v=639306113538670000",
+   "cadena": "Jumbo",
+   "precio": 1245.0,
+   "link": "https://www.jumbo.com.ar/pasta-dental-oral-b-extra-blanco-x-70g/p",
+   "referencia": 2075.0,
+   "precio_2da": 2394.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 48.0,
+   "score": 1920,
+   "pr": {
+    "Carrefour": [
+     3000.0,
+     "https://www.carrefour.com.ar/pasta-dental-oral-b-extra-blanco-70-g-664166/p"
+    ],
+    "Vea": [
+     2394.0,
+     "https://www.vea.com.ar/pasta-dental-oral-b-extra-blanco-x-70g/p"
+    ],
+    "Jumbo": [
+     1245.0,
+     "https://www.jumbo.com.ar/pasta-dental-oral-b-extra-blanco-x-70g/p"
+    ],
+    "Comodín": [
+     3502.79,
+     "https://www.comodinencasa.com.ar/crema-dental-oral-b-extra-blanco-70gr/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino tinto Cabernet Sauvignon Emilia 750 ml",
+   "m": "Emilia",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/822151/7790070760760_02.jpg?v=639083181690030000",
+   "cadena": "Jumbo",
+   "precio": 4750.0,
+   "link": "https://www.jumbo.com.ar/vino-emilia-cabernet-sauvignon-750cc/p",
+   "referencia": 9500.0,
+   "precio_2da": 7532.79,
+   "baja_pct": 50.0,
+   "brecha_pct": 36.9,
+   "score": 1847,
+   "pr": {
+    "Carrefour": [
+     9090.0,
+     "https://www.carrefour.com.ar/vino-tinto-emilia-cabernet-sauvignon-750-cc-721780/p"
+    ],
+    "Jumbo": [
+     4750.0,
+     "https://www.jumbo.com.ar/vino-emilia-cabernet-sauvignon-750cc/p"
+    ],
+    "Comodín": [
+     7532.79,
+     "https://www.comodinencasa.com.ar/vino-emilia-cabernet-sauvignon-x-750-cc/p"
+    ],
+    "ChangoMás": [
+     9699.0,
+     "https://www.masonline.com.ar/vino-tinto-emilia-cabernet-sauvignon-750-ml-2/p"
     ]
    }
   },
@@ -361,91 +508,29 @@
    }
   },
   {
-   "n": "Vino Tinto Angélica Zapata Malbec 750 Cc",
-   "m": "ANGELICA ZAPATA",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/872571/Vino-Tinto-Ang-lica-Zapata-Malbec-750-Cc-1-248947.jpg?v=638864625736470000",
-   "cadena": "ChangoMás",
-   "precio": 27659.4,
-   "link": "https://www.masonline.com.ar/vino-malbec-angelica-zapata-750ml-2/p",
-   "referencia": 46099.0,
-   "precio_2da": 46560.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 40.6,
-   "score": 1624,
-   "pr": {
-    "Jumbo": [
-     48450.0,
-     "https://www.jumbo.com.ar/vino-tinto-angelica-zapata-malbec-750-cc/p"
-    ],
-    "Carrefour": [
-     46560.0,
-     "https://www.carrefour.com.ar/vino-tinto-malbec-alta-angelica-zapata-750-cc-502834/p"
-    ],
-    "ChangoMás": [
-     27659.4,
-     "https://www.masonline.com.ar/vino-malbec-angelica-zapata-750ml-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino Tinto Angélica Zapata Cabernet Sauvignon 750 Cc",
-   "m": "ANGELICA ZAPATA",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/872555/Vino-Tinto-Ang-lica-Zapata-Cabernet-Sauvignon-750-Cc-1-16293.jpg?v=638864625679830000",
-   "cadena": "ChangoMás",
-   "precio": 25319.4,
-   "link": "https://www.masonline.com.ar/vino-tinto-cabernet-sauvignon-angelica-zapata-750-ml-2/p",
-   "referencia": 42199.0,
-   "precio_2da": 42620.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 40.6,
-   "score": 1624,
-   "pr": {
-    "Jumbo": [
-     43200.0,
-     "https://www.jumbo.com.ar/vino-tinto-angelica-zapata-cabernet-sauvignon-750-cc/p"
-    ],
-    "Carrefour": [
-     42620.0,
-     "https://www.carrefour.com.ar/vino-tinto-cabernet-alta-angelica-zapata-750-cc-502840/p"
-    ],
-    "ChangoMás": [
-     25319.4,
-     "https://www.masonline.com.ar/vino-tinto-cabernet-sauvignon-angelica-zapata-750-ml-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador Multisuperficies Cif Flores de Lavanda Ultra Brillo Gatillo 400 ml",
-   "m": "Cif",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/923917/7791290795471_01.jpg?v=639240410827570000",
-   "cadena": "Comodín",
-   "precio": 2978.49,
-   "link": "https://www.comodinencasa.com.ar/lustramueble-cif-flores-lavand-gat-400ml/p",
-   "referencia": 4582.29,
-   "precio_2da": 5500.0,
+   "n": "Pastillas De Goma Mogul Jelly Beans 50g",
+   "m": "MOGUL",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/843520/Pastillas-De-Goma-Mogul-Jelly-Beans-50G-Pastillas-De-Goma-Mogul-Jelly-Beans-50g-1-1025648.jpg?v=638658132046900000",
+   "cadena": "Carrefour",
+   "precio": 805.35,
+   "link": "https://www.carrefour.com.ar/gomitas-mogul-jelly-beans-50-grs-750026/p",
+   "referencia": 1239.0,
+   "precio_2da": 1519.0,
    "baja_pct": 35.0,
-   "brecha_pct": 45.8,
-   "score": 1605,
+   "brecha_pct": 47.0,
+   "score": 1644,
    "pr": {
-    "Carrefour": [
-     5500.0,
-     "https://www.carrefour.com.ar/limpiador-multisuperficies-cif-flores-de-lavanda-ultra-brillo-gatillo-400-ml-727983/p"
-    ],
-    "Vea": [
-     5590.0,
-     "https://www.vea.com.ar/limpiador-multisuperficies-flores-de-lavanda-ultra-brillo-400-ml-gatillo-cif/p"
-    ],
     "Jumbo": [
-     5900.0,
-     "https://www.jumbo.com.ar/limpiador-multisuperficies-flores-de-lavanda-ultra-brillo-400-ml-gatillo-cif/p"
+     1650.0,
+     "https://www.jumbo.com.ar/pastillas-de-goma-mogul-jelly-beans-50g/p"
     ],
-    "Comodín": [
-     2978.49,
-     "https://www.comodinencasa.com.ar/lustramueble-cif-flores-lavand-gat-400ml/p"
+    "Carrefour": [
+     805.35,
+     "https://www.carrefour.com.ar/gomitas-mogul-jelly-beans-50-grs-750026/p"
     ],
     "ChangoMás": [
-     6229.0,
-     "https://www.masonline.com.ar/lustramuebles-cif-gatillo-multiesp-lavanda-400-cc-2/p"
+     1519.0,
+     "https://www.masonline.com.ar/gomitas-mogul-jelly-beans-50-g/p"
     ]
    }
   },
@@ -477,91 +562,60 @@
    }
   },
   {
-   "n": "Limpiador Multisuperficies Cif Original Ultra Brillo Gatillo 400 ml",
-   "m": "Cif",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/923814/7791290792753_01.jpg?v=639240404413530000",
-   "cadena": "Comodín",
-   "precio": 2978.49,
-   "link": "https://www.comodinencasa.com.ar/lustramueble-cif-brillo-anti-p-gat-400ml/p",
-   "referencia": 4582.29,
-   "precio_2da": 5490.0,
-   "baja_pct": 35.0,
-   "brecha_pct": 45.7,
-   "score": 1601,
+   "n": "Vodka Ice Pop Sernova 700 ml",
+   "m": "Sernova",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/909818/7790290101824_02.jpg?v=639213822595100000",
+   "cadena": "ChangoMás",
+   "precio": 8279.4,
+   "link": "https://www.masonline.com.ar/vodka-sernova-ice-pop-700ml/p",
+   "referencia": 13799.0,
+   "precio_2da": 13800.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.0,
+   "score": 1600,
    "pr": {
     "Carrefour": [
-     5500.0,
-     "https://www.carrefour.com.ar/limpiador-multisuperficies-cif-original-ultra-brillo-gatillo-400-ml-703590/p"
+     13800.0,
+     "https://www.carrefour.com.ar/vodka-ice-pop-sernova-700-ml-783659/p"
     ],
     "Vea": [
-     5490.0,
-     "https://www.vea.com.ar/limpiador-multisuperficies-cif-original-ultra-brillo-400-ml/p"
-    ],
-    "Jumbo": [
-     5750.0,
-     "https://www.jumbo.com.ar/limpiador-multisuperficies-cif-original-ultra-brillo-400-ml/p"
+     14590.0,
+     "https://www.vea.com.ar/vodka-sernova-ice-pop-bot-700-ml/p"
     ],
     "Comodín": [
-     2978.49,
-     "https://www.comodinencasa.com.ar/lustramueble-cif-brillo-anti-p-gat-400ml/p"
+     15599.99,
+     "https://www.comodinencasa.com.ar/vodka-sernova-ice-pop-700-cc/p"
+    ],
+    "ChangoMás": [
+     8279.4,
+     "https://www.masonline.com.ar/vodka-sernova-ice-pop-700ml/p"
     ]
    }
   },
   {
-   "n": "Ravioles 4 quesos La salteña 900 g.",
-   "m": "La Salteña",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/889941/7790070621818_E01.jpg?v=639167011308530000",
-   "cadena": "Vea",
-   "precio": 5394.0,
-   "link": "https://www.vea.com.ar/ravioles-la-saltena-4-quesos-900g/p",
-   "referencia": 8990.0,
-   "precio_2da": 8925.29,
+   "n": "Shampoo Dove Uv Repair 200Ml",
+   "m": "Dove",
+   "i": "https://alberdisa.vteximg.com.br/arquivos/ids/183856/23679.jpg?v=639256265610170000",
+   "cadena": "Carrefour",
+   "precio": 3594.0,
+   "link": "https://www.carrefour.com.ar/shampoo-dove-uv-repair-glow-200-ml-768590/p",
+   "referencia": 5990.0,
+   "precio_2da": 5979.0,
    "baja_pct": 40.0,
-   "brecha_pct": 39.6,
-   "score": 1583,
+   "brecha_pct": 39.9,
+   "score": 1596,
    "pr": {
-    "Carrefour": [
-     9000.0,
-     "https://www.carrefour.com.ar/ravioles-4-quesos-la-saltena-900-g-721751/p"
-    ],
-    "Vea": [
-     5394.0,
-     "https://www.vea.com.ar/ravioles-la-saltena-4-quesos-900g/p"
-    ],
     "Comodín": [
-     8925.29,
-     "https://www.comodinencasa.com.ar/ravioles-la-saltena-quesos-900-gr/p"
-    ],
-    "ChangoMás": [
-     9719.0,
-     "https://www.masonline.com.ar/ravioles-la-saltena-cuatro-quesos-900g-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Chocolate Aireado Cofler 27 Gr",
-   "m": "COFLER",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/937316/11819202001.jpg?v=639288828560800000",
-   "cadena": "Jumbo",
-   "precio": 1680.0,
-   "link": "https://www.jumbo.com.ar/chocolate-aireado-cofler-27-gr-2/p",
-   "referencia": 2800.0,
-   "precio_2da": 2719.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 38.2,
-   "score": 1529,
-   "pr": {
-    "Jumbo": [
-     1680.0,
-     "https://www.jumbo.com.ar/chocolate-aireado-cofler-27-gr-2/p"
-    ],
-    "ChangoMás": [
-     2829.0,
-     "https://www.masonline.com.ar/chocolate-con-leche-aireado-cofler-27g-2/p"
+     6790.19,
+     "https://www.comodinencasa.com.ar/shampoo-dove-uv-repair-200ml/p"
     ],
     "Carrefour": [
-     2719.0,
-     "https://www.carrefour.com.ar/chocolate-cofler-air-27-g/p"
+     3594.0,
+     "https://www.carrefour.com.ar/shampoo-dove-uv-repair-glow-200-ml-768590/p"
+    ],
+    "ChangoMás": [
+     5979.0,
+     "https://www.masonline.com.ar/shampoo-dove-uv-repair-glow-200-ml/p"
     ]
    }
   },
@@ -589,64 +643,6 @@
     "ChangoMás": [
      14959.0,
      "https://www.masonline.com.ar/vino-tinto-fond-de-cave-reserva-cabernet-sauvignon-750-ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Alfajor De Arroz Marroc 22 Gr X 6 Un Chocoarroz",
-   "m": "CHOCOARROZ",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/896167/Alfajor-De-Arroz-Marroc-22-Gr-X-6-Un-Chocoarroz-1-870155.jpg?v=639052113809130000",
-   "cadena": "Jumbo",
-   "precio": 5000.0,
-   "link": "https://www.jumbo.com.ar/alfajor-de-arroz-marroc-22-gr-x-6-un-chocoarroz/p",
-   "referencia": 8333.35,
-   "precio_2da": 8007.99,
-   "baja_pct": 40.0,
-   "brecha_pct": 37.6,
-   "score": 1502,
-   "pr": {
-    "Jumbo": [
-     5000.0,
-     "https://www.jumbo.com.ar/alfajor-de-arroz-marroc-22-gr-x-6-un-chocoarroz/p"
-    ],
-    "Comodín": [
-     8007.99,
-     "https://www.comodinencasa.com.ar/alfajor-chocoarroz-marroc-6x22gr/p"
-    ],
-    "ChangoMás": [
-     8989.0,
-     "https://www.masonline.com.ar/alfajor-de-arroz-chocoarroz-marroc-x-6u-2/p"
-    ],
-    "Carrefour": [
-     9969.0,
-     "https://www.carrefour.com.ar/alfajor-arroz-marroc-chocoarroz-6-22-g/p"
-    ]
-   }
-  },
-  {
-   "n": "Chicles Beldent Infinit Menta 13,3 Gr",
-   "m": "BELDENT",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/923928/7622201421496.jpg?v=639223204994000000",
-   "cadena": "Carrefour",
-   "precio": 845.0,
-   "link": "https://www.carrefour.com.ar/chicles-beldent-infinit-menta-13-3-g/p",
-   "referencia": 1300.0,
-   "precio_2da": 1479.0,
-   "baja_pct": 35.0,
-   "brecha_pct": 42.9,
-   "score": 1500,
-   "pr": {
-    "Jumbo": [
-     1750.0,
-     "https://www.jumbo.com.ar/chicles-beldent-infinit-menta-13-3-gr-2/p"
-    ],
-    "ChangoMás": [
-     1479.0,
-     "https://www.masonline.com.ar/chicle-beldent-infinit-menta-13-3g-2/p"
-    ],
-    "Carrefour": [
-     845.0,
-     "https://www.carrefour.com.ar/chicles-beldent-infinit-menta-13-3-g/p"
     ]
    }
   }
