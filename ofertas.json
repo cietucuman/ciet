@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-16",
- "actualizado": "2026-12-16 16:21",
+ "fecha": "2026-12-17",
+ "actualizado": "2026-12-17 11:39",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -9,7 +9,6 @@
   "ventana_dias": 7
  },
  "dias_historia": [
-  "2026-12-06",
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
@@ -19,10 +18,42 @@
   "2026-12-13",
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
- "total": 21,
+ "total": 35,
  "ofertas": [
+  {
+   "n": "Acondicionador Liso Infinito 200 Ml Pantene",
+   "m": "PANTENE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/808460/Aco-Pantene-Provmir-Liso-Infinito-200ml-1-1006948.jpg?v=638422478386030000",
+   "cadena": "Jumbo",
+   "precio": 2220.0,
+   "link": "https://www.jumbo.com.ar/acondicionador-pro-v-miracles-liso-infinito-200-ml-pantene-2/p",
+   "referencia": 7400.0,
+   "precio_2da": 4314.0,
+   "baja_pct": 70.0,
+   "brecha_pct": 48.5,
+   "score": 3398,
+   "pr": {
+    "Vea": [
+     4314.0,
+     "https://www.vea.com.ar/acondicionador-pro-v-miracles-liso-infinito-200-ml-pantene-2/p"
+    ],
+    "Jumbo": [
+     2220.0,
+     "https://www.jumbo.com.ar/acondicionador-pro-v-miracles-liso-infinito-200-ml-pantene-2/p"
+    ],
+    "ChangoMás": [
+     7259.0,
+     "https://www.masonline.com.ar/acondicionador-pantene-liso-200-ml-2/p"
+    ],
+    "Comodín": [
+     6413.69,
+     "https://www.comodinencasa.com.ar/acondicionador-pantene-prom-liso-i-200ml/p"
+    ]
+   }
+  },
   {
    "n": "Bebida isotónica Gatorade Manzana 1,25 lts",
    "m": "Gatorade",
@@ -264,6 +295,60 @@
    }
   },
   {
+   "n": "Mayonesa clásica Hellmans dp 275.5 grs",
+   "m": "Hellmanns",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/896650/7794000009714_E02.jpg?v=639184368283630000",
+   "cadena": "Jumbo",
+   "precio": 1050.0,
+   "link": "https://www.jumbo.com.ar/mayonesa-clasica-pack-ahorro-275-5gr-hellman-s/p",
+   "referencia": 2100.0,
+   "precio_2da": 1990.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.2,
+   "score": 2362,
+   "pr": {
+    "Carrefour": [
+     2100.0,
+     "https://www.carrefour.com.ar/mayonesa-clasica-hellmans-dp-275-5-grs-780740/p"
+    ],
+    "Vea": [
+     1990.0,
+     "https://www.vea.com.ar/mayonesa-clasica-pack-ahorro-275-5gr-hellman-s/p"
+    ],
+    "Jumbo": [
+     1050.0,
+     "https://www.jumbo.com.ar/mayonesa-clasica-pack-ahorro-275-5gr-hellman-s/p"
+    ]
+   }
+  },
+  {
+   "n": "Mayonesa Natura 950 g.",
+   "m": "Natura",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/898498/7791866001357_E02.jpg?v=639186153731130000",
+   "cadena": "Jumbo",
+   "precio": 3375.0,
+   "link": "https://www.jumbo.com.ar/aderezo-mayonesa-natura-950-gr/p",
+   "referencia": 6750.0,
+   "precio_2da": 6390.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.2,
+   "score": 2359,
+   "pr": {
+    "Carrefour": [
+     6400.0,
+     "https://www.carrefour.com.ar/mayonesa-natura-950-g/p"
+    ],
+    "Vea": [
+     6390.0,
+     "https://www.vea.com.ar/aderezo-mayonesa-natura-950-gr/p"
+    ],
+    "Jumbo": [
+     3375.0,
+     "https://www.jumbo.com.ar/aderezo-mayonesa-natura-950-gr/p"
+    ]
+   }
+  },
+  {
    "n": "Cerveza artesanal Antares Honey 473 ml",
    "m": "Antares",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/794097/7798091030299_01.jpg?v=639046450714770000",
@@ -287,6 +372,33 @@
     "ChangoMás": [
      4739.0,
      "https://www.masonline.com.ar/cerveza-honey-lata-antares-473-cc-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Mayonesa clásica Hellmanns sin tacc doypack 950 g.",
+   "m": "Hellmanns",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/898689/7794000006058_E01.jpg?v=639186196487130000",
+   "cadena": "Jumbo",
+   "precio": 3250.0,
+   "link": "https://www.jumbo.com.ar/mayonesa-clasica-sin-tacc-doypack-950-gr-hellmann-s/p",
+   "referencia": 6500.0,
+   "precio_2da": 6069.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 46.4,
+   "score": 2322,
+   "pr": {
+    "Carrefour": [
+     6069.0,
+     "https://www.carrefour.com.ar/mayonesa-clasica-hellmann-s-sin-tacc-doypack-950-g-694756/p"
+    ],
+    "Vea": [
+     6290.0,
+     "https://www.vea.com.ar/mayonesa-clasica-sin-tacc-doypack-950-gr-hellmann-s/p"
+    ],
+    "Jumbo": [
+     3250.0,
+     "https://www.jumbo.com.ar/mayonesa-clasica-sin-tacc-doypack-950-gr-hellmann-s/p"
     ]
    }
   },
@@ -322,6 +434,33 @@
    }
   },
   {
+   "n": "Mayonesa Fiesta 237 grs",
+   "m": "Festa",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/898857/7791620187723_02.jpg?v=639186817851030000",
+   "cadena": "Jumbo",
+   "precio": 486.0,
+   "link": "https://www.jumbo.com.ar/mayonesa-d-fiesta-x237g/p",
+   "referencia": 972.0,
+   "precio_2da": 890.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 45.4,
+   "score": 2270,
+   "pr": {
+    "Carrefour": [
+     1079.0,
+     "https://www.carrefour.com.ar/mayonesa-fiesta-237-grs-721946/p"
+    ],
+    "Vea": [
+     890.0,
+     "https://www.vea.com.ar/mayonesa-d-fiesta-x237g/p"
+    ],
+    "Jumbo": [
+     486.0,
+     "https://www.jumbo.com.ar/mayonesa-d-fiesta-x237g/p"
+    ]
+   }
+  },
+  {
    "n": "Jabón en Barra Rexona Aloe Multipack x3 90 grs",
    "m": "Rexona",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/921849/7791293046907_01.jpg?v=639238738646530000",
@@ -353,6 +492,68 @@
    }
   },
   {
+   "n": "Mayonesa Clásica Hellmanns sin tacc doypack 475 g.",
+   "m": "Hellmanns",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/898688/7794000006072_E01.jpg?v=639186195936630000",
+   "cadena": "Jumbo",
+   "precio": 1359.5,
+   "link": "https://www.jumbo.com.ar/mayonesa-hellmann-s-clasica-sin-tacc-doypack-475-gr/p",
+   "referencia": 3149.0,
+   "precio_2da": 2190.0,
+   "baja_pct": 56.8,
+   "brecha_pct": 37.9,
+   "score": 2155,
+   "pr": {
+    "Carrefour": [
+     2200.0,
+     "https://www.carrefour.com.ar/mayonesa-clasica-hellmanns-sin-tacc-doypack-475-g-694755/p"
+    ],
+    "Vea": [
+     2190.0,
+     "https://www.vea.com.ar/mayonesa-hellmann-s-clasica-sin-tacc-doypack-475-gr/p"
+    ],
+    "Jumbo": [
+     1359.5,
+     "https://www.jumbo.com.ar/mayonesa-hellmann-s-clasica-sin-tacc-doypack-475-gr/p"
+    ]
+   }
+  },
+  {
+   "n": "Mayonesa Liviana 475 Grs Hellmann's",
+   "m": "HELLMANN´S",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/856854/Mayonesa-Liviana-Doypack-475-Gr-Hellmann-s-Mayonesa-Hellmann-s-Liviana-Doypack-475-Gr-1-943077.jpg?v=638755979789830000",
+   "cadena": "Jumbo",
+   "precio": 1359.5,
+   "link": "https://www.jumbo.com.ar/mayonesa-hellmann-s-liviana-doypack-475-gr/p",
+   "referencia": 3149.0,
+   "precio_2da": 2190.0,
+   "baja_pct": 56.8,
+   "brecha_pct": 37.9,
+   "score": 2155,
+   "pr": {
+    "Vea": [
+     2190.0,
+     "https://www.vea.com.ar/mayonesa-hellmann-s-liviana-doypack-475-gr/p"
+    ],
+    "Jumbo": [
+     1359.5,
+     "https://www.jumbo.com.ar/mayonesa-hellmann-s-liviana-doypack-475-gr/p"
+    ],
+    "Comodín": [
+     2411.02,
+     "https://www.comodinencasa.com.ar/mayonesa-hellmanns-liviana-dp-x-475gr/p"
+    ],
+    "ChangoMás": [
+     2406.75,
+     "https://www.masonline.com.ar/mayonesa-hellmanns-light-doypack-475gr-2/p"
+    ],
+    "Carrefour": [
+     3089.0,
+     "https://www.carrefour.com.ar/mayonesa-liviana-hellmanns-dp-475-g-714807/p"
+    ]
+   }
+  },
+  {
    "n": "Vino Emilia Dulce Natural Moscatel 750cc",
    "m": "EMILIA",
    "i": "https://veaargentina.vtexassets.com/arquivos/ids/791467/Vino-Emilia-Dulce-Natural-Moscatel-750cc-1-986810.jpg?v=638288338057570000",
@@ -373,13 +574,13 @@
      4750.0,
      "https://www.jumbo.com.ar/vino-emilia-dulce-natural-moscatel-750cc/p"
     ],
-    "Comodín": [
-     7977.39,
-     "https://www.comodinencasa.com.ar/vino-emilia-dulce-natural-moscatel-750ml/p"
-    ],
     "Carrefour": [
      9090.0,
      "https://www.carrefour.com.ar/vino-blanco-dulce-chenin-chardonnay-estancion-mendoza-750-ml-740442/p"
+    ],
+    "Comodín": [
+     7977.39,
+     "https://www.comodinencasa.com.ar/vino-emilia-dulce-natural-moscatel-750ml/p"
     ],
     "ChangoMás": [
      9699.0,
@@ -466,44 +667,71 @@
      4750.0,
      "https://www.jumbo.com.ar/vino-emilia-cabernet-sauvignon-750cc/p"
     ],
-    "Comodín": [
-     7532.79,
-     "https://www.comodinencasa.com.ar/vino-emilia-cabernet-sauvignon-x-750-cc/p"
-    ],
     "ChangoMás": [
      9699.0,
      "https://www.masonline.com.ar/vino-tinto-emilia-cabernet-sauvignon-750-ml-2/p"
+    ],
+    "Comodín": [
+     7532.79,
+     "https://www.comodinencasa.com.ar/vino-emilia-cabernet-sauvignon-x-750-cc/p"
     ]
    }
   },
   {
-   "n": "Mayonesa Sabor Asado X 250 Grs Hellmanns",
-   "m": "HELLMANN´S",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/896188/Mayonesa-Sabor-Asado-X-250-Grs-Hellmanns-1-1054237.jpg?v=639052113924030000",
-   "cadena": "Comodín",
-   "precio": 1179.35,
-   "link": "https://www.comodinencasa.com.ar/aderezo-hellmanns-asado-dp-250gr/p",
-   "referencia": 1684.79,
-   "precio_2da": 2621.25,
-   "baja_pct": 30.0,
-   "brecha_pct": 55.0,
-   "score": 1650,
+   "n": "Mayonesa clásica Hellmanns sin tacc doypack 237 g.",
+   "m": "Hellmanns",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/898687/7794000006065_E01.jpg?v=639186195433030000",
+   "cadena": "Jumbo",
+   "precio": 900.0,
+   "link": "https://www.jumbo.com.ar/mayonesa-hellmann-s-clasica-sin-tacc-doypack-237-gr/p",
+   "referencia": 1800.0,
+   "precio_2da": 1409.25,
+   "baja_pct": 50.0,
+   "brecha_pct": 36.1,
+   "score": 1807,
    "pr": {
-    "Jumbo": [
-     2625.0,
-     "https://www.jumbo.com.ar/mayonesa-sabor-asado-x-250-grs-hellmanns/p"
+    "Carrefour": [
+     1795.0,
+     "https://www.carrefour.com.ar/mayonesa-clasica-hellmanns-sin-tacc-doypack-237-g-694754/p"
     ],
-    "Comodín": [
-     1179.35,
-     "https://www.comodinencasa.com.ar/aderezo-hellmanns-asado-dp-250gr/p"
+    "Vea": [
+     1590.0,
+     "https://www.vea.com.ar/mayonesa-hellmann-s-clasica-sin-tacc-doypack-237-gr/p"
+    ],
+    "Jumbo": [
+     900.0,
+     "https://www.jumbo.com.ar/mayonesa-hellmann-s-clasica-sin-tacc-doypack-237-gr/p"
     ],
     "ChangoMás": [
-     2721.75,
-     "https://www.masonline.com.ar/mayonesa-hellmanns-asado-250-g/p"
-    ],
+     1409.25,
+     "https://www.masonline.com.ar/mayonesa-hellmanns-clasica-doypack-237-g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Mayonesa Natura 237 g.",
+   "m": "Natura",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/898545/7791866001203_E02.jpg?v=639186156694930000",
+   "cadena": "Jumbo",
+   "precio": 925.0,
+   "link": "https://www.jumbo.com.ar/aderezo-mayonesa-natura-237-gr/p",
+   "referencia": 1850.0,
+   "precio_2da": 1390.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 33.5,
+   "score": 1673,
+   "pr": {
     "Carrefour": [
-     2621.25,
-     "https://www.carrefour.com.ar/aderezo-sabor-asado-hellmanns-dp-250-grs-775394/p"
+     1600.0,
+     "https://www.carrefour.com.ar/mayonesa-natura-237-g/p"
+    ],
+    "Vea": [
+     1390.0,
+     "https://www.vea.com.ar/aderezo-mayonesa-natura-237-gr/p"
+    ],
+    "Jumbo": [
+     925.0,
+     "https://www.jumbo.com.ar/aderezo-mayonesa-natura-237-gr/p"
     ]
    }
   },
@@ -593,6 +821,33 @@
    }
   },
   {
+   "n": "Gomitas Mogul Gusanitos Extreme 80gr",
+   "m": "MOGUL",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/918475/Gomitas-Mogul-Gusanitos-Extreme-80gr-1-1059700.jpg?v=639246660664130000",
+   "cadena": "Carrefour",
+   "precio": 1300.0,
+   "link": "https://www.carrefour.com.ar/gomitas-gusanitos-mogul-extreme-80-grs-789130/p",
+   "referencia": 2000.0,
+   "precio_2da": 2390.0,
+   "baja_pct": 35.0,
+   "brecha_pct": 45.6,
+   "score": 1596,
+   "pr": {
+    "Vea": [
+     2390.0,
+     "https://www.vea.com.ar/gomitas-mogul-gusanitos-extreme-80gr/p"
+    ],
+    "Jumbo": [
+     2550.0,
+     "https://www.jumbo.com.ar/gomitas-mogul-gusanitos-extreme-80gr/p"
+    ],
+    "Carrefour": [
+     1300.0,
+     "https://www.carrefour.com.ar/gomitas-gusanitos-mogul-extreme-80-grs-789130/p"
+    ]
+   }
+  },
+  {
    "n": "Shampoo Dove Uv Repair 200Ml",
    "m": "Dove",
    "i": "https://alberdisa.vteximg.com.br/arquivos/ids/183856/23679.jpg?v=639256265610170000",
@@ -620,29 +875,188 @@
    }
   },
   {
-   "n": "Vino Tinto Fond De Cave Reserva Cabernet Sauvignon 750 Cc",
-   "m": "FOND DE CAVE",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/581084/Vino-Tinto-Fond-De-Cave-Reserva-Cabernet-Sauvignon-750-Cc-1-19387.jpg?v=637225176386570000",
+   "n": "Mayonesa Sabor Bacon 340 Grs Hellmann's",
+   "m": "HELLMANN´S",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/926205/11510201007.jpg?v=639234527889170000",
    "cadena": "Jumbo",
-   "precio": 9240.0,
-   "link": "https://www.jumbo.com.ar/vino-tinto-fond-de-cave-reserva-cabernet-sauvignon-750-cc/p",
-   "referencia": 15400.0,
-   "precio_2da": 14959.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 38.2,
-   "score": 1529,
+   "precio": 2650.0,
+   "link": "https://www.jumbo.com.ar/mayonesa-hellmann-s-bacon-340gr/p",
+   "referencia": 5300.0,
+   "precio_2da": 3891.75,
+   "baja_pct": 50.0,
+   "brecha_pct": 31.9,
+   "score": 1595,
    "pr": {
+    "Vea": [
+     3892.5,
+     "https://www.vea.com.ar/mayonesa-hellmann-s-bacon-340gr/p"
+    ],
     "Jumbo": [
-     9240.0,
-     "https://www.jumbo.com.ar/vino-tinto-fond-de-cave-reserva-cabernet-sauvignon-750-cc/p"
+     2650.0,
+     "https://www.jumbo.com.ar/mayonesa-hellmann-s-bacon-340gr/p"
     ],
     "Carrefour": [
-     15109.0,
-     "https://www.carrefour.com.ar/vino-tinto-cabernet-sauvignon-fond-de-cave-reserva-750-cc/p"
+     5189.0,
+     "https://www.carrefour.com.ar/aderezo-bacon-hellmanns-stranger-things-340-grs-767169/p"
     ],
     "ChangoMás": [
-     14959.0,
-     "https://www.masonline.com.ar/vino-tinto-fond-de-cave-reserva-cabernet-sauvignon-750-ml/p"
+     3891.75,
+     "https://www.masonline.com.ar/aderezo-hellmanns-sabor-bancon-340-g/p"
+    ]
+   }
+  },
+  {
+   "n": "Aderezo Picante X 340 Gr Hellmann´s",
+   "m": "HELLMANN´S",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/900748/Aderezo-Picante-X-340-Gr-Hellmann-s-1-1055541.jpg?v=639081683056770000",
+   "cadena": "Jumbo",
+   "precio": 2650.0,
+   "link": "https://www.jumbo.com.ar/aderezo-picante-x-340-gr-hellmann-s-2/p",
+   "referencia": 5300.0,
+   "precio_2da": 3891.75,
+   "baja_pct": 50.0,
+   "brecha_pct": 31.9,
+   "score": 1595,
+   "pr": {
+    "Vea": [
+     3892.5,
+     "https://www.vea.com.ar/aderezo-picante-x-340-gr-hellmann-s-2/p"
+    ],
+    "Jumbo": [
+     2650.0,
+     "https://www.jumbo.com.ar/aderezo-picante-x-340-gr-hellmann-s-2/p"
+    ],
+    "ChangoMás": [
+     3891.75,
+     "https://www.masonline.com.ar/mayonesa-hellman-s-picante-340-g-2/p"
+    ],
+    "Carrefour": [
+     5000.0,
+     "https://www.carrefour.com.ar/aderezo-hellmanns-picante-340-g-743452/p"
+    ]
+   }
+  },
+  {
+   "n": "Mayonesa Hellmanns Pesto 340gr",
+   "m": "HELLMANN´S",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/926438/11510201014.jpg?v=639238671017000000",
+   "cadena": "Jumbo",
+   "precio": 2675.0,
+   "link": "https://www.jumbo.com.ar/mayonesa-hellmanns-pesto-340gr/p",
+   "referencia": 5350.0,
+   "precio_2da": 3892.5,
+   "baja_pct": 50.0,
+   "brecha_pct": 31.3,
+   "score": 1564,
+   "pr": {
+    "Vea": [
+     3892.5,
+     "https://www.vea.com.ar/mayonesa-hellmanns-pesto-340gr/p"
+    ],
+    "Jumbo": [
+     2675.0,
+     "https://www.jumbo.com.ar/mayonesa-hellmanns-pesto-340gr/p"
+    ],
+    "Carrefour": [
+     4989.0,
+     "https://www.carrefour.com.ar/aderezo-sabor-pesto-hellmanns-340-grs-784028/p"
+    ]
+   }
+  },
+  {
+   "n": "Mayonesa Hellmann's Liviana Doypack 237 Gr",
+   "m": "HELLMANN´S",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/806739/Mayonesa-Hellmanns-Liviana-237g-1-943076.jpg?v=638403359095730000",
+   "cadena": "Jumbo",
+   "precio": 975.0,
+   "link": "https://www.jumbo.com.ar/mayonesa-hellmann-s-liviana-doypack-237-gr/p",
+   "referencia": 1950.0,
+   "precio_2da": 1409.25,
+   "baja_pct": 50.0,
+   "brecha_pct": 30.8,
+   "score": 1541,
+   "pr": {
+    "Vea": [
+     1590.0,
+     "https://www.vea.com.ar/mayonesa-hellmann-s-liviana-doypack-237-gr/p"
+    ],
+    "Jumbo": [
+     975.0,
+     "https://www.jumbo.com.ar/mayonesa-hellmann-s-liviana-doypack-237-gr/p"
+    ],
+    "ChangoMás": [
+     1409.25,
+     "https://www.masonline.com.ar/mayonesa-hellmanns-light-237gr-doypack-2/p"
+    ],
+    "Comodín": [
+     1699.39,
+     "https://www.comodinencasa.com.ar/mayonesa-hellmanns-liviana-dp-x-237-gr/p"
+    ],
+    "Carrefour": [
+     1600.0,
+     "https://www.carrefour.com.ar/moyonesa-liviana-hellmanns-doypack-237-g-714824/p"
+    ]
+   }
+  },
+  {
+   "n": "Mayonesa Tipo Casera Hellmanns 445 Gr",
+   "m": "HELLMANN´S",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/926423/11510101131.jpg?v=639238617600530000",
+   "cadena": "Jumbo",
+   "precio": 2600.0,
+   "link": "https://www.jumbo.com.ar/mayonesa-tipo-casera-hellmanns-445-gr/p",
+   "referencia": 5200.0,
+   "precio_2da": 3749.25,
+   "baja_pct": 50.0,
+   "brecha_pct": 30.7,
+   "score": 1533,
+   "pr": {
+    "Vea": [
+     4990.0,
+     "https://www.vea.com.ar/mayonesa-tipo-casera-hellmanns-445-gr/p"
+    ],
+    "Jumbo": [
+     2600.0,
+     "https://www.jumbo.com.ar/mayonesa-tipo-casera-hellmanns-445-gr/p"
+    ],
+    "ChangoMás": [
+     3749.25,
+     "https://www.masonline.com.ar/mayonesa-hellmanns-receta-casera-doypack-445gr-2/p"
+    ],
+    "Carrefour": [
+     4990.0,
+     "https://www.carrefour.com.ar/mayonesa-hellmanns-receta-casera-doypack-445-g-698267/p"
+    ]
+   }
+  },
+  {
+   "n": "Mayonesa Dánica dp 500 g.",
+   "m": "Dánica",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/833892/7791620187662_E02.jpg?v=639101460476000000",
+   "cadena": "Jumbo",
+   "precio": 1175.0,
+   "link": "https://www.jumbo.com.ar/mayonesa-x-500-ml-danica/p",
+   "referencia": 2350.0,
+   "precio_2da": 1686.75,
+   "baja_pct": 50.0,
+   "brecha_pct": 30.3,
+   "score": 1517,
+   "pr": {
+    "Carrefour": [
+     2249.0,
+     "https://www.carrefour.com.ar/mayonesa-danica-dp-500-g-722816/p"
+    ],
+    "Vea": [
+     2290.0,
+     "https://www.vea.com.ar/mayonesa-x-500-ml-danica/p"
+    ],
+    "Jumbo": [
+     1175.0,
+     "https://www.jumbo.com.ar/mayonesa-x-500-ml-danica/p"
+    ],
+    "ChangoMás": [
+     1686.75,
+     "https://www.masonline.com.ar/mayonesa-danica-dp-500-g-2/p"
     ]
    }
   }
