@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-20",
- "actualizado": "2026-12-20 02:11",
+ "actualizado": "2026-12-20 18:50",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -21,35 +21,8 @@
   "2026-12-19",
   "2026-12-20"
  ],
- "total": 69,
+ "total": 71,
  "ofertas": [
-  {
-   "n": "Nestlé Galak chocolate blanco 80 grs",
-   "m": "Nestlé",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/914832/7891000368626_E01.jpg?v=639223069285930000",
-   "cadena": "Carrefour",
-   "precio": 2790.0,
-   "link": "https://www.carrefour.com.ar/nestle-galak-chocolate-blanco-80-grs-717830/p",
-   "referencia": 6800.0,
-   "precio_2da": 6439.0,
-   "baja_pct": 59.0,
-   "brecha_pct": 56.7,
-   "score": 3342,
-   "pr": {
-    "Carrefour": [
-     2790.0,
-     "https://www.carrefour.com.ar/nestle-galak-chocolate-blanco-80-grs-717830/p"
-    ],
-    "Vea": [
-     6790.0,
-     "https://www.vea.com.ar/chocolate-blanco-80-grs-galak-nestle-2/p"
-    ],
-    "ChangoMás": [
-     6439.0,
-     "https://www.masonline.com.ar/chocolate-nestle-blanco-galak-80g-2/p"
-    ]
-   }
-  },
   {
    "n": "Nestlé Chocolate con leche 22 grs",
    "m": "Nestlé",
@@ -136,6 +109,33 @@
     "ChangoMás": [
      2344.5,
      "https://www.masonline.com.ar/tableta-de-chocolate-nestle-semi-amargo-50-g/p"
+    ]
+   }
+  },
+  {
+   "n": "Pochoclos Gallo snacks con caramelo 50 g.",
+   "m": "Gallo Snacks",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/914061/7790070431363_01.jpg?v=639222245346000000",
+   "cadena": "ChangoMás",
+   "precio": 1299.5,
+   "link": "https://www.masonline.com.ar/pochoclos-gallo-caramelizados-50-g-2/p",
+   "referencia": 2599.0,
+   "precio_2da": 2600.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 50.0,
+   "score": 2501,
+   "pr": {
+    "Carrefour": [
+     2600.0,
+     "https://www.carrefour.com.ar/pochoclos-gallo-snacks-con-caramelo-50-g-720571/p"
+    ],
+    "Vea": [
+     2690.0,
+     "https://www.vea.com.ar/pochoclos-caramelo-g-pop-50-gr-2/p"
+    ],
+    "ChangoMás": [
+     1299.5,
+     "https://www.masonline.com.ar/pochoclos-gallo-caramelizados-50-g-2/p"
     ]
    }
   },
@@ -279,6 +279,33 @@
    }
   },
   {
+   "n": "Vino Tinto Malbec 750 Ml Los Intocables",
+   "m": "SHORTORN",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/921739/Vino-Los-Intocables-Malbec-750ml-1-1061484.jpg?v=639195861730900000",
+   "cadena": "ChangoMás",
+   "precio": 6439.5,
+   "link": "https://www.masonline.com.ar/vino-malbec-los-intocables-x750cc-2/p",
+   "referencia": 12879.0,
+   "precio_2da": 12208.94,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.3,
+   "score": 2363,
+   "pr": {
+    "Vea": [
+     13790.0,
+     "https://www.vea.com.ar/vino-los-intocables-malbec-750ml/p"
+    ],
+    "Carrefour": [
+     12208.94,
+     "https://www.carrefour.com.ar/vino-tinto-mabec-los-intocables-black-750-cc/p"
+    ],
+    "ChangoMás": [
+     6439.5,
+     "https://www.masonline.com.ar/vino-malbec-los-intocables-x750cc-2/p"
+    ]
+   }
+  },
+  {
    "n": "Fideos con pollo Maruchan vaso 64 g.",
    "m": "Maruchan",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/906053/41789001918_02.jpg?v=639203399619570000",
@@ -360,29 +387,29 @@
    }
   },
   {
-   "n": "Vino Malbec 750 Ml Finjamos Demencia.",
-   "m": "LAGARDE",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/925238/Vino-Malbec-750-Ml-Finjamos-Demencia-1-1061042.jpg?v=639229226652300000",
+   "n": "Vino Chardonnay 0% Alcohol 750 Ml Nieto Senetiner",
+   "m": "NIETO & SENETINER",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/924246/Vino-Senetiner-0chardonnay-750ml-Nieto-2-1062030.jpg?v=639286447590400000",
    "cadena": "ChangoMás",
-   "precio": 3484.5,
-   "link": "https://www.masonline.com.ar/vino-tinto-finjamos-demencia-malbec-750-ml/p",
-   "referencia": 6969.0,
-   "precio_2da": 6400.0,
+   "precio": 7649.5,
+   "link": "https://www.masonline.com.ar/vino-blanco-nieto-senetiner-0-chardonnay-750ml/p",
+   "referencia": 15299.0,
+   "precio_2da": 13722.7,
    "baja_pct": 50.0,
-   "brecha_pct": 45.6,
-   "score": 2278,
+   "brecha_pct": 44.3,
+   "score": 2213,
    "pr": {
-    "Vea": [
-     6900.0,
-     "https://www.vea.com.ar/vino-malbec-750-ml-finjamos-demencia/p"
+    "Jumbo": [
+     15300.0,
+     "https://www.jumbo.com.ar/vino-chardonnay-0-alcohol-750-ml-nieto-senetiner/p"
     ],
     "Carrefour": [
-     6400.0,
-     "https://www.carrefour.com.ar/vino-tinto-malbec-finjamos-demencia-en-botella-750-ml-753715/p"
+     13722.7,
+     "https://www.carrefour.com.ar/vino-blanco-sin-alcohol-nieto-senetiner-chardonnay-750-ml-779219/p"
     ],
     "ChangoMás": [
-     3484.5,
-     "https://www.masonline.com.ar/vino-tinto-finjamos-demencia-malbec-750-ml/p"
+     7649.5,
+     "https://www.masonline.com.ar/vino-blanco-nieto-senetiner-0-chardonnay-750ml/p"
     ]
    }
   },
@@ -445,29 +472,29 @@
    }
   },
   {
-   "n": "Vino Tinto Malbec 750 Ml Los Intocables",
-   "m": "SHORTORN",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/921739/Vino-Los-Intocables-Malbec-750ml-1-1061484.jpg?v=639195861730900000",
+   "n": "Vino tinto Merlot Portillo 750 ml",
+   "m": "Portillo",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/985440/7798074864835_01.jpg?v=639300892477300000",
    "cadena": "ChangoMás",
-   "precio": 6439.5,
-   "link": "https://www.masonline.com.ar/vino-malbec-los-intocables-x750cc-2/p",
-   "referencia": 12879.0,
-   "precio_2da": 10876.29,
+   "precio": 3494.5,
+   "link": "https://www.masonline.com.ar/vino-tinto-portillo-merlot-750ml-2/p",
+   "referencia": 6989.0,
+   "precio_2da": 6050.7,
    "baja_pct": 50.0,
-   "brecha_pct": 40.8,
-   "score": 2040,
+   "brecha_pct": 42.2,
+   "score": 2112,
    "pr": {
-    "Vea": [
-     13790.0,
-     "https://www.vea.com.ar/vino-los-intocables-malbec-750ml/p"
-    ],
     "Carrefour": [
-     10876.29,
-     "https://www.carrefour.com.ar/vino-tinto-mabec-los-intocables-black-750-cc/p"
+     6050.7,
+     "https://www.carrefour.com.ar/vino-tinto-portillo-merlot-en-botella-750-cc-718558/p"
     ],
     "ChangoMás": [
-     6439.5,
-     "https://www.masonline.com.ar/vino-malbec-los-intocables-x750cc-2/p"
+     3494.5,
+     "https://www.masonline.com.ar/vino-tinto-portillo-merlot-750ml-2/p"
+    ],
+    "Comodín": [
+     6549.99,
+     "https://www.comodinencasa.com.ar/vino-portillo-merlot-x-750-cc/p"
     ]
    }
   },
@@ -479,13 +506,13 @@
    "precio": 1050.0,
    "link": "https://www.jumbo.com.ar/limpiador-multiuso-para-diluir-marina-rinde-5-litros-x-150ml/p",
    "referencia": 2100.0,
-   "precio_2da": 1763.61,
+   "precio_2da": 1791.83,
    "baja_pct": 50.0,
-   "brecha_pct": 40.5,
-   "score": 2023,
+   "brecha_pct": 41.4,
+   "score": 2070,
    "pr": {
     "Carrefour": [
-     1763.61,
+     1791.83,
      "https://www.carrefour.com.ar/limpiador-multiuso-multimax-para-diluir-marina-rinde-5-litros-150-ml-638076/p"
     ],
     "Jumbo": [
@@ -506,13 +533,13 @@
    "precio": 1050.0,
    "link": "https://www.jumbo.com.ar/limpiador-multiuso-para-diluir-lavanda-rinde-5-litros-x-150ml/p",
    "referencia": 2100.0,
-   "precio_2da": 1763.61,
+   "precio_2da": 1791.83,
    "baja_pct": 50.0,
-   "brecha_pct": 40.5,
-   "score": 2023,
+   "brecha_pct": 41.4,
+   "score": 2070,
    "pr": {
     "Carrefour": [
-     1763.61,
+     1791.83,
      "https://www.carrefour.com.ar/limpiador-multiuso-multimax-para-diluir-lavanda-rinde-5-litros-150-ml-638073/p"
     ],
     "Jumbo": [
@@ -522,33 +549,6 @@
     "ChangoMás": [
      1889.0,
      "https://www.masonline.com.ar/limpiador-multiuso-multimax-lavanda-150ml-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino tinto Cabernet Sauvignon Callia 750 ml",
-   "m": "Callia",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/822872/7798108834032_01.jpg?v=639083181859170000",
-   "cadena": "ChangoMás",
-   "precio": 2999.5,
-   "link": "https://www.masonline.com.ar/vino-tinto-callia-caernet-sauvignon-750ml-2/p",
-   "referencia": 5999.0,
-   "precio_2da": 5034.44,
-   "baja_pct": 50.0,
-   "brecha_pct": 40.4,
-   "score": 2021,
-   "pr": {
-    "Carrefour": [
-     5034.44,
-     "https://www.carrefour.com.ar/vino-tinto-callia-cabernet-sauvignon-750-cc-719777/p"
-    ],
-    "ChangoMás": [
-     2999.5,
-     "https://www.masonline.com.ar/vino-tinto-callia-caernet-sauvignon-750ml-2/p"
-    ],
-    "Comodín": [
-     5615.99,
-     "https://www.comodinencasa.com.ar/vino-callia-cabernet-sauvignon-x-750-cc/p"
     ]
    }
   },
@@ -580,6 +580,33 @@
    }
   },
   {
+   "n": "Vino Malbec 750 Ml Finjamos Demencia.",
+   "m": "LAGARDE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/925238/Vino-Malbec-750-Ml-Finjamos-Demencia-1-1061042.jpg?v=639229226652300000",
+   "cadena": "ChangoMás",
+   "precio": 3484.5,
+   "link": "https://www.masonline.com.ar/vino-tinto-finjamos-demencia-malbec-750-ml/p",
+   "referencia": 6969.0,
+   "precio_2da": 5707.21,
+   "baja_pct": 50.0,
+   "brecha_pct": 38.9,
+   "score": 1947,
+   "pr": {
+    "Vea": [
+     6900.0,
+     "https://www.vea.com.ar/vino-malbec-750-ml-finjamos-demencia/p"
+    ],
+    "Carrefour": [
+     5707.21,
+     "https://www.carrefour.com.ar/vino-tinto-malbec-finjamos-demencia-en-botella-750-ml-753715/p"
+    ],
+    "ChangoMás": [
+     3484.5,
+     "https://www.masonline.com.ar/vino-tinto-finjamos-demencia-malbec-750-ml/p"
+    ]
+   }
+  },
+  {
    "n": "Goicoechea Crema Corporal Ultranutritiva 200 Ml",
    "m": "Goicoechea",
    "i": "https://masonlineprod.vteximg.com.br/arquivos/ids/331996/0779814025170-01-16379.jpg?v=638596894310130000",
@@ -603,33 +630,6 @@
     "Comodín": [
      8610.19,
      "https://www.comodinencasa.com.ar/crema-goicoechea-ultranutritiva-200ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Almendra Aguila Mix Chocolate con Leche 90Gr",
-   "m": "Aguila",
-   "i": "https://alberdisa.vteximg.com.br/arquivos/ids/184806/53178_Almendra Aguila Mix Chocolate con Leche 90Gr.jpg?v=639332788715600000",
-   "cadena": "ChangoMás",
-   "precio": 5964.5,
-   "link": "https://www.masonline.com.ar/almendras-aguila-doble-tentacion-90g/p",
-   "referencia": 11929.0,
-   "precio_2da": 9733.39,
-   "baja_pct": 50.0,
-   "brecha_pct": 38.7,
-   "score": 1936,
-   "pr": {
-    "Comodín": [
-     9733.39,
-     "https://www.comodinencasa.com.ar/almendra-aguila-mix-choco-c-leche-90gr/p"
-    ],
-    "Carrefour": [
-     10856.0,
-     "https://www.carrefour.com.ar/almendras-banadas-doble-tentacion-aguila-90-grs-787546/p"
-    ],
-    "ChangoMás": [
-     5964.5,
-     "https://www.masonline.com.ar/almendras-aguila-doble-tentacion-90g/p"
     ]
    }
   },
@@ -661,68 +661,6 @@
    }
   },
   {
-   "n": "Vino tinto Tempranillo Portillo 750 ml",
-   "m": "Portillo",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/985441/7798074864859_01.jpg?v=639300892664430000",
-   "cadena": "ChangoMás",
-   "precio": 3494.5,
-   "link": "https://www.masonline.com.ar/vino-tinto-portillo-tempranillo-750ml-2/p",
-   "referencia": 6989.0,
-   "precio_2da": 5625.42,
-   "baja_pct": 50.0,
-   "brecha_pct": 37.9,
-   "score": 1894,
-   "pr": {
-    "Carrefour": [
-     5625.42,
-     "https://www.carrefour.com.ar/vino-tinto-portillo-tempranillo-en-botella-750-cc-718559/p"
-    ],
-    "ChangoMás": [
-     3494.5,
-     "https://www.masonline.com.ar/vino-tinto-portillo-tempranillo-750ml-2/p"
-    ],
-    "Comodín": [
-     6549.99,
-     "https://www.comodinencasa.com.ar/vino-portillo-tempranillo-x-750-cc/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino tinto Malbec Callia 750 ml",
-   "m": "Callia",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823102/7798108833950_01.jpg?v=639083181890470000",
-   "cadena": "ChangoMás",
-   "precio": 2999.5,
-   "link": "https://www.masonline.com.ar/vino-tinto-callia-malbec-750ml-2/p",
-   "referencia": 5999.0,
-   "precio_2da": 4828.69,
-   "baja_pct": 50.0,
-   "brecha_pct": 37.9,
-   "score": 1894,
-   "pr": {
-    "Carrefour": [
-     4828.69,
-     "https://www.carrefour.com.ar/vino-tinto-callia-malbec-750-cc-719774/p"
-    ],
-    "Vea": [
-     6190.0,
-     "https://www.vea.com.ar/vino-callia-malbec-750cc-3/p"
-    ],
-    "Jumbo": [
-     6400.0,
-     "https://www.jumbo.com.ar/vino-callia-malbec-750cc-3/p"
-    ],
-    "Comodín": [
-     5615.99,
-     "https://www.comodinencasa.com.ar/vino-callia-malbec-x-750-cc/p"
-    ],
-    "ChangoMás": [
-     2999.5,
-     "https://www.masonline.com.ar/vino-tinto-callia-malbec-750ml-2/p"
-    ]
-   }
-  },
-  {
    "n": "Vino blanco Termidor 2021 1 l.",
    "m": "Termidor",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823908/7791540053368_01.jpg?v=639083216992730000",
@@ -730,13 +668,13 @@
    "precio": 1159.5,
    "link": "https://www.masonline.com.ar/vino-blanco-termidor-1l-2/p",
    "referencia": 2299.0,
-   "precio_2da": 1850.19,
+   "precio_2da": 1893.91,
    "baja_pct": 49.6,
-   "brecha_pct": 37.3,
-   "score": 1850,
+   "brecha_pct": 38.8,
+   "score": 1922,
    "pr": {
     "Carrefour": [
-     1850.19,
+     1893.91,
      "https://www.carrefour.com.ar/vino-blanco-termidor-2021-1-l-690113/p"
     ],
     "Jumbo": [
@@ -781,56 +719,95 @@
    }
   },
   {
-   "n": "Vino tinto Merlot Portillo 750 ml",
-   "m": "Portillo",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/985440/7798074864835_01.jpg?v=639300892477300000",
-   "cadena": "ChangoMás",
-   "precio": 3494.5,
-   "link": "https://www.masonline.com.ar/vino-tinto-portillo-merlot-750ml-2/p",
-   "referencia": 6989.0,
-   "precio_2da": 5501.75,
-   "baja_pct": 50.0,
-   "brecha_pct": 36.5,
-   "score": 1824,
+   "n": "Nestle´ Chocotrio Chocolate 90 grs",
+   "m": "Nestlé",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/878669/7891000437148_01.jpg?v=639149677652600000",
+   "cadena": "Carrefour",
+   "precio": 3689.4,
+   "link": "https://www.carrefour.com.ar/nestle-chocotrio-chocolate-90-grs-775662/p",
+   "referencia": 6400.0,
+   "precio_2da": 6399.0,
+   "baja_pct": 42.4,
+   "brecha_pct": 42.3,
+   "score": 1793,
    "pr": {
     "Carrefour": [
-     5501.75,
-     "https://www.carrefour.com.ar/vino-tinto-portillo-merlot-en-botella-750-cc-718558/p"
+     3689.4,
+     "https://www.carrefour.com.ar/nestle-chocotrio-chocolate-90-grs-775662/p"
+    ],
+    "Vea": [
+     6490.0,
+     "https://www.vea.com.ar/chocolate-choco-trio-chocolate-90-grs-nestle-2/p"
+    ],
+    "Jumbo": [
+     6800.0,
+     "https://www.jumbo.com.ar/chocolate-choco-trio-chocolate-90-grs-nestle-2/p"
     ],
     "ChangoMás": [
-     3494.5,
-     "https://www.masonline.com.ar/vino-tinto-portillo-merlot-750ml-2/p"
-    ],
-    "Comodín": [
-     6549.99,
-     "https://www.comodinencasa.com.ar/vino-portillo-merlot-x-750-cc/p"
+     6399.0,
+     "https://www.masonline.com.ar/chocolate-nestle-trio-90-g-2/p"
     ]
    }
   },
   {
-   "n": "Vino Cordero Piel De Lobo Malbec 750Cc",
-   "m": "Canciller",
-   "i": "https://alberdisa.vteximg.com.br/arquivos/ids/167463/Vino-Cordero-Piel-De-Lobo-Malbec-750Cc.png?v=637638870462430000",
+   "n": "Vino tinto Tempranillo Portillo 750 ml",
+   "m": "Portillo",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/985441/7798074864859_01.jpg?v=639300892664430000",
    "cadena": "ChangoMás",
-   "precio": 3499.5,
-   "link": "https://www.masonline.com.ar/vino-tinto-cordero-con-piel-de-lobo-malbec-750-ml-2/p",
-   "referencia": 6999.0,
-   "precio_2da": 5445.78,
+   "precio": 3494.5,
+   "link": "https://www.masonline.com.ar/vino-tinto-portillo-tempranillo-750ml-2/p",
+   "referencia": 6989.0,
+   "precio_2da": 5436.16,
    "baja_pct": 50.0,
    "brecha_pct": 35.7,
-   "score": 1787,
+   "score": 1786,
    "pr": {
-    "Comodín": [
-     6156.79,
-     "https://www.comodinencasa.com.ar/vino-cordero-piel-de-lobo-malbec-750cc/p"
-    ],
     "Carrefour": [
-     5445.78,
-     "https://www.carrefour.com.ar/vino-tinto-cordero-con-piel-de-lobo-malbec-750-cc-730738/p"
+     5436.16,
+     "https://www.carrefour.com.ar/vino-tinto-portillo-tempranillo-en-botella-750-cc-718559/p"
     ],
     "ChangoMás": [
-     3499.5,
-     "https://www.masonline.com.ar/vino-tinto-cordero-con-piel-de-lobo-malbec-750-ml-2/p"
+     3494.5,
+     "https://www.masonline.com.ar/vino-tinto-portillo-tempranillo-750ml-2/p"
+    ],
+    "Comodín": [
+     6549.99,
+     "https://www.comodinencasa.com.ar/vino-portillo-tempranillo-x-750-cc/p"
+    ]
+   }
+  },
+  {
+   "n": "Vino tinto Malbec Callia 750 ml",
+   "m": "Callia",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823102/7798108833950_01.jpg?v=639083181890470000",
+   "cadena": "ChangoMás",
+   "precio": 2999.5,
+   "link": "https://www.masonline.com.ar/vino-tinto-callia-malbec-750ml-2/p",
+   "referencia": 5999.0,
+   "precio_2da": 4666.23,
+   "baja_pct": 50.0,
+   "brecha_pct": 35.7,
+   "score": 1786,
+   "pr": {
+    "Carrefour": [
+     4666.23,
+     "https://www.carrefour.com.ar/vino-tinto-callia-malbec-750-cc-719774/p"
+    ],
+    "Vea": [
+     6190.0,
+     "https://www.vea.com.ar/vino-callia-malbec-750cc-3/p"
+    ],
+    "Jumbo": [
+     6400.0,
+     "https://www.jumbo.com.ar/vino-callia-malbec-750cc-3/p"
+    ],
+    "Comodín": [
+     5615.99,
+     "https://www.comodinencasa.com.ar/vino-callia-malbec-x-750-cc/p"
+    ],
+    "ChangoMás": [
+     2999.5,
+     "https://www.masonline.com.ar/vino-tinto-callia-malbec-750ml-2/p"
     ]
    }
   },
@@ -842,13 +819,13 @@
    "precio": 6099.5,
    "link": "https://www.masonline.com.ar/sidra-1930-saccani-dolce-750cc-2/p",
    "referencia": 12199.0,
-   "precio_2da": 9359.6,
+   "precio_2da": 9375.38,
    "baja_pct": 50.0,
-   "brecha_pct": 34.8,
-   "score": 1742,
+   "brecha_pct": 34.9,
+   "score": 1747,
    "pr": {
     "Carrefour": [
-     9359.6,
+     9375.38,
      "https://www.carrefour.com.ar/sidra-1930-saccani-dolce-750-cc/p"
     ],
     "Vea": [
@@ -910,7 +887,7 @@
      "https://www.jumbo.com.ar/espumante-spark-extra-brut-x-355-cc-navarro-correas/p"
     ],
     "Carrefour": [
-     4779.88,
+     6049.0,
      "https://www.carrefour.com.ar/espumante-extra-brut-navarro-correas-en-lata-355-ml-767603/p"
     ],
     "ChangoMás": [
@@ -944,13 +921,13 @@
      2500.0,
      "https://www.jumbo.com.ar/yogurt-firme-descremado-frutilla-190g-nutricion-activa-la-serenisima-2/p"
     ],
-    "ChangoMás": [
-     1089.0,
-     "https://www.masonline.com.ar/yogur-la-serenisima-clasico-firme-descremado-sabor-frutilla-190g-2/p"
-    ],
     "Comodín": [
      1893.74,
      "https://www.comodinencasa.com.ar/yogur-ls-frutilla-clasico-firme-des-190g/p"
+    ],
+    "ChangoMás": [
+     1089.0,
+     "https://www.masonline.com.ar/yogur-la-serenisima-clasico-firme-descremado-sabor-frutilla-190g-2/p"
     ]
    }
   },
@@ -1187,6 +1164,33 @@
    }
   },
   {
+   "n": "Plato Playo Matcha 26 Cm Mercator",
+   "m": "OXFORD",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/891261/Plato-Playo-Matcha-26-Cm-Mercator-1-1051624.jpg?v=639156580353370000",
+   "cadena": "ChangoMás",
+   "precio": 6994.5,
+   "link": "https://www.masonline.com.ar/plato-playo-hudson-26cm-2/p",
+   "referencia": 13989.0,
+   "precio_2da": 10594.35,
+   "baja_pct": 50.0,
+   "brecha_pct": 34.0,
+   "score": 1699,
+   "pr": {
+    "Jumbo": [
+     10594.35,
+     "https://www.jumbo.com.ar/plato-playo-matcha-26-cm-mercator/p"
+    ],
+    "Carrefour": [
+     14000.0,
+     "https://www.carrefour.com.ar/plato-playo-oxford-matcha-26-cm-785479/p"
+    ],
+    "ChangoMás": [
+     6994.5,
+     "https://www.masonline.com.ar/plato-playo-hudson-26cm-2/p"
+    ]
+   }
+  },
+  {
    "n": "Limpiador Líquido Desinfectante de Superficies Cif Original 380 ml",
    "m": "Cif",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/923908/7791290795754_01.jpg?v=639240410188400000",
@@ -1210,6 +1214,41 @@
     "ChangoMás": [
      1619.4,
      "https://www.masonline.com.ar/limpiador-desinfectante-cif-dp-380-cc-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Yogur firme La Serenísima descremado sabor vainilla 190 grs",
+   "m": "La Serenísima",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/978395/7791337010321_E01.jpg?v=639289636915670000",
+   "cadena": "ChangoMás",
+   "precio": 1089.0,
+   "link": "https://www.masonline.com.ar/yogur-la-serenisima-clasico-firme-descremado-sabor-vanilla-190g-2/p",
+   "referencia": 2259.0,
+   "precio_2da": 1618.5,
+   "baja_pct": 51.8,
+   "brecha_pct": 32.7,
+   "score": 1694,
+   "pr": {
+    "Carrefour": [
+     2259.0,
+     "https://www.carrefour.com.ar/yogur-firme-la-serenisima-descremado-sabor-vainilla-190-grs-773383/p"
+    ],
+    "Vea": [
+     1618.5,
+     "https://www.vea.com.ar/yogurt-firme-descremado-vainilla-190g-nutricion-activa-la-serenisima-2/p"
+    ],
+    "Jumbo": [
+     2500.0,
+     "https://www.jumbo.com.ar/yogurt-firme-descremado-vainilla-190g-nutricion-activa-la-serenisima-2/p"
+    ],
+    "ChangoMás": [
+     1089.0,
+     "https://www.masonline.com.ar/yogur-la-serenisima-clasico-firme-descremado-sabor-vanilla-190g-2/p"
+    ],
+    "Comodín": [
+     1893.74,
+     "https://www.comodinencasa.com.ar/yogur-ls-vainilla-clasico-firme-des-190g/p"
     ]
    }
   },
@@ -1245,41 +1284,6 @@
    }
   },
   {
-   "n": "Yogur firme La Serenísima descremado sabor vainilla 190 grs",
-   "m": "La Serenísima",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/978395/7791337010321_E01.jpg?v=639289636915670000",
-   "cadena": "ChangoMás",
-   "precio": 1089.0,
-   "link": "https://www.masonline.com.ar/yogur-la-serenisima-clasico-firme-descremado-sabor-vanilla-190g-2/p",
-   "referencia": 2259.0,
-   "precio_2da": 1618.5,
-   "baja_pct": 51.8,
-   "brecha_pct": 32.7,
-   "score": 1694,
-   "pr": {
-    "Carrefour": [
-     2259.0,
-     "https://www.carrefour.com.ar/yogur-firme-la-serenisima-descremado-sabor-vainilla-190-grs-773383/p"
-    ],
-    "Vea": [
-     1618.5,
-     "https://www.vea.com.ar/yogurt-firme-descremado-vainilla-190g-nutricion-activa-la-serenisima-2/p"
-    ],
-    "Jumbo": [
-     2500.0,
-     "https://www.jumbo.com.ar/yogurt-firme-descremado-vainilla-190g-nutricion-activa-la-serenisima-2/p"
-    ],
-    "Comodín": [
-     1893.74,
-     "https://www.comodinencasa.com.ar/yogur-ls-vainilla-clasico-firme-des-190g/p"
-    ],
-    "ChangoMás": [
-     1089.0,
-     "https://www.masonline.com.ar/yogur-la-serenisima-clasico-firme-descremado-sabor-vanilla-190g-2/p"
-    ]
-   }
-  },
-  {
    "n": "Yogur firme La Serenísima entero sabor frutilla 190 grs",
    "m": "La Serenísima",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/978392/7791337010185_E01.jpg?v=639289636117630000",
@@ -1304,40 +1308,71 @@
      2500.0,
      "https://www.jumbo.com.ar/yogur-firme-entero-sabor-frutilla-190-grs-la-serenisima-2/p"
     ],
-    "ChangoMás": [
-     1089.0,
-     "https://www.masonline.com.ar/yogur-la-serenisima-clasico-firme-sabor-frutilla-190g-2/p"
-    ],
     "Comodín": [
      1894.49,
      "https://www.comodinencasa.com.ar/yogur-ls-frutilla-firme-ent-pref-190gr/p"
+    ],
+    "ChangoMás": [
+     1089.0,
+     "https://www.masonline.com.ar/yogur-la-serenisima-clasico-firme-sabor-frutilla-190g-2/p"
     ]
    }
   },
   {
-   "n": "Vino Barrel Blend 750ml Salentein",
-   "m": "SALENTEIN",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/923768/7798074865931.jpg?v=639220608668370000",
+   "n": "Pan dulce de frutas Firenze en bolsa 500 grs",
+   "m": "Firenze",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/939782/7791568004953_02.jpg?v=639258702579100000",
    "cadena": "ChangoMás",
-   "precio": 5650.0,
-   "link": "https://www.masonline.com.ar/vino-tinto-salentein-blend-cabernet-franc-malbec-750ml/p",
-   "referencia": 11300.0,
-   "precio_2da": 8436.01,
+   "precio": 4549.5,
+   "link": "https://www.masonline.com.ar/pan-dulce-panettone-firenze-500-gr-2/p",
+   "referencia": 9099.0,
+   "precio_2da": 6849.47,
    "baja_pct": 50.0,
-   "brecha_pct": 33.0,
-   "score": 1651,
+   "brecha_pct": 33.6,
+   "score": 1679,
    "pr": {
-    "Vea": [
-     11590.0,
-     "https://www.vea.com.ar/vino-barrel-blend-750ml-salentein/p"
-    ],
     "Carrefour": [
-     8436.01,
-     "https://www.carrefour.com.ar/vino-tinto-cabernet-franc-malbec-barrel-blend-salentein-750-ml-780742/p"
+     6849.47,
+     "https://www.carrefour.com.ar/pan-dulce-de-frutas-firenze-en-bolsa-500-grs-294534/p"
+    ],
+    "Jumbo": [
+     8250.0,
+     "https://www.jumbo.com.ar/pan-dulce-con-fruta-x-500-gr-firenze/p"
     ],
     "ChangoMás": [
-     5650.0,
-     "https://www.masonline.com.ar/vino-tinto-salentein-blend-cabernet-franc-malbec-750ml/p"
+     4549.5,
+     "https://www.masonline.com.ar/pan-dulce-panettone-firenze-500-gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Cerveza rubia Andes Origen 710 ml",
+   "m": "Andes",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/794049/7792798014156_01.jpg?v=639046431688130000",
+   "cadena": "Vea",
+   "precio": 2814.0,
+   "link": "https://www.vea.com.ar/cerveza-andes-origen-rubia-710-ml/p",
+   "referencia": 4690.0,
+   "precio_2da": 4739.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.6,
+   "score": 1625,
+   "pr": {
+    "Carrefour": [
+     4930.0,
+     "https://www.carrefour.com.ar/cerveza-rubia-andes-origen-710-ml-726956/p"
+    ],
+    "Vea": [
+     2814.0,
+     "https://www.vea.com.ar/cerveza-andes-origen-rubia-710-ml/p"
+    ],
+    "Jumbo": [
+     4750.0,
+     "https://www.jumbo.com.ar/cerveza-andes-origen-rubia-710-ml/p"
+    ],
+    "ChangoMás": [
+     4739.0,
+     "https://www.masonline.com.ar/cerveza-rubia-andes-origen-710-ml-2/p"
     ]
    }
   },
@@ -1523,13 +1558,13 @@
    "precio": 4849.5,
    "link": "https://www.masonline.com.ar/vino-tinto-emilia-cabernet-sauvignon-750-ml-2/p",
    "referencia": 9000.0,
-   "precio_2da": 7394.05,
+   "precio_2da": 7397.1,
    "baja_pct": 46.1,
    "brecha_pct": 34.4,
-   "score": 1587,
+   "score": 1588,
    "pr": {
     "Carrefour": [
-     7394.05,
+     7397.1,
      "https://www.carrefour.com.ar/vino-tinto-emilia-cabernet-sauvignon-750-cc-721780/p"
     ],
     "Comodín": [
@@ -1662,13 +1697,13 @@
    "precio": 14220.0,
    "link": "https://www.jumbo.com.ar/cafe-cabrales-descafeinado-paquete-250-g-2/p",
    "referencia": 23700.0,
-   "precio_2da": 23255.18,
+   "precio_2da": 23290.0,
    "baja_pct": 40.0,
    "brecha_pct": 38.9,
-   "score": 1554,
+   "score": 1558,
    "pr": {
     "Carrefour": [
-     23255.18,
+     23347.98,
      "https://www.carrefour.com.ar/cafe-tostado-molido-cabrales-descafeinado-250-grs-778154/p"
     ],
     "Vea": [
@@ -1707,7 +1742,7 @@
      "https://www.masonline.com.ar/vino-selecto-chardonnay-colon-750-cc-2/p"
     ],
     "Carrefour": [
-     6349.0,
+     5694.07,
      "https://www.carrefour.com.ar/vino-blanco-chenin-sauvignon-blanc-colon-selecto-750-ml-681443/p"
     ]
    }
@@ -1771,37 +1806,6 @@
    }
   },
   {
-   "n": "Chocolate Cadbury relleno yoghurt frutilla 29 g.",
-   "m": "Cadbury",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/912607/7622201818654_01.jpg?v=639220555705300000",
-   "cadena": "ChangoMás",
-   "precio": 1745.4,
-   "link": "https://www.masonline.com.ar/chocolate-cadbury-con-yogurt-de-frutilla-29g-2/p",
-   "referencia": 2839.0,
-   "precio_2da": 2900.0,
-   "baja_pct": 38.5,
-   "brecha_pct": 39.8,
-   "score": 1534,
-   "pr": {
-    "Carrefour": [
-     2900.0,
-     "https://www.carrefour.com.ar/chocolate-cadbury-relleno-yoghurt-frutilla-yoghurt-29-g-680441/p"
-    ],
-    "Vea": [
-     3190.0,
-     "https://www.vea.com.ar/chocolate-cadbury-relleno-yoghurt-frutilla-29-gr-2/p"
-    ],
-    "Jumbo": [
-     3200.0,
-     "https://www.jumbo.com.ar/chocolate-cadbury-relleno-yoghurt-frutilla-29-gr-2/p"
-    ],
-    "ChangoMás": [
-     1745.4,
-     "https://www.masonline.com.ar/chocolate-cadbury-con-yogurt-de-frutilla-29g-2/p"
-    ]
-   }
-  },
-  {
    "n": "Suavizante Para ropa Comfort Clásico Cápsulas de Fragancia Doypack 900 ml",
    "m": "Comfort",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/951015/7791290793682_01.jpg?v=639277751482130000",
@@ -1860,6 +1864,37 @@
    }
   },
   {
+   "n": "Chocolate Cadbury Relleno Yoghurt Frutilla 29 Gr",
+   "m": "CADBURY",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/923968/7622201818654.jpg?v=639223213889900000",
+   "cadena": "ChangoMás",
+   "precio": 1745.4,
+   "link": "https://www.masonline.com.ar/chocolate-cadbury-con-yogurt-de-frutilla-29g-2/p",
+   "referencia": 2839.0,
+   "precio_2da": 2900.0,
+   "baja_pct": 38.5,
+   "brecha_pct": 39.8,
+   "score": 1534,
+   "pr": {
+    "Vea": [
+     3190.0,
+     "https://www.vea.com.ar/chocolate-cadbury-relleno-yoghurt-frutilla-29-gr-2/p"
+    ],
+    "Jumbo": [
+     3200.0,
+     "https://www.jumbo.com.ar/chocolate-cadbury-relleno-yoghurt-frutilla-29-gr-2/p"
+    ],
+    "ChangoMás": [
+     1745.4,
+     "https://www.masonline.com.ar/chocolate-cadbury-con-yogurt-de-frutilla-29g-2/p"
+    ],
+    "Carrefour": [
+     2900.0,
+     "https://www.carrefour.com.ar/chocolate-cadbury-relleno-yoghurt-frutilla-yoghurt-29-g-680441/p"
+    ]
+   }
+  },
+  {
    "n": "Zorro Polvo BE Bicarbonato 800 grs",
    "m": "Zorro",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/778716/7790990003848_01.jpg?v=639009715941770000",
@@ -1883,33 +1918,6 @@
     "ChangoMás": [
      3449.0,
      "https://www.masonline.com.ar/jabon-en-polvo-zorro-con-suavizante-800gr/p"
-    ]
-   }
-  },
-  {
-   "n": "Espumante Extra Brut 750 Ml Callia",
-   "m": "CALLIA",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/928662/12411602001.jpg?v=639250161535070000",
-   "cadena": "ChangoMás",
-   "precio": 4724.5,
-   "link": "https://www.masonline.com.ar/vino-espumante-extra-brut-callia-750-cc-2/p",
-   "referencia": 9449.0,
-   "precio_2da": 6800.03,
-   "baja_pct": 50.0,
-   "brecha_pct": 30.5,
-   "score": 1526,
-   "pr": {
-    "Jumbo": [
-     6800.03,
-     "https://www.jumbo.com.ar/espumante-extra-brut-750-ml-callia/p"
-    ],
-    "Carrefour": [
-     9450.0,
-     "https://www.carrefour.com.ar/espumante-callia-extra-brut-750-ml-728342/p"
-    ],
-    "ChangoMás": [
-     4724.5,
-     "https://www.masonline.com.ar/vino-espumante-extra-brut-callia-750-cc-2/p"
     ]
    }
   },
@@ -1968,6 +1976,37 @@
    }
   },
   {
+   "n": "Chocolate Con Almendras Cadbury 82 Gr",
+   "m": "CADBURY",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/923962/7622201807405.jpg?v=639223211562700000",
+   "cadena": "ChangoMás",
+   "precio": 4553.4,
+   "link": "https://www.masonline.com.ar/chocolate-cadbury-con-almendras-82gr-2/p",
+   "referencia": 7439.0,
+   "precio_2da": 7439.0,
+   "baja_pct": 38.8,
+   "brecha_pct": 38.8,
+   "score": 1505,
+   "pr": {
+    "Vea": [
+     8390.0,
+     "https://www.vea.com.ar/chocolate-con-almendras-cadbury-82-gr-2/p"
+    ],
+    "Jumbo": [
+     8550.0,
+     "https://www.jumbo.com.ar/chocolate-con-almendras-cadbury-82-gr-2/p"
+    ],
+    "ChangoMás": [
+     4553.4,
+     "https://www.masonline.com.ar/chocolate-cadbury-con-almendras-82gr-2/p"
+    ],
+    "Carrefour": [
+     7439.0,
+     "https://www.carrefour.com.ar/chocolate-con-almendras-cadbury-82-g-680434/p"
+    ]
+   }
+  },
+  {
    "n": "Limpiador inodoro canasta liquida Pato marina 50 ml",
    "m": "Mr. Músculo",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/946144/7790520010292_0.jpg?v=639271655852230000",
@@ -1991,6 +2030,33 @@
     "ChangoMás": [
      3899.4,
      "https://www.masonline.com.ar/repuesto-canasta-liquida-pato-marina-50ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Acondicionador Oleo Extraordinario Nutricion Universal 750 ml",
+   "m": "Elvive",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/922885/7509552791273_01.jpg?v=639239664749270000",
+   "cadena": "ChangoMás",
+   "precio": 13721.4,
+   "link": "https://www.masonline.com.ar/acondicionador-elvive-oleo-extraordinario-nutricion-universal-750ml-2/p",
+   "referencia": 22869.0,
+   "precio_2da": 21990.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 37.6,
+   "score": 1504,
+   "pr": {
+    "Carrefour": [
+     21990.0,
+     "https://www.carrefour.com.ar/acondicionador-oleo-extraodirnario-nutricion-universal-750-ml-714803/p"
+    ],
+    "ChangoMás": [
+     13721.4,
+     "https://www.masonline.com.ar/acondicionador-elvive-oleo-extraordinario-nutricion-universal-750ml-2/p"
+    ],
+    "Comodín": [
+     22656.39,
+     "https://www.comodinencasa.com.ar/acondicionador-elvive-o-ext-n-univ-750ml/p"
     ]
    }
   }
