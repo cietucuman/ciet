@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-22",
- "actualizado": "2026-12-22 08:43",
+ "actualizado": "2026-12-22 17:48",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -21,32 +21,86 @@
   "2026-12-21",
   "2026-12-22"
  ],
- "total": 8,
+ "total": 13,
  "ofertas": [
   {
-   "n": "Pan Dulce Marcolla Con Choco Pouc 500Gr",
-   "m": "Marcolla",
-   "i": "https://alberdisa.vteximg.com.br/arquivos/ids/180644/Foto-Producto.png.png?v=638701284021670000",
-   "cadena": "Carrefour",
-   "precio": 4735.0,
-   "link": "https://www.carrefour.com.ar/pan-dulce-marcolla-con-chips-de-chocolate-500-g-37671/p",
-   "referencia": 9470.0,
-   "precio_2da": 9190.49,
-   "baja_pct": 50.0,
-   "brecha_pct": 48.5,
-   "score": 2424,
+   "n": "Pan Dulce Buon Natale 400 Grs",
+   "m": "Buon Natale",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/414907/Pan-Dulce-Buon-Natale-X400g-paq-gr-400-1-240932.jpg?v=636442108232900000",
+   "cadena": "ChangoMás",
+   "precio": 1609.5,
+   "link": "https://www.masonline.com.ar/pan-dulce-buon-natale-cf-nevares-400-gr-2/p",
+   "referencia": 4899.0,
+   "precio_2da": 2990.0,
+   "baja_pct": 67.1,
+   "brecha_pct": 46.2,
+   "score": 3100,
    "pr": {
-    "Comodín": [
-     9190.49,
-     "https://www.comodinencasa.com.ar/pan-dulce-marcolla-con-choco-pouc-500gr/p"
+    "Vea": [
+     2990.0,
+     "https://www.vea.com.ar/pan-dulce-buon-natale-400-gr/p"
+    ],
+    "Jumbo": [
+     3090.0,
+     "https://www.jumbo.com.ar/pan-dulce-buon-natale-400-gr/p"
     ],
     "ChangoMás": [
-     9399.0,
-     "https://www.masonline.com.ar/pan-dulce-chips-chocolate-500gr-2/p"
+     1609.5,
+     "https://www.masonline.com.ar/pan-dulce-buon-natale-cf-nevares-400-gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Pan Dulce Nevares Con Frutas 500gr",
+   "m": "NEVARES",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/935904/Pan-Dulce-Nevares-Con-Frutas-600gr-1-1066493.jpg?v=639283775876270000",
+   "cadena": "ChangoMás",
+   "precio": 3399.5,
+   "link": "https://www.masonline.com.ar/pan-dulce-con-frutas-nevares-500gr-2/p",
+   "referencia": 6799.0,
+   "precio_2da": 6790.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 49.9,
+   "score": 2497,
+   "pr": {
+    "Vea": [
+     6790.0,
+     "https://www.vea.com.ar/pan-dulce-nevares-con-frutas-500gr/p"
     ],
-    "Carrefour": [
-     4735.0,
-     "https://www.carrefour.com.ar/pan-dulce-marcolla-con-chips-de-chocolate-500-g-37671/p"
+    "Jumbo": [
+     6800.0,
+     "https://www.jumbo.com.ar/pan-dulce-nevares-con-frutas-500gr/p"
+    ],
+    "ChangoMás": [
+     3399.5,
+     "https://www.masonline.com.ar/pan-dulce-con-frutas-nevares-500gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Budin Nevares Con Frutas 180gr",
+   "m": "NEVARES",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/935909/Budin-Nevares-Con-Frutas-180gr-1-1066507.jpg?v=639283775894270000",
+   "cadena": "ChangoMás",
+   "precio": 1324.5,
+   "link": "https://www.masonline.com.ar/budin-nevares-con-frutas-180g/p",
+   "referencia": 2649.0,
+   "precio_2da": 2590.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 48.9,
+   "score": 2443,
+   "pr": {
+    "Vea": [
+     2590.0,
+     "https://www.vea.com.ar/budin-nevares-con-frutas-180gr/p"
+    ],
+    "Jumbo": [
+     2650.0,
+     "https://www.jumbo.com.ar/budin-nevares-con-frutas-180gr/p"
+    ],
+    "ChangoMás": [
+     1324.5,
+     "https://www.masonline.com.ar/budin-nevares-con-frutas-180g/p"
     ]
    }
   },
@@ -74,6 +128,33 @@
     "ChangoMás": [
      419.0,
      "https://www.masonline.com.ar/jugo-en-polvo-arcor-naranja-mango-15-g/p"
+    ]
+   }
+  },
+  {
+   "n": "Budin Nevares Vainilla 180gr",
+   "m": "NEVARES",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/935911/Budin-Nevares-Vainilla-180gr-1-1066509.jpg?v=639283775900000000",
+   "cadena": "ChangoMás",
+   "precio": 1379.5,
+   "link": "https://www.masonline.com.ar/budin-nevares-sin-frutas-180g/p",
+   "referencia": 2759.0,
+   "precio_2da": 2590.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 46.7,
+   "score": 2337,
+   "pr": {
+    "Vea": [
+     2590.0,
+     "https://www.vea.com.ar/budin-nevares-vainilla-180gr/p"
+    ],
+    "Jumbo": [
+     2650.0,
+     "https://www.jumbo.com.ar/budin-nevares-vainilla-180gr/p"
+    ],
+    "ChangoMás": [
+     1379.5,
+     "https://www.masonline.com.ar/budin-nevares-sin-frutas-180g/p"
     ]
    }
   },
@@ -121,71 +202,98 @@
      24514.89,
      "https://www.comodinencasa.com.ar/cafe-nescafe-gold-tostado-equilibr-250gr/p"
     ],
-    "Carrefour": [
-     11100.0,
-     "https://www.carrefour.com.ar/nescafe-gold-tostado-y-molido-equilibrado-250-grs-717829/p"
-    ],
     "ChangoMás": [
      21899.0,
      "https://www.masonline.com.ar/cafe-nescafe-gold-tostado-y-molido-equilibrado-250gr-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Toallitas Femeninas Normal Soft x 8 Un Ladysoft",
-   "m": "LADYSOFT",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/858582/13440356056.jpg.jpg?v=638769508107600000",
-   "cadena": "Carrefour",
-   "precio": 1105.0,
-   "link": "https://www.carrefour.com.ar/toallas-femeninas-ladysoft-normal-soft-8-uni-731840/p",
-   "referencia": 1700.0,
-   "precio_2da": 2400.0,
-   "baja_pct": 35.0,
-   "brecha_pct": 54.0,
-   "score": 1889,
-   "pr": {
-    "Jumbo": [
-     2400.0,
-     "https://www.jumbo.com.ar/toallitas-normal-soft-8-un-ladysoft/p"
     ],
     "Carrefour": [
-     1105.0,
-     "https://www.carrefour.com.ar/toallas-femeninas-ladysoft-normal-soft-8-uni-731840/p"
-    ],
-    "ChangoMás": [
-     2909.0,
-     "https://www.masonline.com.ar/toallita-femenina-normal-ladysoft-tela-suave-con-alas-8un-2/p"
+     11100.0,
+     "https://www.carrefour.com.ar/nescafe-gold-tostado-y-molido-equilibrado-250-grs-717829/p"
     ]
    }
   },
   {
-   "n": "Chocolate Milka Oreo Blanco 155 Gr",
-   "m": "MILKA",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/923994/7622300990213.jpg?v=639223222859430000",
+   "n": "Postre De Maní Bajo En Sodio X 253 Gr Mantecol",
+   "m": "MANTECOL",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/835626/Postre-Mantecol-Bajo-En-Sodio-253-Gr-1-870441.jpg?v=638624433826600000",
    "cadena": "Carrefour",
-   "precio": 7983.16,
-   "link": "https://www.carrefour.com.ar/chocolate-milka-oreo-blanco-155-g-601890/p",
-   "referencia": 12059.0,
-   "precio_2da": 14890.0,
-   "baja_pct": 33.8,
-   "brecha_pct": 46.4,
-   "score": 1568,
+   "precio": 3700.0,
+   "link": "https://www.carrefour.com.ar/postre-de-mani-mantecol-253-g/p",
+   "referencia": 7100.0,
+   "precio_2da": 6190.0,
+   "baja_pct": 47.9,
+   "brecha_pct": 40.2,
+   "score": 1926,
    "pr": {
     "Vea": [
-     14890.0,
-     "https://www.vea.com.ar/chocolate-milka-oreo-blanco-155-gr-2/p"
+     6190.0,
+     "https://www.vea.com.ar/postre-de-mani-bajo-en-sodio-x-253-gr-mantecol/p"
     ],
     "Jumbo": [
-     15200.0,
-     "https://www.jumbo.com.ar/chocolate-milka-oreo-blanco-155-gr-2/p"
-    ],
-    "Comodín": [
-     16332.19,
-     "https://www.comodinencasa.com.ar/chocolate-milka-oreo-blanco-155-gr/p"
+     6450.0,
+     "https://www.jumbo.com.ar/postre-de-mani-bajo-en-sodio-x-253-gr-mantecol/p"
     ],
     "Carrefour": [
-     7983.16,
-     "https://www.carrefour.com.ar/chocolate-milka-oreo-blanco-155-g-601890/p"
+     3700.0,
+     "https://www.carrefour.com.ar/postre-de-mani-mantecol-253-g/p"
+    ]
+   }
+  },
+  {
+   "n": "Jugo en polvo Arcor de naranja dulce 15 grs",
+   "m": "Arcor",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/817838/7790580143008_E02.jpg?v=639082513859870000",
+   "cadena": "Carrefour",
+   "precio": 194.5,
+   "link": "https://www.carrefour.com.ar/jugo-en-polvo-arcor-de-naranja-dulce-15-grs-750884/p",
+   "referencia": 389.0,
+   "precio_2da": 300.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 35.2,
+   "score": 1758,
+   "pr": {
+    "Carrefour": [
+     194.5,
+     "https://www.carrefour.com.ar/jugo-en-polvo-arcor-de-naranja-dulce-15-grs-750884/p"
+    ],
+    "Vea": [
+     300.0,
+     "https://www.vea.com.ar/jugo-en-polvo-arcor-naranja-dulce-x-15-gr/p"
+    ],
+    "Jumbo": [
+     366.67,
+     "https://www.jumbo.com.ar/jugo-en-polvo-arcor-naranja-dulce-x-15-gr/p"
+    ],
+    "ChangoMás": [
+     469.0,
+     "https://www.masonline.com.ar/jugo-en-polvo-arcor-naranja-dulce-15-g/p"
+    ]
+   }
+  },
+  {
+   "n": "Papas baston Mc cain tradicional familiar 1.4 kg.",
+   "m": "Mc Cain",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/1010456/7797906054819_01.jpg?v=639326115907170000",
+   "cadena": "Carrefour",
+   "precio": 9120.0,
+   "link": "https://www.carrefour.com.ar/papas-baston-mc-cain-tradicional-familiar-14-kg-724921/p",
+   "referencia": 15200.0,
+   "precio_2da": 15190.0,
+   "baja_pct": 40.0,
+   "brecha_pct": 40.0,
+   "score": 1598,
+   "pr": {
+    "Carrefour": [
+     9120.0,
+     "https://www.carrefour.com.ar/papas-baston-mc-cain-tradicional-familiar-14-kg-724921/p"
+    ],
+    "Vea": [
+     15190.0,
+     "https://www.vea.com.ar/papas-clasicas-corte-tradicional-1400-gr-mc-cain/p"
+    ],
+    "Jumbo": [
+     15750.0,
+     "https://www.jumbo.com.ar/papas-clasicas-corte-tradicional-1400-gr-mc-cain/p"
     ]
    }
   },
@@ -213,6 +321,37 @@
     "Comodín": [
      16286.39,
      "https://www.comodinencasa.com.ar/nuggets-de-pollo-sadia-saurio-900gr/p"
+    ]
+   }
+  },
+  {
+   "n": "Pan Dulce Bonafide Sin Frutas 400gr",
+   "m": "BONAFIDE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/700935/Pan-Dulce-Bonafide-Sin-Frutas-400gr-1-879472.jpg?v=637884201874870000",
+   "cadena": "ChangoMás",
+   "precio": 3659.5,
+   "link": "https://www.masonline.com.ar/pan-dulce-bonafide-sin-frutas-400-gr-2/p",
+   "referencia": 7319.0,
+   "precio_2da": 5282.19,
+   "baja_pct": 50.0,
+   "brecha_pct": 30.7,
+   "score": 1536,
+   "pr": {
+    "Vea": [
+     6590.0,
+     "https://www.vea.com.ar/pan-dulce-bonafide-sin-frutas-400gr-2/p"
+    ],
+    "Comodín": [
+     5282.19,
+     "https://www.comodinencasa.com.ar/pan-dulce-bonafide-sin-frutas-400gr/p"
+    ],
+    "ChangoMás": [
+     3659.5,
+     "https://www.masonline.com.ar/pan-dulce-bonafide-sin-frutas-400-gr-2/p"
+    ],
+    "Carrefour": [
+     7320.0,
+     "https://www.carrefour.com.ar/pan-dulce-bonafide-sin-frutas-400-g/p"
     ]
    }
   },
