@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-23",
- "actualizado": "2026-12-23 17:29",
+ "fecha": "2026-12-24",
+ "actualizado": "2026-12-24 12:39",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -9,7 +9,6 @@
   "ventana_dias": 7
  },
  "dias_historia": [
-  "2026-12-13",
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
@@ -19,9 +18,10 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
- "total": 51,
+ "total": 31,
  "ofertas": [
   {
    "n": "Medallón de carne Chacra nuestra estuche 4 uni",
@@ -78,114 +78,6 @@
    }
   },
   {
-   "n": "Vino Colon Selecto Dulce Fresco Naranja 750ml",
-   "m": "COLON",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/935969/Vino-Colon-Selecto-Dulce-Fresco-Naranja-750ml-2-1066664.jpg?v=639286257702130000",
-   "cadena": "Jumbo",
-   "precio": 4500.0,
-   "link": "https://www.jumbo.com.ar/vino-colon-selecto-dulce-fresco-naranja-750ml/p",
-   "referencia": 9000.0,
-   "precio_2da": 8990.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 49.9,
-   "score": 2497,
-   "pr": {
-    "Vea": [
-     8990.0,
-     "https://www.vea.com.ar/vino-colon-selecto-dulce-fresco-naranja-750ml/p"
-    ],
-    "Jumbo": [
-     4500.0,
-     "https://www.jumbo.com.ar/vino-colon-selecto-dulce-fresco-naranja-750ml/p"
-    ],
-    "Carrefour": [
-     8990.0,
-     "https://www.carrefour.com.ar/vino-blanco-dulce-naranja-colon-select-botella-750-ml-789781/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino Tinto Malbec 750 Cc Piatelli",
-   "m": "PIATELLI",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/612058/Vino-Tinto-Piatelli-Malbec-Salta-750-Cc-1-4470.jpg?v=637397106161730000",
-   "cadena": "Jumbo",
-   "precio": 9300.0,
-   "link": "https://www.jumbo.com.ar/vino-tinto-piatelli-malbec-salta-750-cc-2/p",
-   "referencia": 18600.0,
-   "precio_2da": 18299.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 49.2,
-   "score": 2459,
-   "pr": {
-    "Jumbo": [
-     9300.0,
-     "https://www.jumbo.com.ar/vino-tinto-piatelli-malbec-salta-750-cc-2/p"
-    ],
-    "ChangoMás": [
-     18299.0,
-     "https://www.masonline.com.ar/vino-tinto-piattelli-reserve-malbec-750-ml-2/p"
-    ],
-    "Carrefour": [
-     18300.0,
-     "https://www.carrefour.com.ar/vino-tinto-malbec-piatelli-reserva-cafayate-750-ml-761549/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino Piatelli Malbec 750cc",
-   "m": "PIATELLI",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/612053/Vino-Tinto-Piatelli-Malbec-750-Cc-1-4444.jpg?v=637397106152200000",
-   "cadena": "Jumbo",
-   "precio": 9300.0,
-   "link": "https://www.jumbo.com.ar/vino-piatelli-malbec-750cc/p",
-   "referencia": 18600.0,
-   "precio_2da": 18299.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 49.2,
-   "score": 2459,
-   "pr": {
-    "Jumbo": [
-     9300.0,
-     "https://www.jumbo.com.ar/vino-piatelli-malbec-750cc/p"
-    ],
-    "Carrefour": [
-     18479.0,
-     "https://www.carrefour.com.ar/vino-tinto-malbec-piatelli-reserva-mendoza-750-ml-761548/p"
-    ],
-    "ChangoMás": [
-     18299.0,
-     "https://www.masonline.com.ar/vino-tinto-piattelli-reserve-malbec-750-ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino Blanco Torrontés 750 Cc Piattelli",
-   "m": "PIATELLI",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/612057/Vino-Piatelli-Torrontes-X750cc-bot-cc-750-1-4464.jpg?v=637397106159870000",
-   "cadena": "Jumbo",
-   "precio": 9300.0,
-   "link": "https://www.jumbo.com.ar/vino-piatelli-torrontes-salta-750cc/p",
-   "referencia": 18600.0,
-   "precio_2da": 18299.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 49.2,
-   "score": 2459,
-   "pr": {
-    "Jumbo": [
-     9300.0,
-     "https://www.jumbo.com.ar/vino-piatelli-torrontes-salta-750cc/p"
-    ],
-    "ChangoMás": [
-     18299.0,
-     "https://www.masonline.com.ar/vino-blanco-piattelli-torrontes-750-ml-2/p"
-    ],
-    "Carrefour": [
-     18300.0,
-     "https://www.carrefour.com.ar/vino-blanco-torrontes-piattelli-cafayate-750-ml-761552/p"
-    ]
-   }
-  },
-  {
    "n": "Limpiador líquido desinfectante Procenex pisos original 1.8 l.",
    "m": "Procenex",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/934959/7791130683845_01.jpg?v=639251695812330000",
@@ -217,56 +109,29 @@
    }
   },
   {
-   "n": "Vino Tinto Fond De Cave Cabernet Sauvignon 750 Cc",
-   "m": "FOND DE CAVE",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/887742/Vino-Tinto-Fond-De-Cave-Cabernet-Sauvignon-750-Cc-1-247965.jpg?v=638969169896730000",
+   "n": "Limpiador desinfectante líquido Lysoform original desinfeccion hogar 800 ml",
+   "m": "Lysoform",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/891831/7790520989932_01.jpg?v=639172180895230000",
    "cadena": "Jumbo",
-   "precio": 5825.0,
-   "link": "https://www.jumbo.com.ar/vino-tinto-fond-de-cave-cabernet-sauvignon-750-cc/p",
-   "referencia": 11650.0,
-   "precio_2da": 11229.0,
+   "precio": 2450.0,
+   "link": "https://www.jumbo.com.ar/limpiador-desinfectante-original-800-ml-lysoform/p",
+   "referencia": 4900.0,
+   "precio_2da": 4690.0,
    "baja_pct": 50.0,
-   "brecha_pct": 48.1,
-   "score": 2406,
+   "brecha_pct": 47.8,
+   "score": 2388,
    "pr": {
-    "Jumbo": [
-     5825.0,
-     "https://www.jumbo.com.ar/vino-tinto-fond-de-cave-cabernet-sauvignon-750-cc/p"
-    ],
     "Carrefour": [
-     11339.0,
-     "https://www.carrefour.com.ar/vino-tinto-cabernet-sauvignon-fond-de-cave-750-cc/p"
+     4709.0,
+     "https://www.carrefour.com.ar/limpiador-desinfectante-liquido-lysoform-original-desinfeccion-hogar-800-ml-680802/p"
     ],
-    "ChangoMás": [
-     11229.0,
-     "https://www.masonline.com.ar/vino-cabernet-sauvignon-fond-de-cave-750cc-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino Puramun Malbec 750 Ml",
-   "m": "PURAMUN",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/788657/Vino-Puramun-Malbec-750-Ml-1-889779.jpg?v=638254641761770000",
-   "cadena": "Jumbo",
-   "precio": 7950.0,
-   "link": "https://www.jumbo.com.ar/vino-puramun-malbec-750-ml/p",
-   "referencia": 15900.0,
-   "precio_2da": 15299.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 48.0,
-   "score": 2402,
-   "pr": {
+    "Vea": [
+     4690.0,
+     "https://www.vea.com.ar/limpiador-desinfectante-original-800-ml-lysoform/p"
+    ],
     "Jumbo": [
-     7950.0,
-     "https://www.jumbo.com.ar/vino-puramun-malbec-750-ml/p"
-    ],
-    "ChangoMás": [
-     15299.0,
-     "https://www.masonline.com.ar/vino-puramun-malbec-750ml-2/p"
-    ],
-    "Carrefour": [
-     15300.0,
-     "https://www.carrefour.com.ar/vino-tinto-puramun-malbec-750-cc-699014/p"
+     2450.0,
+     "https://www.jumbo.com.ar/limpiador-desinfectante-original-800-ml-lysoform/p"
     ]
    }
   },
@@ -302,33 +167,6 @@
    }
   },
   {
-   "n": "Espumante Salentein Extra Brut 750 Ml",
-   "m": "SALENTEIN",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/927966/12411431003.jpg?v=639245829167330000",
-   "cadena": "Jumbo",
-   "precio": 9500.0,
-   "link": "https://www.jumbo.com.ar/espumante-salentein-extra-brut-750-ml/p",
-   "referencia": 19000.0,
-   "precio_2da": 17899.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 46.9,
-   "score": 2346,
-   "pr": {
-    "Jumbo": [
-     9500.0,
-     "https://www.jumbo.com.ar/espumante-salentein-extra-brut-750-ml/p"
-    ],
-    "Carrefour": [
-     17900.0,
-     "https://www.carrefour.com.ar/espumante-salentein-extra-brut-750-cc-719770/p"
-    ],
-    "ChangoMás": [
-     17899.0,
-     "https://www.masonline.com.ar/espumante-salentein-extra-brut-750ml-2/p"
-    ]
-   }
-  },
-  {
    "n": "Limpiador desinfectante Ayudín floral 900 ml.",
    "m": "Ayudín",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/226669/7793253004743_01.jpg?v=638980570617630000",
@@ -360,29 +198,33 @@
    }
   },
   {
-   "n": "Vino Salentein Reserve Sauvignon Blanc",
-   "m": "SALENTEIN",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/789338/Vino-Salentein-Reserve-Sauvignon-Blanc-1-985766.jpg?v=638264145961970000",
+   "n": "Vino Colon Selecto Dulce Fresco Naranja 750ml",
+   "m": "COLON",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/935969/Vino-Colon-Selecto-Dulce-Fresco-Naranja-750ml-2-1066664.jpg?v=639286257702130000",
    "cadena": "Jumbo",
-   "precio": 8350.0,
-   "link": "https://www.jumbo.com.ar/vino-salentein-reserve-sauvignon-blanc/p",
-   "referencia": 16700.0,
-   "precio_2da": 15699.0,
+   "precio": 4500.0,
+   "link": "https://www.jumbo.com.ar/vino-colon-selecto-dulce-fresco-naranja-750ml/p",
+   "referencia": 9000.0,
+   "precio_2da": 8455.19,
    "baja_pct": 50.0,
    "brecha_pct": 46.8,
-   "score": 2341,
+   "score": 2339,
    "pr": {
+    "Vea": [
+     8990.0,
+     "https://www.vea.com.ar/vino-colon-selecto-dulce-fresco-naranja-750ml/p"
+    ],
     "Jumbo": [
-     8350.0,
-     "https://www.jumbo.com.ar/vino-salentein-reserve-sauvignon-blanc/p"
+     4500.0,
+     "https://www.jumbo.com.ar/vino-colon-selecto-dulce-fresco-naranja-750ml/p"
+    ],
+    "Comodín": [
+     8455.19,
+     "https://www.comodinencasa.com.ar/vino-colon-selecto-dulce-fresco-750cc-2/p"
     ],
     "Carrefour": [
-     15700.0,
-     "https://www.carrefour.com.ar/vino-blanco-chardonnay-san-felipe-750-ml-596028/p"
-    ],
-    "ChangoMás": [
-     15699.0,
-     "https://www.masonline.com.ar/vino-blanco-salentein-reserva-sauvignon-blanc-750-ml-2/p"
+     8990.0,
+     "https://www.carrefour.com.ar/vino-blanco-dulce-naranja-colon-select-botella-750-ml-789781/p"
     ]
    }
   },
@@ -414,91 +256,6 @@
     "ChangoMás": [
      5969.0,
      "https://www.masonline.com.ar/limpiador-desinfectante-ayudin-lavanda-1-8-l-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Aromatizante Power Pocket Lavander Bloom Aer",
-   "m": "AER",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/876348/Aromatizante-Power-Pocket-Lavander-Bloom-AER-Aromatizante-Aer-Power-Pocket-Lavander-Bloom-1-1038106.jpg?v=638877801832800000",
-   "cadena": "Jumbo",
-   "precio": 1225.0,
-   "link": "https://www.jumbo.com.ar/aromatizante-power-pocket-lavander-bloom-aer/p",
-   "referencia": 2450.0,
-   "precio_2da": 2269.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 46.0,
-   "score": 2301,
-   "pr": {
-    "Vea": [
-     2390.0,
-     "https://www.vea.com.ar/aromatizante-power-pocket-lavander-bloom-aer/p"
-    ],
-    "Jumbo": [
-     1225.0,
-     "https://www.jumbo.com.ar/aromatizante-power-pocket-lavander-bloom-aer/p"
-    ],
-    "Carrefour": [
-     2269.0,
-     "https://www.carrefour.com.ar/aromatizante-de-ambiente-aer-lavanda-10-grs-775409/p"
-    ],
-    "ChangoMás": [
-     2489.0,
-     "https://www.masonline.com.ar/aromatizante-de-ambiente-aer-pocket-lavanda-10gr/p"
-    ]
-   }
-  },
-  {
-   "n": "Aromatizante Power Pocket Sea Breeze Aer",
-   "m": "AER",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/876350/Aromatizante-Power-Pocket-Sea-Breeze-AER-Aromatizante-Aer-Power-Pocket-Seabreeze-1-1038532.jpg?v=638877801840600000",
-   "cadena": "Jumbo",
-   "precio": 1225.0,
-   "link": "https://www.jumbo.com.ar/aromatizante-power-pocket-sea-breeze-aer/p",
-   "referencia": 2450.0,
-   "precio_2da": 2269.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 46.0,
-   "score": 2301,
-   "pr": {
-    "Jumbo": [
-     1225.0,
-     "https://www.jumbo.com.ar/aromatizante-power-pocket-sea-breeze-aer/p"
-    ],
-    "Carrefour": [
-     2269.0,
-     "https://www.carrefour.com.ar/aromatizante-de-ambientes-aer-marina-10-grs-775407/p"
-    ],
-    "ChangoMás": [
-     2489.0,
-     "https://www.masonline.com.ar/aromatizante-de-ambientes-aer-marina-10gr/p"
-    ]
-   }
-  },
-  {
-   "n": "Aromatizante Power Pocket Rose Fresh Blossom Aer",
-   "m": "AER",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/876349/Aromatizante-Power-Pocket-Rose-Fresh-Blossom-AER-Aromatizante-Aer-Power-Pocket-Rosefreshblossom-1-1038531.jpg?v=638877801836370000",
-   "cadena": "Jumbo",
-   "precio": 1225.0,
-   "link": "https://www.jumbo.com.ar/aromatizante-power-pocket-rose-fresh-blossom-aer/p",
-   "referencia": 2450.0,
-   "precio_2da": 2269.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 46.0,
-   "score": 2301,
-   "pr": {
-    "Jumbo": [
-     1225.0,
-     "https://www.jumbo.com.ar/aromatizante-power-pocket-rose-fresh-blossom-aer/p"
-    ],
-    "Carrefour": [
-     2269.0,
-     "https://www.carrefour.com.ar/aromatizante-de-ambientes-aer-rosa-10-grs-775408/p"
-    ],
-    "ChangoMás": [
-     2489.0,
-     "https://www.masonline.com.ar/aromatizante-de-ambientes-aer-pocket-rosas-10gr/p"
     ]
    }
   },
@@ -592,36 +349,9 @@
    }
   },
   {
-   "n": "Limpiador Líquido Jardín Antibacterial Cremoso 900 Cc",
-   "m": "JARDIN",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/687261/Limpiador-L-quido-Jard-n-Antibacterial-Cremoso-900-Cc-1-16842.jpg?v=637795857648870000",
-   "cadena": "Jumbo",
-   "precio": 975.0,
-   "link": "https://www.jumbo.com.ar/limpiador-liquido-jardin-x-900-cc-3/p",
-   "referencia": 1950.0,
-   "precio_2da": 1790.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 45.5,
-   "score": 2277,
-   "pr": {
-    "Vea": [
-     1790.0,
-     "https://www.vea.com.ar/limpiador-liquido-jardin-x-900-cc-3/p"
-    ],
-    "Jumbo": [
-     975.0,
-     "https://www.jumbo.com.ar/limpiador-liquido-jardin-x-900-cc-3/p"
-    ],
-    "Carrefour": [
-     2070.0,
-     "https://www.carrefour.com.ar/limpiador-liquido-jardin-arpege-900-cc-6359/p"
-    ]
-   }
-  },
-  {
-   "n": "cerveza WARSTEINER 1lt Retornable - BOT-",
-   "m": "WARSTEINER",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/579402/Cerveza-Warsteiner-Premium-1-L-1-27187.jpg?v=637215672492070000",
+   "n": "Cerveza rubia Warsteiner retornable 1 lt",
+   "m": "Warsteiner",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/193554/7793147570989_01.jpg?v=637515952899100000",
    "cadena": "Jumbo",
    "precio": 3625.0,
    "link": "https://www.jumbo.com.ar/cerveza-warsteiner-1lt-retornable-2/p",
@@ -631,6 +361,10 @@
    "brecha_pct": 45.1,
    "score": 2254,
    "pr": {
+    "Carrefour": [
+     6600.0,
+     "https://www.carrefour.com.ar/cerveza-rubia-warsteiner-retornable-1-lt-645394/p"
+    ],
     "Jumbo": [
      3625.0,
      "https://www.jumbo.com.ar/cerveza-warsteiner-1lt-retornable-2/p"
@@ -638,10 +372,6 @@
     "ChangoMás": [
      6909.0,
      "https://www.masonline.com.ar/cerveza-rubia-retornable-warsteiner-1-lt-2/p"
-    ],
-    "Carrefour": [
-     6600.0,
-     "https://www.carrefour.com.ar/cerveza-rubia-warsteiner-retornable-1-lt-645394/p"
     ]
    }
   },
@@ -735,6 +465,33 @@
    }
   },
   {
+   "n": "Bizcochos de arroz dulce Gallo snacks tortita negra 100 g.",
+   "m": "Gallo Snacks",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/929294/7790070418449_E01.jpg?v=639245653362830000",
+   "cadena": "Carrefour",
+   "precio": 2105.13,
+   "link": "https://www.carrefour.com.ar/bizcochos-de-arroz-dulce-gallo-snacks-tortita-negra-100-g-718341/p",
+   "referencia": 3800.0,
+   "precio_2da": 4190.0,
+   "baja_pct": 44.6,
+   "brecha_pct": 49.8,
+   "score": 2219,
+   "pr": {
+    "Carrefour": [
+     2105.13,
+     "https://www.carrefour.com.ar/bizcochos-de-arroz-dulce-gallo-snacks-tortita-negra-100-g-718341/p"
+    ],
+    "Vea": [
+     4190.0,
+     "https://www.vea.com.ar/bizcocho-arroz-gallo-snack-tortita-negra-x-100gr/p"
+    ],
+    "ChangoMás": [
+     4359.0,
+     "https://www.masonline.com.ar/bizcocho-de-arroz-tortita-negra-100-gr-2/p"
+    ]
+   }
+  },
+  {
    "n": "Limpiador de Pisos Plastificados y Flotantes Blem Original Repuesto Económico 400 ml",
    "m": "Blem",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/800898/7790520028648_01.jpg?v=639070368557630000",
@@ -770,37 +527,6 @@
    }
   },
   {
-   "n": "Ramen Maruchan pollo 85 g.",
-   "m": "Maruchan",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/906056/41789002915_02.jpg?v=639203400111270000",
-   "cadena": "Jumbo",
-   "precio": 1675.0,
-   "link": "https://www.jumbo.com.ar/sopa-de-fideos-maruchan-de-pollo-85-gr-2/p",
-   "referencia": 3350.0,
-   "precio_2da": 2999.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 44.1,
-   "score": 2207,
-   "pr": {
-    "Carrefour": [
-     3119.0,
-     "https://www.carrefour.com.ar/ramen-maruchan-pollo-85-g/p"
-    ],
-    "Vea": [
-     3290.0,
-     "https://www.vea.com.ar/sopa-de-fideos-maruchan-de-pollo-85-gr-2/p"
-    ],
-    "Jumbo": [
-     1675.0,
-     "https://www.jumbo.com.ar/sopa-de-fideos-maruchan-de-pollo-85-gr-2/p"
-    ],
-    "ChangoMás": [
-     2999.0,
-     "https://www.masonline.com.ar/sopa-preparada-maruchan-ramen-pollo-85-gr-2/p"
-    ]
-   }
-  },
-  {
    "n": "Autobrillo Botella 875 Ml Ceramicol",
    "m": "CERAMICOL",
    "i": "https://veaargentina.vtexassets.com/arquivos/ids/900269/Autobrillo-Botella-875-Ml-Ceramicol-1-1034191.jpg?v=639074797842800000",
@@ -828,37 +554,6 @@
    }
   },
   {
-   "n": "Aromatizante Power Pocket Lemon Tangy Aer",
-   "m": "AER",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/876347/Aromatizante-Power-Pocket-Lemon-Tangy-AER-Aromatizante-Aer-Power-Pocket-Lemon-Tangy-Deli-1-1038103.jpg?v=638877801829230000",
-   "cadena": "Jumbo",
-   "precio": 1225.0,
-   "link": "https://www.jumbo.com.ar/aromatizante-power-pocket-lemon-tangy-aer/p",
-   "referencia": 2450.0,
-   "precio_2da": 2179.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 43.8,
-   "score": 2189,
-   "pr": {
-    "Vea": [
-     2390.0,
-     "https://www.vea.com.ar/aromatizante-power-pocket-lemon-tangy-aer/p"
-    ],
-    "Jumbo": [
-     1225.0,
-     "https://www.jumbo.com.ar/aromatizante-power-pocket-lemon-tangy-aer/p"
-    ],
-    "Carrefour": [
-     2179.0,
-     "https://www.carrefour.com.ar/aromatizante-de-ambientes-aer-limon-10-grs-775410/p"
-    ],
-    "ChangoMás": [
-     2489.0,
-     "https://www.masonline.com.ar/aromatizante-aer-power-pocket-frescura-citrica-10gr/p"
-    ]
-   }
-  },
-  {
    "n": "Limpiador de pisos Pino Luz aroma pino (botella) 1800 ml.",
    "m": "Pinoluz",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/970337/7793253000912_02.jpg?v=639282778920830000",
@@ -882,33 +577,6 @@
     "Comodín": [
      4362.39,
      "https://www.comodinencasa.com.ar/limpiador-pinoluz-aceite-de-pino-1800ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador para Pisos Original 450 Ml Cif",
-   "m": "CIF",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/935310/Limpiador-Desinfectante-Para-Pisos-Original-450-Ml-Cif-1-1011440.jpg?v=639282821757600000",
-   "cadena": "Jumbo",
-   "precio": 1872.5,
-   "link": "https://www.jumbo.com.ar/limpiador-desinfectante-para-pisos-original-450-ml-cif/p",
-   "referencia": 3745.0,
-   "precio_2da": 3289.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 43.1,
-   "score": 2153,
-   "pr": {
-    "Jumbo": [
-     1872.5,
-     "https://www.jumbo.com.ar/limpiador-desinfectante-para-pisos-original-450-ml-cif/p"
-    ],
-    "ChangoMás": [
-     3289.0,
-     "https://www.masonline.com.ar/limpiador-para-pisos-cif-original-doy-pack-x-450ml-2/p"
-    ],
-    "Carrefour": [
-     3300.0,
-     "https://www.carrefour.com.ar/limpiador-desinfectante-para-pisos-cif-original-450-ml-738562/p"
     ]
    }
   },
@@ -944,6 +612,33 @@
    }
   },
   {
+   "n": "Postre De Mani X 111 Gr Mantecol",
+   "m": "MANTECOL",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/887257/hhhh.jpg?v=638967413888830000",
+   "cadena": "ChangoMás",
+   "precio": 1889.5,
+   "link": "https://www.masonline.com.ar/mantecol-impulso-111-gr-2/p",
+   "referencia": 3779.0,
+   "precio_2da": 3250.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 41.9,
+   "score": 2093,
+   "pr": {
+    "Jumbo": [
+     3250.0,
+     "https://www.jumbo.com.ar/postre-de-mani-x-111-gr-mantecol/p"
+    ],
+    "ChangoMás": [
+     1889.5,
+     "https://www.masonline.com.ar/mantecol-impulso-111-gr-2/p"
+    ],
+    "Carrefour": [
+     3700.0,
+     "https://www.carrefour.com.ar/postre-de-mani-mantecol-111-g/p"
+    ]
+   }
+  },
+  {
    "n": "Pañales talle G Duffy hiperpack 32 uni",
    "m": "Duffy",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/862627/7798350082328_02.jpg?v=639130913390030000",
@@ -971,36 +666,9 @@
    }
   },
   {
-   "n": "Pañales Pampers talle RN deluxe 36 uni",
-   "m": "Pampers",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/862272/7500435237642_02.jpg?v=639130866023270000",
-   "cadena": "Jumbo",
-   "precio": 11860.0,
-   "link": "https://www.jumbo.com.ar/panales-pampers-premium-care-rn-36u/p",
-   "referencia": 23720.0,
-   "precio_2da": 20284.61,
-   "baja_pct": 50.0,
-   "brecha_pct": 41.5,
-   "score": 2077,
-   "pr": {
-    "Carrefour": [
-     20284.61,
-     "https://www.carrefour.com.ar/panales-pampers-talle-rn-deluxe-36-uni-732854/p"
-    ],
-    "Vea": [
-     25990.0,
-     "https://www.vea.com.ar/panales-pampers-premium-care-rn-36u/p"
-    ],
-    "Jumbo": [
-     11860.0,
-     "https://www.jumbo.com.ar/panales-pampers-premium-care-rn-36u/p"
-    ]
-   }
-  },
-  {
    "n": "Limpiador Líquido Citronella 900 Cc Jardin",
    "m": "JARDIN",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/700631/Limpiador-L-quido-Jard-n-Con-Citronela-900-Cc-1-40675.jpg?v=637880637746500000",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/700631/Limpiador-L-quido-Jard-n-Con-Citronela-900-Cc-1-40675.jpg?v=637880637746500000",
    "cadena": "Jumbo",
    "precio": 975.0,
    "link": "https://www.jumbo.com.ar/limpiador-liquido-jardin-con-citronela-900-cc/p",
@@ -1010,6 +678,10 @@
    "brecha_pct": 41.4,
    "score": 2070,
    "pr": {
+    "Vea": [
+     1790.0,
+     "https://www.vea.com.ar/limpiador-liquido-jardin-con-citronela-900-cc/p"
+    ],
     "Jumbo": [
      975.0,
      "https://www.jumbo.com.ar/limpiador-liquido-jardin-con-citronela-900-cc/p"
@@ -1021,114 +693,6 @@
     "Comodín": [
      1663.99,
      "https://www.comodinencasa.com.ar/desod-jardin-antibact-citronella-900cc/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador líquido aromatizante Poett suavidad de algodón 900 ml.",
-   "m": "Poett",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/266370/7793253003470_01.jpg?v=638055165676070000",
-   "cadena": "Jumbo",
-   "precio": 1525.0,
-   "link": "https://www.jumbo.com.ar/limpiador-liquido-aromatizante-poett-suavidad-de-algodon-900-ml/p",
-   "referencia": 3050.0,
-   "precio_2da": 2600.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 41.3,
-   "score": 2067,
-   "pr": {
-    "Carrefour": [
-     2600.0,
-     "https://www.carrefour.com.ar/limpiador-liquido-aromatizante-poett-suavidad-de-algodon-900-ml-674801/p"
-    ],
-    "Jumbo": [
-     1525.0,
-     "https://www.jumbo.com.ar/limpiador-liquido-aromatizante-poett-suavidad-de-algodon-900-ml/p"
-    ],
-    "ChangoMás": [
-     3029.0,
-     "https://www.masonline.com.ar/limpiador-desinfectante-de-pisos-poett-suavidad-de-algodon-900-ml-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Pañales Pampers deluxe protection talle G 44 uni",
-   "m": "Pampers",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/862237/7500435237598_02.jpg?v=639130864402600000",
-   "cadena": "Jumbo",
-   "precio": 21354.5,
-   "link": "https://www.jumbo.com.ar/panales-pampers-premium-care-gde-44u/p",
-   "referencia": 35234.93,
-   "precio_2da": 42688.72,
-   "baja_pct": 39.4,
-   "brecha_pct": 50.0,
-   "score": 1969,
-   "pr": {
-    "Carrefour": [
-     42688.72,
-     "https://www.carrefour.com.ar/panales-pampers-deluxe-protection-talle-g-44-uni-732887/p"
-    ],
-    "Vea": [
-     45190.0,
-     "https://www.vea.com.ar/panales-pampers-premium-care-gde-44u/p"
-    ],
-    "Jumbo": [
-     21354.5,
-     "https://www.jumbo.com.ar/panales-pampers-premium-care-gde-44u/p"
-    ]
-   }
-  },
-  {
-   "n": "Pañales Pampers talle P deluxe 36 uni",
-   "m": "Pampers",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/862251/7500435237611_02.jpg?v=639130864866630000",
-   "cadena": "Jumbo",
-   "precio": 13197.0,
-   "link": "https://www.jumbo.com.ar/panales-pampers-premium-care-peq-36u/p",
-   "referencia": 26394.0,
-   "precio_2da": 21759.15,
-   "baja_pct": 50.0,
-   "brecha_pct": 39.3,
-   "score": 1967,
-   "pr": {
-    "Carrefour": [
-     21759.15,
-     "https://www.carrefour.com.ar/panales-pampers-talle-p-deluxe-36-uni-732876/p"
-    ],
-    "Vea": [
-     27890.0,
-     "https://www.vea.com.ar/panales-pampers-premium-care-peq-36u/p"
-    ],
-    "Jumbo": [
-     13197.0,
-     "https://www.jumbo.com.ar/panales-pampers-premium-care-peq-36u/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador desinfectante líquido Lysoform original desinfeccion hogar 800 ml",
-   "m": "Lysoform",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/891831/7790520989932_01.jpg?v=639172180895230000",
-   "cadena": "Jumbo",
-   "precio": 2450.0,
-   "link": "https://www.jumbo.com.ar/limpiador-desinfectante-original-800-ml-lysoform/p",
-   "referencia": 4900.0,
-   "precio_2da": 4000.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 38.7,
-   "score": 1937,
-   "pr": {
-    "Carrefour": [
-     4000.0,
-     "https://www.carrefour.com.ar/limpiador-desinfectante-liquido-lysoform-original-desinfeccion-hogar-800-ml-680802/p"
-    ],
-    "Vea": [
-     4690.0,
-     "https://www.vea.com.ar/limpiador-desinfectante-original-800-ml-lysoform/p"
-    ],
-    "Jumbo": [
-     2450.0,
-     "https://www.jumbo.com.ar/limpiador-desinfectante-original-800-ml-lysoform/p"
     ]
    }
   },
@@ -1168,60 +732,6 @@
    }
   },
   {
-   "n": "Mani Color Confitado Arcor 80Gr",
-   "m": "Arcor",
-   "i": "https://alberdisa.vteximg.com.br/arquivos/ids/175821/44531.png?v=638321342788200000",
-   "cadena": "ChangoMás",
-   "precio": 1594.5,
-   "link": "https://www.masonline.com.ar/confites-de-mani-color-arcor-80-gr-2/p",
-   "referencia": 3189.0,
-   "precio_2da": 2534.59,
-   "baja_pct": 50.0,
-   "brecha_pct": 37.1,
-   "score": 1855,
-   "pr": {
-    "Comodín": [
-     2534.59,
-     "https://www.comodinencasa.com.ar/mani-color-confitado-arcor-80gr/p"
-    ],
-    "ChangoMás": [
-     1594.5,
-     "https://www.masonline.com.ar/confites-de-mani-color-arcor-80-gr-2/p"
-    ],
-    "Carrefour": [
-     2829.0,
-     "https://www.carrefour.com.ar/confites-arcor-de-mani-color-bolsa-80-g-575818/p"
-    ]
-   }
-  },
-  {
-   "n": "Pañales Ultrasoft Xxg X 50 Un Babysec",
-   "m": "BABYSEC",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/800956/Pa-ales-Babysec-Ultrasoft-Xxg50-Jumpack-1-998163.jpg?v=638364477851500000",
-   "cadena": "Jumbo",
-   "precio": 12875.0,
-   "link": "https://www.jumbo.com.ar/panales-ultrasoft-xxg-x-50-un-babysec/p",
-   "referencia": 25750.0,
-   "precio_2da": 20071.99,
-   "baja_pct": 50.0,
-   "brecha_pct": 35.9,
-   "score": 1793,
-   "pr": {
-    "Jumbo": [
-     12875.0,
-     "https://www.jumbo.com.ar/panales-ultrasoft-xxg-x-50-un-babysec/p"
-    ],
-    "Comodín": [
-     20071.99,
-     "https://www.comodinencasa.com.ar/panal-babysec-ultra-soft-jumbo-xxg-50-un/p"
-    ],
-    "Carrefour": [
-     25100.0,
-     "https://www.carrefour.com.ar/panales-babysec-ultrasoft-xxg-50-uni-727634/p"
-    ]
-   }
-  },
-  {
    "n": "Limpiador líquido Procenex pisos limón 1.8 l.",
    "m": "Procenex",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/934953/7791130683791_01.jpg?v=639251695126800000",
@@ -1249,114 +759,60 @@
    }
   },
   {
-   "n": "Vino Tinto Malbec 750 Ml Los Intocables",
-   "m": "SHORTORN",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/921739/Vino-Los-Intocables-Malbec-750ml-1-1061484.jpg?v=639195861730900000",
-   "cadena": "ChangoMás",
-   "precio": 7727.4,
-   "link": "https://www.masonline.com.ar/vino-malbec-los-intocables-x750cc-2/p",
-   "referencia": 12879.0,
-   "precio_2da": 13790.0,
+   "n": "Caramelos masticables Flynn Paff tutti frutti 128 g.",
+   "m": "Flynn Paff",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/915759/7790380015949_02.jpg?v=639227460473800000",
+   "cadena": "Carrefour",
+   "precio": 1770.0,
+   "link": "https://www.carrefour.com.ar/caramelos-masticables-flynn-paff-tutti-frutti-128-g-482773/p",
+   "referencia": 2950.0,
+   "precio_2da": 3190.0,
    "baja_pct": 40.0,
-   "brecha_pct": 44.0,
-   "score": 1759,
+   "brecha_pct": 44.5,
+   "score": 1781,
    "pr": {
+    "Carrefour": [
+     1770.0,
+     "https://www.carrefour.com.ar/caramelos-masticables-flynn-paff-tutti-frutti-128-g-482773/p"
+    ],
     "Vea": [
-     13790.0,
-     "https://www.vea.com.ar/vino-los-intocables-malbec-750ml/p"
-    ],
-    "Carrefour": [
-     13799.0,
-     "https://www.carrefour.com.ar/vino-tinto-mabec-los-intocables-black-750-cc/p"
-    ],
-    "ChangoMás": [
-     7727.4,
-     "https://www.masonline.com.ar/vino-malbec-los-intocables-x750cc-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Cereal Cookie Crisp 180gr",
-   "m": "COOKIE CRISP",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/931697/7891000480151.jpg?v=639258735406430000",
-   "cadena": "ChangoMás",
-   "precio": 4181.4,
-   "link": "https://www.masonline.com.ar/cereal-nestle-cookie-crisp-180g/p",
-   "referencia": 6969.0,
-   "precio_2da": 7290.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 42.6,
-   "score": 1706,
-   "pr": {
-    "Vea": [
-     7290.0,
-     "https://www.vea.com.ar/cereal-cookie-crisp-180gr/p"
+     3190.0,
+     "https://www.vea.com.ar/caramelos-flynn-paff-tutti-frutti-128gr/p"
     ],
     "Jumbo": [
-     7550.0,
-     "https://www.jumbo.com.ar/cereal-cookie-crisp-180gr/p"
+     3300.0,
+     "https://www.jumbo.com.ar/caramelos-flynn-paff-tutti-frutti-128gr/p"
     ],
     "ChangoMás": [
-     4181.4,
-     "https://www.masonline.com.ar/cereal-nestle-cookie-crisp-180g/p"
+     3269.0,
+     "https://www.masonline.com.ar/caramelo-tuti-fruti-flynn-paff-128gr-2/p"
     ]
    }
   },
   {
-   "n": "Limpiador líquido aromatizante Poett frescura lavanda 4 lts.",
-   "m": "Poett",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/266387/7793253003524_01.jpg?v=638055174885100000",
+   "n": "Vino Tinto Malbec 750 Cc Ruca Malen Capitulo Uno",
+   "m": "RUCA MALEN",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/921303/Vino-Ruca-Malen-Capitulo-Uno-Malbec-750-1-1061118.jpg?v=639193559823400000",
    "cadena": "Jumbo",
-   "precio": 6075.0,
-   "link": "https://www.jumbo.com.ar/limpiador-liquido-aromatizante-poett-frescura-de-lavanda-4-lts/p",
-   "referencia": 12150.0,
-   "precio_2da": 9121.99,
-   "baja_pct": 50.0,
-   "brecha_pct": 33.4,
-   "score": 1670,
-   "pr": {
-    "Carrefour": [
-     10400.0,
-     "https://www.carrefour.com.ar/limpiador-liquido-aromatizante-poett-frescura-lavanda-4-lts-671371/p"
-    ],
-    "Jumbo": [
-     6075.0,
-     "https://www.jumbo.com.ar/limpiador-liquido-aromatizante-poett-frescura-de-lavanda-4-lts/p"
-    ],
-    "Comodín": [
-     9121.99,
-     "https://www.comodinencasa.com.ar/limpiador-desinfec-poett-lavanda-4-lt/p"
-    ],
-    "ChangoMás": [
-     11949.0,
-     "https://www.masonline.com.ar/limpiador-desinfectante-de-pisos-poett-lavanda-4-l-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Bolsa Para Horno Meditarrea X 25 Grs Maggi",
-   "m": "MAGGI",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/900610/Bolsa-Para-Horno-Meditarrea-X-25-Grs-Maggi-1-1055224.jpg?v=639080626093400000",
-   "cadena": "Jumbo",
-   "precio": 1625.0,
-   "link": "https://www.jumbo.com.ar/bolsa-para-horno-meditarrea-x-25-grs-maggi/p",
-   "referencia": 3250.0,
-   "precio_2da": 2391.75,
-   "baja_pct": 50.0,
-   "brecha_pct": 32.1,
-   "score": 1603,
+   "precio": 6300.0,
+   "link": "https://www.jumbo.com.ar/vino-ruca-malen-capitulo-uno-malbec-750-2/p",
+   "referencia": 9450.0,
+   "precio_2da": 12120.0,
+   "baja_pct": 33.3,
+   "brecha_pct": 48.0,
+   "score": 1601,
    "pr": {
     "Jumbo": [
-     1625.0,
-     "https://www.jumbo.com.ar/bolsa-para-horno-meditarrea-x-25-grs-maggi/p"
+     6300.0,
+     "https://www.jumbo.com.ar/vino-ruca-malen-capitulo-uno-malbec-750-2/p"
     ],
     "Carrefour": [
-     3100.0,
-     "https://www.carrefour.com.ar/bolsa-para-horno-maggi-mediterraneo-25-grs-777258/p"
+     12120.0,
+     "https://www.carrefour.com.ar/vino-tinto-ruca-malen-malbec-cap-1-750-cc-717706/p"
     ],
     "ChangoMás": [
-     2391.75,
-     "https://www.masonline.com.ar/bolsa-para-horno-maggi-mediterraneo-25-g/p"
+     12149.0,
+     "https://www.masonline.com.ar/vino-tinto-ruca-malen-capitulo-uno-malbec-750ml-2/p"
     ]
    }
   },
@@ -1419,37 +875,6 @@
    }
   },
   {
-   "n": "Limpiador líquido pisos Procenex flores de jardín 900 ml.",
-   "m": "Procenex",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/934935/7791130683531_01.jpg?v=639251693175170000",
-   "cadena": "Jumbo",
-   "precio": 1350.0,
-   "link": "https://www.jumbo.com.ar/limpiador-de-pisos-liquido-procenex-flores-de-jardin-900-ml/p",
-   "referencia": 2700.0,
-   "precio_2da": 1959.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 31.1,
-   "score": 1554,
-   "pr": {
-    "Carrefour": [
-     1959.0,
-     "https://www.carrefour.com.ar/limpiador-liquido-pisos-procenex-flores-de-jardin-900-ml-584257/p"
-    ],
-    "Vea": [
-     2690.0,
-     "https://www.vea.com.ar/limpiador-de-pisos-liquido-procenex-flores-de-jardin-900-ml/p"
-    ],
-    "Jumbo": [
-     1350.0,
-     "https://www.jumbo.com.ar/limpiador-de-pisos-liquido-procenex-flores-de-jardin-900-ml/p"
-    ],
-    "Comodín": [
-     2649.99,
-     "https://www.comodinencasa.com.ar/limpiador-procenex-flores-de-jardin-900/p"
-    ]
-   }
-  },
-  {
    "n": "Limpiador líquido Procenex pisos lavanda 900 ml.",
    "m": "Procenex",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/934933/7791130683524_01.jpg?v=639251692896830000",
@@ -1477,6 +902,37 @@
     "Comodín": [
      2649.99,
      "https://www.comodinencasa.com.ar/limpiador-procenex-lavanda-900ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Limpiador líquido pisos Procenex flores de jardín 900 ml.",
+   "m": "Procenex",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/934935/7791130683531_01.jpg?v=639251693175170000",
+   "cadena": "Jumbo",
+   "precio": 1350.0,
+   "link": "https://www.jumbo.com.ar/limpiador-de-pisos-liquido-procenex-flores-de-jardin-900-ml/p",
+   "referencia": 2700.0,
+   "precio_2da": 1959.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 31.1,
+   "score": 1554,
+   "pr": {
+    "Carrefour": [
+     1959.0,
+     "https://www.carrefour.com.ar/limpiador-liquido-pisos-procenex-flores-de-jardin-900-ml-584257/p"
+    ],
+    "Vea": [
+     2690.0,
+     "https://www.vea.com.ar/limpiador-de-pisos-liquido-procenex-flores-de-jardin-900-ml/p"
+    ],
+    "Jumbo": [
+     1350.0,
+     "https://www.jumbo.com.ar/limpiador-de-pisos-liquido-procenex-flores-de-jardin-900-ml/p"
+    ],
+    "Comodín": [
+     2649.99,
+     "https://www.comodinencasa.com.ar/limpiador-procenex-flores-de-jardin-900/p"
     ]
    }
   }
