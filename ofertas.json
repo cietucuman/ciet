@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-25",
- "actualizado": "2026-12-25 15:27",
+ "actualizado": "2026-12-25 19:29",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -449,6 +449,33 @@
    }
   },
   {
+   "n": "Pañales Pampers Premium Care Peq 36u",
+   "m": "PAMPERS",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/808451/Pa-ales-Pampers-Deluxe-Prot-Peq-36u-1-1006938.jpg?v=638422478341330000",
+   "cadena": "Jumbo",
+   "precio": 13197.0,
+   "link": "https://www.jumbo.com.ar/panales-pampers-premium-care-peq-36u/p",
+   "referencia": 19795.5,
+   "precio_2da": 27215.0,
+   "baja_pct": 33.3,
+   "brecha_pct": 51.5,
+   "score": 1717,
+   "pr": {
+    "Vea": [
+     27890.0,
+     "https://www.vea.com.ar/panales-pampers-premium-care-peq-36u/p"
+    ],
+    "Jumbo": [
+     13197.0,
+     "https://www.jumbo.com.ar/panales-pampers-premium-care-peq-36u/p"
+    ],
+    "Carrefour": [
+     27215.0,
+     "https://www.carrefour.com.ar/panales-pampers-talle-p-deluxe-36-uni-732876/p"
+    ]
+   }
+  },
+  {
    "n": "Limpiador De Pisos Duft Limon 900ml",
    "m": "DUFT",
    "i": "https://veaargentina.vtexassets.com/arquivos/ids/921925/14410325006.jpg?v=639197176669770000",
@@ -499,33 +526,6 @@
     "ChangoMás": [
      90749.25,
      "https://www.masonline.com.ar/vino-tinto-nicolas-catena-zapata-blend-750-ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino Chardonnay 0% Alcohol 750 Ml Nieto Senetiner",
-   "m": "NIETO & SENETINER",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/924246/Vino-Senetiner-0chardonnay-750ml-Nieto-2-1062030.jpg?v=639286447590400000",
-   "cadena": "Jumbo",
-   "precio": 7650.0,
-   "link": "https://www.jumbo.com.ar/vino-chardonnay-0-alcohol-750-ml-nieto-senetiner/p",
-   "referencia": 15300.0,
-   "precio_2da": 11474.25,
-   "baja_pct": 50.0,
-   "brecha_pct": 33.3,
-   "score": 1666,
-   "pr": {
-    "Jumbo": [
-     7650.0,
-     "https://www.jumbo.com.ar/vino-chardonnay-0-alcohol-750-ml-nieto-senetiner/p"
-    ],
-    "Carrefour": [
-     15299.0,
-     "https://www.carrefour.com.ar/vino-blanco-sin-alcohol-nieto-senetiner-chardonnay-750-ml-779219/p"
-    ],
-    "ChangoMás": [
-     11474.25,
-     "https://www.masonline.com.ar/vino-blanco-nieto-senetiner-0-chardonnay-750ml/p"
     ]
    }
   },
