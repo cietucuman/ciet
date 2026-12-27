@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-26",
- "actualizado": "2026-12-26 19:50",
+ "fecha": "2026-12-27",
+ "actualizado": "2026-12-27 15:32",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -9,7 +9,6 @@
   "ventana_dias": 7
  },
  "dias_historia": [
-  "2026-12-16",
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
@@ -19,617 +18,97 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
- "total": 22,
+ "total": 3,
  "ofertas": [
   {
-   "n": "Medallón de carne Chacra nuestra estuche 4 uni",
-   "m": "Unión Ganadera",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/845069/7793281493700_E02.jpg?v=639110992276500000",
-   "cadena": "Vea",
-   "precio": 2295.0,
-   "link": "https://www.vea.com.ar/medallones-de-carne-finitas-chacra-nuestra-4x5/p",
-   "referencia": 4590.0,
-   "precio_2da": 4800.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 52.2,
-   "score": 2609,
+   "n": "Lentejas secas remojadas Doña Pupa tetra 340 g.",
+   "m": "Doña Pupa",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/895362/7798096031086_02.jpg?v=639180737474970000",
+   "cadena": "Carrefour",
+   "precio": 749.0,
+   "link": "https://www.carrefour.com.ar/lentejas-secas-remojadas-dona-pupa-tetra-340-g/p",
+   "referencia": 1800.0,
+   "precio_2da": 1308.39,
+   "baja_pct": 58.4,
+   "brecha_pct": 42.8,
+   "score": 2496,
    "pr": {
     "Carrefour": [
-     4800.0,
-     "https://www.carrefour.com.ar/medallon-de-carne-chacra-nuestra-estuche-4-uni-726562/p"
-    ],
-    "Vea": [
-     2295.0,
-     "https://www.vea.com.ar/medallones-de-carne-finitas-chacra-nuestra-4x5/p"
-    ],
-    "ChangoMás": [
-     5179.0,
-     "https://www.masonline.com.ar/medallones-chacra-nuestra-finitas-220-g-4u-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino Chardonnay 0% Alcohol 750 Ml Nieto Senetiner",
-   "m": "NIETO & SENETINER",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/924246/Vino-Senetiner-0chardonnay-750ml-Nieto-2-1062030.jpg?v=639286447590400000",
-   "cadena": "Jumbo",
-   "precio": 7650.0,
-   "link": "https://www.jumbo.com.ar/vino-chardonnay-0-alcohol-750-ml-nieto-senetiner/p",
-   "referencia": 15300.0,
-   "precio_2da": 15299.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 50.0,
-   "score": 2500,
-   "pr": {
-    "Jumbo": [
-     7650.0,
-     "https://www.jumbo.com.ar/vino-chardonnay-0-alcohol-750-ml-nieto-senetiner/p"
-    ],
-    "Carrefour": [
-     15299.0,
-     "https://www.carrefour.com.ar/vino-blanco-sin-alcohol-nieto-senetiner-chardonnay-750-ml-779219/p"
-    ],
-    "ChangoMás": [
-     15299.0,
-     "https://www.masonline.com.ar/vino-blanco-nieto-senetiner-0-chardonnay-750ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Vino blanco dulce naranja Colón Select botella 750 ml",
-   "m": "Colón",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/1009627/7790168904687_02.jpg?v=639322596650530000",
-   "cadena": "Jumbo",
-   "precio": 4500.0,
-   "link": "https://www.jumbo.com.ar/vino-colon-selecto-dulce-fresco-naranja-750ml/p",
-   "referencia": 9000.0,
-   "precio_2da": 8990.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 49.9,
-   "score": 2497,
-   "pr": {
-    "Carrefour": [
-     8990.0,
-     "https://www.carrefour.com.ar/vino-blanco-dulce-naranja-colon-select-botella-750-ml-789781/p"
-    ],
-    "Vea": [
-     8990.0,
-     "https://www.vea.com.ar/vino-colon-selecto-dulce-fresco-naranja-750ml/p"
-    ],
-    "Jumbo": [
-     4500.0,
-     "https://www.jumbo.com.ar/vino-colon-selecto-dulce-fresco-naranja-750ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador Líquido Citronella 900 Cc Jardin",
-   "m": "JARDIN",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/700631/Limpiador-L-quido-Jard-n-Con-Citronela-900-Cc-1-40675.jpg?v=637880637746500000",
-   "cadena": "Jumbo",
-   "precio": 975.0,
-   "link": "https://www.jumbo.com.ar/limpiador-liquido-jardin-con-citronela-900-cc/p",
-   "referencia": 1950.0,
-   "precio_2da": 1906.39,
-   "baja_pct": 50.0,
-   "brecha_pct": 48.9,
-   "score": 2443,
-   "pr": {
-    "Jumbo": [
-     975.0,
-     "https://www.jumbo.com.ar/limpiador-liquido-jardin-con-citronela-900-cc/p"
-    ],
-    "Carrefour": [
-     2070.0,
-     "https://www.carrefour.com.ar/limpiador-liquido-jardin-citronella-900-cc/p"
+     749.0,
+     "https://www.carrefour.com.ar/lentejas-secas-remojadas-dona-pupa-tetra-340-g/p"
     ],
     "Comodín": [
-     1906.39,
-     "https://www.comodinencasa.com.ar/desod-jardin-antibact-citronella-900cc/p"
-    ]
-   }
-  },
-  {
-   "n": "Desinfectante concentrado Lysoform lavanda limpieza diaria y desinfección del hogar 420 ml",
-   "m": "Lysoform",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/946225/7790520024954_0.jpg?v=639271668063770000",
-   "cadena": "Jumbo",
-   "precio": 1550.0,
-   "link": "https://www.jumbo.com.ar/desinfectante-concentrado-lavanda-420-ml-lysoform/p",
-   "referencia": 3100.0,
-   "precio_2da": 3000.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 48.3,
-   "score": 2417,
-   "pr": {
-    "Carrefour": [
-     3000.0,
-     "https://www.carrefour.com.ar/desinfectante-concentrado-lysoform-lavanda-limpieza-diaria-y-desinfeccion-de-hogar-420-ml-656142/p"
-    ],
-    "Jumbo": [
-     1550.0,
-     "https://www.jumbo.com.ar/desinfectante-concentrado-lavanda-420-ml-lysoform/p"
-    ],
-    "Comodín": [
-     3010.79,
-     "https://www.comodinencasa.com.ar/limpiador-lysoform-lavanda-dp-420ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador Liquido Original Doy 420 Ml Lysoform",
-   "m": "LYSOFORM",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/933340/7790520024930_0.jpg?v=639270716466230000",
-   "cadena": "Jumbo",
-   "precio": 1550.0,
-   "link": "https://www.jumbo.com.ar/limpiador-liquido-original-doy-420-ml-lysoform/p",
-   "referencia": 3100.0,
-   "precio_2da": 3000.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 48.3,
-   "score": 2417,
-   "pr": {
-    "Jumbo": [
-     1550.0,
-     "https://www.jumbo.com.ar/limpiador-liquido-original-doy-420-ml-lysoform/p"
-    ],
-    "Comodín": [
-     3010.79,
-     "https://www.comodinencasa.com.ar/limpiador-lysoform-original-dp-420ml/p"
-    ],
-    "Carrefour": [
-     3000.0,
-     "https://www.carrefour.com.ar/desinfectante-concentrado-lysoform-original-limpieza-diaria-y-desinfeccion-del-hogar-420-ml-656140/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador líquido desinfectante Procenex pisos original 1.8 l.",
-   "m": "Procenex",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/934959/7791130683845_01.jpg?v=639251695812330000",
-   "cadena": "Jumbo",
-   "precio": 3575.0,
-   "link": "https://www.jumbo.com.ar/procenex-limpiador-desinfectante-original-1-8l/p",
-   "referencia": 7150.0,
-   "precio_2da": 6900.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 48.2,
-   "score": 2409,
-   "pr": {
-    "Carrefour": [
-     6900.0,
-     "https://www.carrefour.com.ar/limpiador-liquido-desinfectante-procenex-pisos-original-18-l-584283/p"
-    ],
-    "Jumbo": [
-     3575.0,
-     "https://www.jumbo.com.ar/procenex-limpiador-desinfectante-original-1-8l/p"
+     1308.39,
+     "https://www.comodinencasa.com.ar/lentejas-dona-pupa-tetra-340gr/p"
     ],
     "ChangoMás": [
-     7369.0,
-     "https://www.masonline.com.ar/limpiador-liquido-pisos-procenex-desinfectante-original-1-8-lts-2/p"
+     1371.75,
+     "https://www.masonline.com.ar/lentejas-secas-remojadas-tetra-recart/p"
     ]
    }
   },
   {
-   "n": "Limpia pisos Blem plastificados y flotantes botella almendra madera 800 ml",
-   "m": "Blem",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/950708/7790520993045_0.jpg?v=639277708359700000",
-   "cadena": "Jumbo",
-   "precio": 4025.0,
-   "link": "https://www.jumbo.com.ar/limpia-pisos-plastificados-almendra-botella-800-ml-blem/p",
-   "referencia": 8050.0,
-   "precio_2da": 7600.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 47.0,
-   "score": 2352,
-   "pr": {
-    "Carrefour": [
-     7600.0,
-     "https://www.carrefour.com.ar/limpia-piso-blem-pastificados-y-flotantes-botella-almendra-madera-800-ml-674524/p"
-    ],
-    "Jumbo": [
-     4025.0,
-     "https://www.jumbo.com.ar/limpia-pisos-plastificados-almendra-botella-800-ml-blem/p"
-    ],
-    "ChangoMás": [
-     7629.0,
-     "https://www.masonline.com.ar/limpiador-de-pisos-blem-multiples-pisos-800ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador desinfectante Ayudín floral 900 ml.",
-   "m": "Ayudín",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/226669/7793253004743_01.jpg?v=638980570617630000",
-   "cadena": "Jumbo",
-   "precio": 1800.0,
-   "link": "https://www.jumbo.com.ar/limpiador-desinfectante-ayudin-floral-botella-900-ml/p",
-   "referencia": 3600.0,
-   "precio_2da": 3389.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 46.9,
-   "score": 2344,
-   "pr": {
-    "Carrefour": [
-     3450.0,
-     "https://www.carrefour.com.ar/limpiador-desinfectante-ayudin-floral-900-ml/p"
-    ],
-    "Jumbo": [
-     1800.0,
-     "https://www.jumbo.com.ar/limpiador-desinfectante-ayudin-floral-botella-900-ml/p"
-    ],
-    "ChangoMás": [
-     3389.0,
-     "https://www.masonline.com.ar/limpiador-desinfectante-ayudin-floral-900-ml-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador desinfectante Ayudín lavanda 1.8 l.",
-   "m": "Ayudín",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/795410/7793253004705_01.jpg?v=639050316332930000",
-   "cadena": "Jumbo",
-   "precio": 3200.0,
-   "link": "https://www.jumbo.com.ar/limpiador-desinfectante-ayudin-lavanda-botella-1-8-l/p",
-   "referencia": 6400.0,
-   "precio_2da": 5969.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 46.4,
-   "score": 2319,
-   "pr": {
-    "Carrefour": [
-     6000.0,
-     "https://www.carrefour.com.ar/limpiador-desinfectante-ayudin-lavanda-18-l/p"
-    ],
-    "Jumbo": [
-     3200.0,
-     "https://www.jumbo.com.ar/limpiador-desinfectante-ayudin-lavanda-botella-1-8-l/p"
-    ],
-    "ChangoMás": [
-     5969.0,
-     "https://www.masonline.com.ar/limpiador-desinfectante-ayudin-lavanda-1-8-l-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador de Pisos Plastificados y Flotantes Blem Original Repuesto Económico 400 ml",
-   "m": "Blem",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/800898/7790520028648_01.jpg?v=639070368557630000",
-   "cadena": "Jumbo",
-   "precio": 2575.0,
-   "link": "https://www.jumbo.com.ar/limpiador-de-pisos-plastificados-y-flotantes-original-400-ml-blem/p",
-   "referencia": 5150.0,
-   "precio_2da": 4799.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 46.3,
-   "score": 2317,
-   "pr": {
-    "Carrefour": [
-     5000.0,
-     "https://www.carrefour.com.ar/limpiador-de-pisos-plastificados-y-flotantes-blem-original-repuesto-economico-400-ml-762346/p"
-    ],
-    "Jumbo": [
-     2575.0,
-     "https://www.jumbo.com.ar/limpiador-de-pisos-plastificados-y-flotantes-original-400-ml-blem/p"
-    ],
-    "Comodín": [
-     5093.99,
-     "https://www.comodinencasa.com.ar/limpiador-blem-p-plast-flo-alm-dp-400ml/p"
-    ],
-    "ChangoMás": [
-     4799.0,
-     "https://www.masonline.com.ar/limpiador-de-pisos-plastificados-y-flotantes-blem-original-repuesto-economico-400ml-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador Desinfectante Lavanda 900 Ml Lysoform",
-   "m": "LYSOFORM",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/886572/Limpiador-Desinfectante-Lavanda-L-quido-900-Ml-Lysoform-1-1042651.jpg?v=638960638303030000",
-   "cadena": "Jumbo",
-   "precio": 2175.0,
-   "link": "https://www.jumbo.com.ar/limpiador-desinfectante-lavanda-900-ml-lysoform/p",
-   "referencia": 4350.0,
-   "precio_2da": 4000.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 45.6,
-   "score": 2281,
-   "pr": {
-    "Jumbo": [
-     2175.0,
-     "https://www.jumbo.com.ar/limpiador-desinfectante-lavanda-900-ml-lysoform/p"
-    ],
-    "ChangoMás": [
-     4119.0,
-     "https://www.masonline.com.ar/limpiador-liquido-desinfectante-de-superficies-lysoform-lavanda-botella-900ml-2/p"
-    ],
-    "Carrefour": [
-     4000.0,
-     "https://www.carrefour.com.ar/limpiador-desinfectante-lysoform-solucion-total-lavanda-900-ml-766329/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador Desinfectante Pino 900 Ml Lysoform",
-   "m": "LYSOFORM",
-   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/900288/Limpiador-Desinfectante-Bosque-De-Pinos-900ml-Lysoform-1-1042652.jpg?v=639173880151500000",
-   "cadena": "Jumbo",
-   "precio": 2175.0,
-   "link": "https://www.jumbo.com.ar/limpiador-desinfectante-pino-900-ml-lysoform/p",
-   "referencia": 4350.0,
-   "precio_2da": 4000.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 45.6,
-   "score": 2281,
-   "pr": {
-    "Jumbo": [
-     2175.0,
-     "https://www.jumbo.com.ar/limpiador-desinfectante-pino-900-ml-lysoform/p"
-    ],
-    "ChangoMás": [
-     4119.0,
-     "https://www.masonline.com.ar/limpiador-liquido-desinfectante-de-superficies-lysoform-bosque-de-pinos-botella-900ml-2/p"
-    ],
-    "Carrefour": [
-     4000.0,
-     "https://www.carrefour.com.ar/limpiador-desinfectante-lysoform-solucion-total-bosque-de-pinos-900-ml-766328/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador de pisos Pino Luz aroma pino (botella) 1800 ml.",
-   "m": "Pinoluz",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/970337/7793253000912_02.jpg?v=639282778920830000",
-   "cadena": "Jumbo",
-   "precio": 2475.0,
-   "link": "https://www.jumbo.com.ar/limpiador-liquido-pinoluz-aceite-de-pino-1-8-l/p",
-   "referencia": 4950.0,
-   "precio_2da": 4362.39,
-   "baja_pct": 50.0,
-   "brecha_pct": 43.3,
-   "score": 2163,
-   "pr": {
-    "Carrefour": [
-     4700.0,
-     "https://www.carrefour.com.ar/limpiador-de-pisos-pino-luz-aroma-pino-botella-1800-ml-572709/p"
-    ],
-    "Jumbo": [
-     2475.0,
-     "https://www.jumbo.com.ar/limpiador-liquido-pinoluz-aceite-de-pino-1-8-l/p"
-    ],
-    "Comodín": [
-     4362.39,
-     "https://www.comodinencasa.com.ar/limpiador-pinoluz-aceite-de-pino-1800ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Pañales talle G Duffy hiperpack 32 uni",
-   "m": "Duffy",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/862627/7798350082328_02.jpg?v=639130913390030000",
-   "cadena": "Jumbo",
-   "precio": 7975.0,
-   "link": "https://www.jumbo.com.ar/panales-duffy-cotton-hiperpack-g-32-u/p",
-   "referencia": 15950.0,
-   "precio_2da": 13700.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 41.8,
-   "score": 2089,
-   "pr": {
-    "Carrefour": [
-     13700.0,
-     "https://www.carrefour.com.ar/panales-talle-g-duffy-hiperpack-32-uni-716068/p"
-    ],
-    "Vea": [
-     13990,
-     "https://www.vea.com.ar/panales-duffy-cotton-hiperpack-g-32-u/p"
-    ],
-    "Jumbo": [
-     7975.0,
-     "https://www.jumbo.com.ar/panales-duffy-cotton-hiperpack-g-32-u/p"
-    ]
-   }
-  },
-  {
-   "n": "Papas Lays Rusticas Limon Y Hierbas 77gr",
-   "m": "LAY´S",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/925329/Papas-Lays-Rusticas-Limon-Y-Hierbas-77gr-1-1062526.jpg?v=639250788328470000",
-   "cadena": "ChangoMás",
-   "precio": 2729.0,
-   "link": "https://www.masonline.com.ar/papas-fritas-lays-rusticas-limon-y-hierbas-77g/p",
-   "referencia": 4989.0,
-   "precio_2da": 4800.0,
-   "baja_pct": 45.3,
-   "brecha_pct": 43.1,
-   "score": 1954,
+   "n": "Agua Saborizada Levite Manzana Cero 1,5Lt",
+   "m": "Levite",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/620340/Agua-Saborizada-Villa-Del-Sur-Levite-Manzana-Cero-Sin-Gas-1-5-L-1-469058.jpg?v=637466226663330000",
+   "cadena": "Carrefour",
+   "precio": 1329.25,
+   "link": "https://www.carrefour.com.ar/agua-saborizada-de-manzana-levite-cero-sin-gas-15-lts-704719/p",
+   "referencia": 3190.0,
+   "precio_2da": 2203.5,
+   "baja_pct": 58.3,
+   "brecha_pct": 39.7,
+   "score": 2314,
    "pr": {
     "Vea": [
-     5190.0,
-     "https://www.vea.com.ar/papas-lays-rusticas-limon-y-hierbas-77gr/p"
-    ],
-    "Jumbo": [
-     5150.0,
-     "https://www.jumbo.com.ar/papas-lays-rusticas-limon-y-hierbas-77gr/p"
-    ],
-    "Carrefour": [
-     4800.0,
-     "https://www.carrefour.com.ar/papas-fritas-rusticanas-lays-sabor-limon-y-hierbas-77-grs-785166/p"
-    ],
-    "ChangoMás": [
-     2729.0,
-     "https://www.masonline.com.ar/papas-fritas-lays-rusticas-limon-y-hierbas-77g/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador de piso Pinoluz limón 900 ml",
-   "m": "Pinoluz",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/863964/7793253007324_02.jpg?v=639135132211800000",
-   "cadena": "Jumbo",
-   "precio": 1400.0,
-   "link": "https://www.jumbo.com.ar/limpiador-liquido-limon-x-900-ml-pinoluz/p",
-   "referencia": 2800.0,
-   "precio_2da": 2273.29,
-   "baja_pct": 50.0,
-   "brecha_pct": 38.4,
-   "score": 1921,
-   "pr": {
-    "Carrefour": [
-     2600.0,
-     "https://www.carrefour.com.ar/limpiador-de-piso-pinoluz-limon-900-ml-778480/p"
-    ],
-    "Jumbo": [
-     1400.0,
-     "https://www.jumbo.com.ar/limpiador-liquido-limon-x-900-ml-pinoluz/p"
+     2203.5,
+     "https://www.vea.com.ar/saborizada-levite-cero-manzana-1-5lt/p"
     ],
     "Comodín": [
-     2273.29,
-     "https://www.comodinencasa.com.ar/limpiador-pinoluz-limon-900ml/p"
+     2240.28,
+     "https://www.comodinencasa.com.ar/alimento-liq-levite-manzana-cero-1-5lt/p"
     ],
     "ChangoMás": [
-     2479.0,
-     "https://www.masonline.com.ar/limpiador-liquido-para-pisos-pinoluz-limon-900-ml/p"
+     3199.0,
+     "https://www.masonline.com.ar/agua-saborizada-manzana-levite-cero-1-5-lt-2/p"
+    ],
+    "Carrefour": [
+     1329.25,
+     "https://www.carrefour.com.ar/agua-saborizada-de-manzana-levite-cero-sin-gas-15-lts-704719/p"
     ]
    }
   },
   {
-   "n": "Pan integral Bimbo en bolsa 620 grs",
-   "m": "Bimbo",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/913182/7793890262124_01.jpg?v=639221388830430000",
-   "cadena": "ChangoMás",
-   "precio": 5790.85,
-   "link": "https://www.masonline.com.ar/pan-bimbo-integral-620-g/p",
-   "referencia": 9620.0,
-   "precio_2da": 9620.0,
-   "baja_pct": 39.8,
-   "brecha_pct": 39.8,
-   "score": 1584,
+   "n": "Caramelos masticables Flynn Paff tutti frutti 128 g.",
+   "m": "Flynn Paff",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/915759/7790380015949_02.jpg?v=639227460473800000",
+   "cadena": "Carrefour",
+   "precio": 1860.0,
+   "link": "https://www.carrefour.com.ar/caramelos-masticables-flynn-paff-tutti-frutti-128-g-482773/p",
+   "referencia": 2950.0,
+   "precio_2da": 3190.0,
+   "baja_pct": 36.9,
+   "brecha_pct": 41.7,
+   "score": 1541,
    "pr": {
     "Carrefour": [
-     9620.0,
-     "https://www.carrefour.com.ar/pan-integral-bimbo-en-bolsa-620-grs-768244/p"
+     1860.0,
+     "https://www.carrefour.com.ar/caramelos-masticables-flynn-paff-tutti-frutti-128-g-482773/p"
     ],
     "Vea": [
-     9790.0,
-     "https://www.vea.com.ar/pan-integral-x-620-grs-bimbo/p"
+     3190.0,
+     "https://www.vea.com.ar/caramelos-flynn-paff-tutti-frutti-128gr/p"
     ],
     "Jumbo": [
-     10050.0,
-     "https://www.jumbo.com.ar/pan-integral-x-620-grs-bimbo/p"
+     3300.0,
+     "https://www.jumbo.com.ar/caramelos-flynn-paff-tutti-frutti-128gr/p"
     ],
     "ChangoMás": [
-     5790.85,
-     "https://www.masonline.com.ar/pan-bimbo-integral-620-g/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador líquido Procenex pisos lavanda 900 ml.",
-   "m": "Procenex",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/934933/7791130683524_01.jpg?v=639251692896830000",
-   "cadena": "Jumbo",
-   "precio": 1350.0,
-   "link": "https://www.jumbo.com.ar/limpiador-liquido-procenex-pisos-lavanda-900ml/p",
-   "referencia": 2700.0,
-   "precio_2da": 1959.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 31.1,
-   "score": 1554,
-   "pr": {
-    "Carrefour": [
-     1959.0,
-     "https://www.carrefour.com.ar/limpiador-liquido-procenex-pisos-lavanda-900-ml-584252/p"
-    ],
-    "Jumbo": [
-     1350.0,
-     "https://www.jumbo.com.ar/limpiador-liquido-procenex-pisos-lavanda-900ml/p"
-    ],
-    "Comodín": [
-     2649.99,
-     "https://www.comodinencasa.com.ar/limpiador-procenex-lavanda-900ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador líquido Procenex pisos jazmín 900 ml.",
-   "m": "Procenex",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/934943/7791130683722_01.jpg?v=639251693978030000",
-   "cadena": "Jumbo",
-   "precio": 1350.0,
-   "link": "https://www.jumbo.com.ar/limpiador-liquido-procenex-extra-fragancia-jazmin-900-ml/p",
-   "referencia": 2700.0,
-   "precio_2da": 1959.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 31.1,
-   "score": 1554,
-   "pr": {
-    "Carrefour": [
-     1959.0,
-     "https://www.carrefour.com.ar/limpiador-liquido-procenex-pisos-jazmin-900-ml-584265/p"
-    ],
-    "Jumbo": [
-     1350.0,
-     "https://www.jumbo.com.ar/limpiador-liquido-procenex-extra-fragancia-jazmin-900-ml/p"
-    ],
-    "Comodín": [
-     2649.99,
-     "https://www.comodinencasa.com.ar/limpiador-procenex-jazmin-900ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Limpiador líquido Procenex pisos pino 900 ml.",
-   "m": "Procenex",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/934941/7791130683685_01.jpg?v=639251693795670000",
-   "cadena": "Jumbo",
-   "precio": 1350.0,
-   "link": "https://www.jumbo.com.ar/limpiador-liquido-procenex-pisos-pino-900ml/p",
-   "referencia": 2700.0,
-   "precio_2da": 1959.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 31.1,
-   "score": 1554,
-   "pr": {
-    "Carrefour": [
-     1959.0,
-     "https://www.carrefour.com.ar/limpiador-liquido-procenex-pisos-pino-900-ml-584250/p"
-    ],
-    "Jumbo": [
-     1350.0,
-     "https://www.jumbo.com.ar/limpiador-liquido-procenex-pisos-pino-900ml/p"
-    ],
-    "Comodín": [
-     2649.99,
-     "https://www.comodinencasa.com.ar/limpiador-procenex-pino-900ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Pañales Descartables Ultrasoft Xxxg X 28 Un Babysec",
-   "m": "BABYSEC",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/911825/Pa-ales-Descartables-Babysec-Ultrasoft-Xxxg-28-1-1057521.jpg?v=639336364040270000",
-   "cadena": "Jumbo",
-   "precio": 8700.0,
-   "link": "https://www.jumbo.com.ar/panales-descartables-ultrasoft-xxxg-x-28-un-babysec/p",
-   "referencia": 13050.0,
-   "precio_2da": 16112.79,
-   "baja_pct": 33.3,
-   "brecha_pct": 46.0,
-   "score": 1534,
-   "pr": {
-    "Vea": [
-     20590,
-     "https://www.vea.com.ar/panales-descartables-ultrasoft-xxxg-x-28-un-babysec/p"
-    ],
-    "Jumbo": [
-     8700.0,
-     "https://www.jumbo.com.ar/panales-descartables-ultrasoft-xxxg-x-28-un-babysec/p"
-    ],
-    "Comodín": [
-     16112.79,
-     "https://www.comodinencasa.com.ar/panal-babysec-premium-hp-xxxg-28un/p"
+     3269.0,
+     "https://www.masonline.com.ar/caramelo-tuti-fruti-flynn-paff-128gr-2/p"
     ]
    }
   }
