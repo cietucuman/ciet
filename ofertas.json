@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-28",
- "actualizado": "2026-12-28 22:31",
+ "fecha": "2026-12-29",
+ "actualizado": "2026-12-29 13:59",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -9,7 +9,6 @@
   "ventana_dias": 7
  },
  "dias_historia": [
-  "2026-12-18",
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
@@ -19,162 +18,186 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
- "total": 16,
+ "total": 17,
  "ofertas": [
   {
-   "n": "Queso blanco Casancrem light sin sal agregada 290 grs",
-   "m": "Casancrem",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849291/7791337060944_01.jpg?v=639119579322970000",
-   "cadena": "Comodín",
-   "precio": 2659.3,
-   "link": "https://www.comodinencasa.com.ar/queso-casancrem-flagshin-x-290-gr/p",
-   "referencia": 5213.24,
-   "precio_2da": 6239.0,
-   "baja_pct": 49.0,
-   "brecha_pct": 57.4,
-   "score": 2811,
+   "n": "Mani C/Chocolate Arcor 80 Gr",
+   "m": "Arcor",
+   "i": "https://masonlineprod.vteximg.com.br/arquivos/ids/178233/Mani-C-Chocolate-Arcor-80-Gr-1-63820.jpg?v=637835156022070000",
+   "cadena": "Carrefour",
+   "precio": 2149.5,
+   "link": "https://www.carrefour.com.ar/mani-arcor-con-chocolate-caja-80-g/p",
+   "referencia": 4299.0,
+   "precio_2da": 3852.99,
+   "baja_pct": 50.0,
+   "brecha_pct": 44.2,
+   "score": 2211,
+   "pr": {
+    "ChangoMás": [
+     4719.0,
+     "https://www.masonline.com.ar/mani-c-chocolate-arcor-80-gr-2/p"
+    ],
+    "Carrefour": [
+     2149.5,
+     "https://www.carrefour.com.ar/mani-arcor-con-chocolate-caja-80-g/p"
+    ],
+    "Comodín": [
+     3852.99,
+     "https://www.comodinencasa.com.ar/mani-c-chocolate-arcor-80gr/p"
+    ]
+   }
+  },
+  {
+   "n": "Nescafé Dolca Suave 50 grs",
+   "m": "Dolca",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849669/8445291081895_01.jpg?v=639119697022200000",
+   "cadena": "Carrefour",
+   "precio": 3685.0,
+   "link": "https://www.carrefour.com.ar/nescafe-dolca-suave-50-grs-729424/p",
+   "referencia": 6700.0,
+   "precio_2da": 6829.0,
+   "baja_pct": 45.0,
+   "brecha_pct": 46.0,
+   "score": 2072,
    "pr": {
     "Carrefour": [
-     6400.0,
-     "https://www.carrefour.com.ar/queso-blanco-casancrem-light-sin-sal-agregada-290-grs-738732/p"
+     3685.0,
+     "https://www.carrefour.com.ar/nescafe-dolca-suave-50-grs-729424/p"
     ],
     "Jumbo": [
-     6520.0,
-     "https://www.jumbo.com.ar/queso-light-sin-sal-agregada-290-gr-casancrem-2/p"
-    ],
-    "Comodín": [
-     2659.3,
-     "https://www.comodinencasa.com.ar/queso-casancrem-flagshin-x-290-gr/p"
+     6900.0,
+     "https://www.jumbo.com.ar/cafe-suave-50-grs-nescafe-dolca/p"
     ],
     "ChangoMás": [
-     6239.0,
-     "https://www.masonline.com.ar/queso-blanco-casancrem-light-290-g-2/p"
+     6829.0,
+     "https://www.masonline.com.ar/cafe-instantaneo-dolca-suave-origenes-50gr-2/p"
     ]
    }
   },
   {
-   "n": "Queso crema Casancrem clásico 290 grs",
-   "m": "Casancrem",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/844649/7791337061361_E01.jpg?v=639110766816770000",
-   "cadena": "Comodín",
-   "precio": 2659.3,
-   "link": "https://www.comodinencasa.com.ar/queso-casancrem-clasico-x-290-gr/p",
-   "referencia": 5213.24,
-   "precio_2da": 6239.0,
-   "baja_pct": 49.0,
-   "brecha_pct": 57.4,
-   "score": 2811,
-   "pr": {
-    "Carrefour": [
-     6400.0,
-     "https://www.carrefour.com.ar/queso-crema-casancrem-clasico-290-grs-726373/p"
-    ],
-    "ChangoMás": [
-     6239.0,
-     "https://www.masonline.com.ar/queso-crema-casancrem-clasico-290-g-2/p"
-    ],
-    "Comodín": [
-     2659.3,
-     "https://www.comodinencasa.com.ar/queso-casancrem-clasico-x-290-gr/p"
-    ]
-   }
-  },
-  {
-   "n": "Queso blanco Casancrem Balance 290 grs",
-   "m": "Casancrem",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849290/7791337061385_01.jpg?v=639119578286900000",
-   "cadena": "Comodín",
-   "precio": 2659.3,
-   "link": "https://www.comodinencasa.com.ar/queso-casancrem-light-x-290-gr/p",
-   "referencia": 5213.24,
-   "precio_2da": 6239.0,
-   "baja_pct": 49.0,
-   "brecha_pct": 57.4,
-   "score": 2811,
-   "pr": {
-    "Carrefour": [
-     6400.0,
-     "https://www.carrefour.com.ar/queso-blanco-casancrem-balance-290-grs-726374/p"
-    ],
-    "Comodín": [
-     2659.3,
-     "https://www.comodinencasa.com.ar/queso-casancrem-light-x-290-gr/p"
-    ],
-    "ChangoMás": [
-     6239.0,
-     "https://www.masonline.com.ar/queso-blanco-casancrem-290-g-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Repuesto para Máquina de Afeitar Gillette Mach3 Carbono con 3 Hojas, 2 Uds",
-   "m": "Gillette",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/991900/7500435225366_1.jpg?v=639307161226970000",
+   "n": "Espumante Navarro Correas Extra Brut 355 Cc",
+   "m": "NAVARRO CORREAS",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/894723/Espumante-Spark-Extra-Brut-X-355-Cc-Navarro-Correas-1-1053136.jpg?v=639027058671900000",
    "cadena": "Carrefour",
-   "precio": 7667.4,
-   "link": "https://www.carrefour.com.ar/repuesto-para-maquina-de-afeitar-gillette-march3-carbono-con-3-hojas-2-uds-720046/p",
-   "referencia": 12779.0,
-   "precio_2da": 14234.49,
-   "baja_pct": 40.0,
-   "brecha_pct": 46.1,
-   "score": 1845,
+   "precio": 2000.1,
+   "link": "https://www.carrefour.com.ar/espumante-extra-brut-navarro-correas-en-lata-355-ml-767603/p",
+   "referencia": 3736.86,
+   "precio_2da": 3550.0,
+   "baja_pct": 46.5,
+   "brecha_pct": 43.7,
+   "score": 2029,
+   "pr": {
+    "Vea": [
+     7190.0,
+     "https://www.vea.com.ar/espumante-spark-extra-brut-x-355-cc-navarro-correas/p"
+    ],
+    "Jumbo": [
+     3550.0,
+     "https://www.jumbo.com.ar/espumante-spark-extra-brut-x-355-cc-navarro-correas/p"
+    ],
+    "Carrefour": [
+     2000.1,
+     "https://www.carrefour.com.ar/espumante-extra-brut-navarro-correas-en-lata-355-ml-767603/p"
+    ],
+    "ChangoMás": [
+     5699.0,
+     "https://www.masonline.com.ar/espumante-navarro-correas-extra-brut-355-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Café instantáneo Dolca Origenes dp 160 grs",
+   "m": "Dolca",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/896564/8445292738323_02.jpg?v=639184293337400000",
+   "cadena": "Carrefour",
+   "precio": 5312.45,
+   "link": "https://www.carrefour.com.ar/cafe-instantaneo-dolca-origenes-dp-160-grs-779289/p",
+   "referencia": 9659.0,
+   "precio_2da": 9290.0,
+   "baja_pct": 45.0,
+   "brecha_pct": 42.8,
+   "score": 1927,
    "pr": {
     "Carrefour": [
-     7667.4,
-     "https://www.carrefour.com.ar/repuesto-para-maquina-de-afeitar-gillette-march3-carbono-con-3-hojas-2-uds-720046/p"
+     5312.45,
+     "https://www.carrefour.com.ar/cafe-instantaneo-dolca-origenes-dp-160-grs-779289/p"
     ],
     "Vea": [
-     14490.0,
-     "https://www.vea.com.ar/repuesto-gillette-mach3-carbono-2r/p"
+     9290.0,
+     "https://www.vea.com.ar/cafe-dolca-regular-ahorro-160gr/p"
     ],
     "Jumbo": [
-     14700.0,
-     "https://www.jumbo.com.ar/repuesto-gillette-mach3-carbono-2r/p"
-    ],
-    "Comodín": [
-     14234.49,
-     "https://www.comodinencasa.com.ar/cartucho-mach3-carbon-2-un/p"
+     13678.0,
+     "https://www.jumbo.com.ar/cafe-dolca-regular-ahorro-160gr/p"
     ],
     "ChangoMás": [
-     14339.0,
-     "https://www.masonline.com.ar/repuesto-gillette-mach3-carbono-resutilizable-2un-2/p"
+     13809.0,
+     "https://www.masonline.com.ar/cafe-instantaneo-nescafe-dolca-original-160g/p"
     ]
    }
   },
   {
-   "n": "Máquina de Afeitar Gillette Mach3 Carbono con Carbón Activado y 3 Hojas, 1 Ud",
-   "m": "Gillette",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/991894/7500435219334_1.jpg?v=639307160285470000",
+   "n": "Nescafé Dolca Suave 170 grs",
+   "m": "Dolca",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849661/8445291082137_01.jpg?v=639119695583130000",
    "cadena": "Carrefour",
-   "precio": 8171.4,
-   "link": "https://www.carrefour.com.ar/maquina-de-afeitar-gillette-mach3-carbono-con-carbon-activado-y-3-hojas-1-ud-720047/p",
-   "referencia": 13619.0,
-   "precio_2da": 14409.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 43.3,
-   "score": 1732,
+   "precio": 5885.0,
+   "link": "https://www.carrefour.com.ar/nescafe-dolca-suave-170-grs-729426/p",
+   "referencia": 10700.0,
+   "precio_2da": 9990.0,
+   "baja_pct": 45.0,
+   "brecha_pct": 41.1,
+   "score": 1849,
    "pr": {
     "Carrefour": [
-     8171.4,
-     "https://www.carrefour.com.ar/maquina-de-afeitar-gillette-mach3-carbono-con-carbon-activado-y-3-hojas-1-ud-720047/p"
+     5885.0,
+     "https://www.carrefour.com.ar/nescafe-dolca-suave-170-grs-729426/p"
     ],
     "Vea": [
-     17190.0,
-     "https://www.vea.com.ar/mach3-carbono-afeitadora-reutilizable-1-unidad/p"
+     9990.0,
+     "https://www.vea.com.ar/cafe-suave-170-grs-nescafe-dolca-2/p"
     ],
     "Jumbo": [
-     17600.0,
-     "https://www.jumbo.com.ar/mach3-carbono-afeitadora-reutilizable-1-unidad/p"
-    ],
-    "Comodín": [
-     16589.09,
-     "https://www.comodinencasa.com.ar/maquina-de-afeitar-mach3-carbon-1-un/p"
+     14250.0,
+     "https://www.jumbo.com.ar/cafe-suave-170-grs-nescafe-dolca-2/p"
     ],
     "ChangoMás": [
-     14409.0,
-     "https://www.masonline.com.ar/maquina-de-afeitar-gillette-mach3-carbono-reutilizable-1un-2/p"
+     15509.0,
+     "https://www.masonline.com.ar/cafe-instantaneo-dolca-suave-origenes-170gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Café Instantáneo Original 100 Grs Dolca",
+   "m": "DOLCA",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/915493/8445291082199.jpg?v=639147347660630000",
+   "cadena": "Carrefour",
+   "precio": 5604.5,
+   "link": "https://www.carrefour.com.ar/nescafe-dolca-original-100-grs-729429/p",
+   "referencia": 8916.25,
+   "precio_2da": 9950.0,
+   "baja_pct": 37.1,
+   "brecha_pct": 43.7,
+   "score": 1622,
+   "pr": {
+    "Vea": [
+     9990.0,
+     "https://www.vea.com.ar/cafe-original100-grs-nescafe-dolca/p"
+    ],
+    "Jumbo": [
+     9950.0,
+     "https://www.jumbo.com.ar/cafe-original100-grs-nescafe-dolca/p"
+    ],
+    "ChangoMás": [
+     10159.0,
+     "https://www.masonline.com.ar/cafe-instantaneo-dolca-origenes-100gr-2/p"
+    ],
+    "Carrefour": [
+     5604.5,
+     "https://www.carrefour.com.ar/nescafe-dolca-original-100-grs-729429/p"
     ]
    }
   },
@@ -399,33 +422,6 @@
    }
   },
   {
-   "n": "Repuesto para Máquina de Afeitar Gillette Mach3 Carbono con 3 Hojas, 4 Uds",
-   "m": "Gillette",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/995969/7500435211635_1.jpg?v=639307846166670000",
-   "cadena": "Carrefour",
-   "precio": 14514.0,
-   "link": "https://www.carrefour.com.ar/repuesto-para-maquina-de-afeitar-gillette-march3-carbono-con-3-hojas-4-uds-720048/p",
-   "referencia": 24190.0,
-   "precio_2da": 23579.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 38.4,
-   "score": 1538,
-   "pr": {
-    "Carrefour": [
-     14514.0,
-     "https://www.carrefour.com.ar/repuesto-para-maquina-de-afeitar-gillette-march3-carbono-con-3-hojas-4-uds-720048/p"
-    ],
-    "Comodín": [
-     30918.19,
-     "https://www.comodinencasa.com.ar/cartucho-mach3-carbon-4un/p"
-    ],
-    "ChangoMás": [
-     23579.0,
-     "https://www.masonline.com.ar/cartuchos-para-afeitar-mach3-carbono-4un-2/p"
-    ]
-   }
-  },
-  {
    "n": "Galletitas de chocolate Macucas 110 g.",
    "m": "Macucas",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/924229/7790040145337_E02.jpg?v=639240596275030000",
@@ -453,33 +449,56 @@
    }
   },
   {
-   "n": "Repuesto para Máquina de Afeitar Gillette Mach3 con 3 Hojas, 2 Uds",
-   "m": "Gillette",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/911165/47400179240_02.jpg?v=639217038324670000",
+   "n": "Oblea Kitkat Dark 4 Fingers 41,5 grs",
+   "m": "Kit Kat",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/779682/7891000379073_E01.jpg?v=639010590494270000",
    "cadena": "Carrefour",
-   "precio": 7541.4,
-   "link": "https://www.carrefour.com.ar/repuesto-para-maquina-de-afeitar-gillette-mach3-con-3-hojas-2-uds-138816/p",
-   "referencia": 12569.0,
-   "precio_2da": 12089.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 37.6,
-   "score": 1505,
+   "precio": 1595.0,
+   "link": "https://www.carrefour.com.ar/oblea-kitkat-dark-4-fingers-41-5-grs-725005/p",
+   "referencia": 2900.0,
+   "precio_2da": 2409.69,
+   "baja_pct": 45.0,
+   "brecha_pct": 33.8,
+   "score": 1521,
    "pr": {
     "Carrefour": [
-     7541.4,
-     "https://www.carrefour.com.ar/repuesto-para-maquina-de-afeitar-gillette-mach3-con-3-hojas-2-uds-138816/p"
-    ],
-    "Jumbo": [
-     14450.0,
-     "https://www.jumbo.com.ar/repuestos-de-afeitar-con-hojas-mas-afiladas-gillette-mach3-2-un-2/p"
+     1595.0,
+     "https://www.carrefour.com.ar/oblea-kitkat-dark-4-fingers-41-5-grs-725005/p"
     ],
     "Comodín": [
-     15624.99,
-     "https://www.comodinencasa.com.ar/cartucho-mach3-2un/p"
+     2409.69,
+     "https://www.comodinencasa.com.ar/chocolate-kitkat-dark-41-5gr-2/p"
     ],
     "ChangoMás": [
-     12089.0,
-     "https://www.masonline.com.ar/repuestos-para-afeitar-gillette-mach3-2-un-2/p"
+     2899.0,
+     "https://www.masonline.com.ar/oblea-kitkat-dark-4-fingers-41-5gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Chocolate KitKat Blanco 41.5gr",
+   "m": "Kitkat",
+   "i": "https://alberdisa.vteximg.com.br/arquivos/ids/174133/Chocolate-KitKat-Blanco-41.5gr.png?v=638150030720000000",
+   "cadena": "Carrefour",
+   "precio": 1595.0,
+   "link": "https://www.carrefour.com.ar/oblea-kitkat-white-4-fingers-41-5-grs-725004/p",
+   "referencia": 2900.0,
+   "precio_2da": 2409.69,
+   "baja_pct": 45.0,
+   "brecha_pct": 33.8,
+   "score": 1521,
+   "pr": {
+    "Comodín": [
+     2409.69,
+     "https://www.comodinencasa.com.ar/chocolate-kitkat-blanco-41-5gr-2/p"
+    ],
+    "Carrefour": [
+     1595.0,
+     "https://www.carrefour.com.ar/oblea-kitkat-white-4-fingers-41-5-grs-725004/p"
+    ],
+    "ChangoMás": [
+     2899.0,
+     "https://www.masonline.com.ar/oblea-kitkat-white-4-fingers-41-5gr-2/p"
     ]
    }
   }
