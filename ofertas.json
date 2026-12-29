@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-28",
- "actualizado": "2026-12-28 15:35",
+ "actualizado": "2026-12-28 22:31",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -21,32 +21,90 @@
   "2026-12-27",
   "2026-12-28"
  ],
- "total": 14,
+ "total": 16,
  "ofertas": [
   {
-   "n": "Mani Color Confitado Arcor 80Gr",
-   "m": "Arcor",
-   "i": "https://alberdisa.vteximg.com.br/arquivos/ids/175821/44531.png?v=638321342788200000",
-   "cadena": "Carrefour",
-   "precio": 1414.5,
-   "link": "https://www.carrefour.com.ar/confites-arcor-de-mani-color-bolsa-80-g-575818/p",
-   "referencia": 2829.0,
-   "precio_2da": 2534.59,
-   "baja_pct": 50.0,
-   "brecha_pct": 44.2,
-   "score": 2210,
+   "n": "Queso blanco Casancrem light sin sal agregada 290 grs",
+   "m": "Casancrem",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849291/7791337060944_01.jpg?v=639119579322970000",
+   "cadena": "Comodín",
+   "precio": 2659.3,
+   "link": "https://www.comodinencasa.com.ar/queso-casancrem-flagshin-x-290-gr/p",
+   "referencia": 5213.24,
+   "precio_2da": 6239.0,
+   "baja_pct": 49.0,
+   "brecha_pct": 57.4,
+   "score": 2811,
    "pr": {
-    "Comodín": [
-     2534.59,
-     "https://www.comodinencasa.com.ar/mani-color-confitado-arcor-80gr/p"
-    ],
     "Carrefour": [
-     1414.5,
-     "https://www.carrefour.com.ar/confites-arcor-de-mani-color-bolsa-80-g-575818/p"
+     6400.0,
+     "https://www.carrefour.com.ar/queso-blanco-casancrem-light-sin-sal-agregada-290-grs-738732/p"
+    ],
+    "Jumbo": [
+     6520.0,
+     "https://www.jumbo.com.ar/queso-light-sin-sal-agregada-290-gr-casancrem-2/p"
+    ],
+    "Comodín": [
+     2659.3,
+     "https://www.comodinencasa.com.ar/queso-casancrem-flagshin-x-290-gr/p"
     ],
     "ChangoMás": [
-     3189.0,
-     "https://www.masonline.com.ar/confites-de-mani-color-arcor-80-gr-2/p"
+     6239.0,
+     "https://www.masonline.com.ar/queso-blanco-casancrem-light-290-g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Queso crema Casancrem clásico 290 grs",
+   "m": "Casancrem",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/844649/7791337061361_E01.jpg?v=639110766816770000",
+   "cadena": "Comodín",
+   "precio": 2659.3,
+   "link": "https://www.comodinencasa.com.ar/queso-casancrem-clasico-x-290-gr/p",
+   "referencia": 5213.24,
+   "precio_2da": 6239.0,
+   "baja_pct": 49.0,
+   "brecha_pct": 57.4,
+   "score": 2811,
+   "pr": {
+    "Carrefour": [
+     6400.0,
+     "https://www.carrefour.com.ar/queso-crema-casancrem-clasico-290-grs-726373/p"
+    ],
+    "ChangoMás": [
+     6239.0,
+     "https://www.masonline.com.ar/queso-crema-casancrem-clasico-290-g-2/p"
+    ],
+    "Comodín": [
+     2659.3,
+     "https://www.comodinencasa.com.ar/queso-casancrem-clasico-x-290-gr/p"
+    ]
+   }
+  },
+  {
+   "n": "Queso blanco Casancrem Balance 290 grs",
+   "m": "Casancrem",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849290/7791337061385_01.jpg?v=639119578286900000",
+   "cadena": "Comodín",
+   "precio": 2659.3,
+   "link": "https://www.comodinencasa.com.ar/queso-casancrem-light-x-290-gr/p",
+   "referencia": 5213.24,
+   "precio_2da": 6239.0,
+   "baja_pct": 49.0,
+   "brecha_pct": 57.4,
+   "score": 2811,
+   "pr": {
+    "Carrefour": [
+     6400.0,
+     "https://www.carrefour.com.ar/queso-blanco-casancrem-balance-290-grs-726374/p"
+    ],
+    "Comodín": [
+     2659.3,
+     "https://www.comodinencasa.com.ar/queso-casancrem-light-x-290-gr/p"
+    ],
+    "ChangoMás": [
+     6239.0,
+     "https://www.masonline.com.ar/queso-blanco-casancrem-290-g-2/p"
     ]
    }
   },
@@ -82,33 +140,6 @@
     "ChangoMás": [
      14339.0,
      "https://www.masonline.com.ar/repuesto-gillette-mach3-carbono-resutilizable-2un-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Galletitas Sabor Chocolate y Limón 110 Grs Macucas",
-   "m": "MACUCAS",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/830814/Galletitas-Macucas-Rellenas-110g-1-1021886.jpg?v=638588146712770000",
-   "cadena": "Carrefour",
-   "precio": 780.0,
-   "link": "https://www.carrefour.com.ar/galletitas-de-chocolate-macucas-110-g-744853/p",
-   "referencia": 1300.0,
-   "precio_2da": 1390.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 43.9,
-   "score": 1755,
-   "pr": {
-    "Vea": [
-     1390.0,
-     "https://www.vea.com.ar/galletitas-macucas-rellenas-110g/p"
-    ],
-    "Jumbo": [
-     1450.0,
-     "https://www.jumbo.com.ar/galletitas-macucas-rellenas-110g/p"
-    ],
-    "Carrefour": [
-     780.0,
-     "https://www.carrefour.com.ar/galletitas-de-chocolate-macucas-110-g-744853/p"
     ]
    }
   },
@@ -391,6 +422,33 @@
     "ChangoMás": [
      23579.0,
      "https://www.masonline.com.ar/cartuchos-para-afeitar-mach3-carbono-4un-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Galletitas de chocolate Macucas 110 g.",
+   "m": "Macucas",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/924229/7790040145337_E02.jpg?v=639240596275030000",
+   "cadena": "Carrefour",
+   "precio": 780.0,
+   "link": "https://www.carrefour.com.ar/galletitas-de-chocolate-macucas-110-g-744853/p",
+   "referencia": 1200.0,
+   "precio_2da": 1390.0,
+   "baja_pct": 35.0,
+   "brecha_pct": 43.9,
+   "score": 1536,
+   "pr": {
+    "Carrefour": [
+     780.0,
+     "https://www.carrefour.com.ar/galletitas-de-chocolate-macucas-110-g-744853/p"
+    ],
+    "Vea": [
+     1390.0,
+     "https://www.vea.com.ar/galletitas-macucas-rellenas-110g/p"
+    ],
+    "Jumbo": [
+     1450.0,
+     "https://www.jumbo.com.ar/galletitas-macucas-rellenas-110g/p"
     ]
    }
   },
