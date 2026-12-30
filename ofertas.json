@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-29",
- "actualizado": "2026-12-29 18:41",
+ "fecha": "2026-12-30",
+ "actualizado": "2026-12-30 12:37",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -9,7 +9,6 @@
   "ventana_dias": 7
  },
  "dias_historia": [
-  "2026-12-19",
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
@@ -19,34 +18,356 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
- "total": 21,
+ "total": 38,
  "ofertas": [
   {
-   "n": "Nescafé Dolca Suave 50 grs",
-   "m": "Dolca",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849669/8445291081895_01.jpg?v=639119697022200000",
-   "cadena": "Carrefour",
-   "precio": 3685.0,
-   "link": "https://www.carrefour.com.ar/nescafe-dolca-suave-50-grs-729424/p",
-   "referencia": 6700.0,
-   "precio_2da": 6829.0,
-   "baja_pct": 45.0,
-   "brecha_pct": 46.0,
-   "score": 2072,
+   "n": "Alfajor mousse blanco Toddy 50 grs",
+   "m": "Toddy",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/884794/7790380023630_E02.jpg?v=639160234588700000",
+   "cadena": "Jumbo",
+   "precio": 900.0,
+   "link": "https://www.jumbo.com.ar/alfajor-blanco-mousse-50g-toddy-2/p",
+   "referencia": 1800.0,
+   "precio_2da": 1709.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 47.3,
+   "score": 2367,
    "pr": {
     "Carrefour": [
-     3685.0,
-     "https://www.carrefour.com.ar/nescafe-dolca-suave-50-grs-729424/p"
+     1709.0,
+     "https://www.carrefour.com.ar/alfajor-mousse-blanco-toddy-50-grs-779255/p"
     ],
     "Jumbo": [
-     6900.0,
-     "https://www.jumbo.com.ar/cafe-suave-50-grs-nescafe-dolca/p"
+     900.0,
+     "https://www.jumbo.com.ar/alfajor-blanco-mousse-50g-toddy-2/p"
     ],
     "ChangoMás": [
-     6829.0,
-     "https://www.masonline.com.ar/cafe-instantaneo-dolca-suave-origenes-50gr-2/p"
+     1709.0,
+     "https://www.masonline.com.ar/alfajor-toddy-blanco-50-g/p"
+    ]
+   }
+  },
+  {
+   "n": "Espumante extra brut Navarro correas en lata 355 ml",
+   "m": "Navarro Correas",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823428/7791250003394_02.jpg?v=639083182067670000",
+   "cadena": "Carrefour",
+   "precio": 2000.1,
+   "link": "https://www.carrefour.com.ar/espumante-extra-brut-navarro-correas-en-lata-355-ml-767603/p",
+   "referencia": 3400.17,
+   "precio_2da": 4615.0,
+   "baja_pct": 41.2,
+   "brecha_pct": 56.7,
+   "score": 2333,
+   "pr": {
+    "Carrefour": [
+     2000.1,
+     "https://www.carrefour.com.ar/espumante-extra-brut-navarro-correas-en-lata-355-ml-767603/p"
+    ],
+    "Vea": [
+     4673.5,
+     "https://www.vea.com.ar/espumante-spark-extra-brut-x-355-cc-navarro-correas/p"
+    ],
+    "Jumbo": [
+     4615.0,
+     "https://www.jumbo.com.ar/espumante-spark-extra-brut-x-355-cc-navarro-correas/p"
+    ],
+    "ChangoMás": [
+     5699.0,
+     "https://www.masonline.com.ar/espumante-navarro-correas-extra-brut-355-ml/p"
+    ]
+   }
+  },
+  {
+   "n": "Barra de cereal almendras chocolate Georgalos flow 30 g.",
+   "m": "Georgalos",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/945897/7790380020240_02.jpg?v=639271524454170000",
+   "cadena": "Jumbo",
+   "precio": 650.0,
+   "link": "https://www.jumbo.com.ar/barra-flow-almendras-chocolate-30gr/p",
+   "referencia": 1300.0,
+   "precio_2da": 1190.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 45.4,
+   "score": 2269,
+   "pr": {
+    "Carrefour": [
+     1190.0,
+     "https://www.carrefour.com.ar/barra-de-cereal-almendras-chocolate-georgalos-flow-30-g/p"
+    ],
+    "Vea": [
+     1190.0,
+     "https://www.vea.com.ar/barra-flow-almendras-chocolate-30gr/p"
+    ],
+    "Jumbo": [
+     650.0,
+     "https://www.jumbo.com.ar/barra-flow-almendras-chocolate-30gr/p"
+    ],
+    "ChangoMás": [
+     1239.0,
+     "https://www.masonline.com.ar/barra-de-cereal-flow-almendras-con-chocolate-x-30-gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Barras de Cereal Sabor Avellanas y Arándanos 30 Grs Flow",
+   "m": "FLOW",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/917706/7790380020271.jpg?v=639162686570070000",
+   "cadena": "Jumbo",
+   "precio": 650.0,
+   "link": "https://www.jumbo.com.ar/barra-de-cereal-flow-avellanas-30gr/p",
+   "referencia": 1300.0,
+   "precio_2da": 1190.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 45.4,
+   "score": 2269,
+   "pr": {
+    "Vea": [
+     1190.0,
+     "https://www.vea.com.ar/barra-de-cereal-flow-avellanas-30gr/p"
+    ],
+    "Jumbo": [
+     650.0,
+     "https://www.jumbo.com.ar/barra-de-cereal-flow-avellanas-30gr/p"
+    ],
+    "Carrefour": [
+     1190.0,
+     "https://www.carrefour.com.ar/barra-de-cereal-flow-cereal-de-avellana-y-arandanos-30-g-730599/p"
+    ]
+   }
+  },
+  {
+   "n": "Barra De Cereal Flow Almendras 30gr",
+   "m": "FLOW",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/917700/7790380020233.jpg?v=639162685974570000",
+   "cadena": "Jumbo",
+   "precio": 650.0,
+   "link": "https://www.jumbo.com.ar/barra-de-cereal-flow-almendras-30gr/p",
+   "referencia": 1300.0,
+   "precio_2da": 1190.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 45.4,
+   "score": 2269,
+   "pr": {
+    "Vea": [
+     1190.0,
+     "https://www.vea.com.ar/barra-de-cereal-flow-almendras-30gr/p"
+    ],
+    "Jumbo": [
+     650.0,
+     "https://www.jumbo.com.ar/barra-de-cereal-flow-almendras-30gr/p"
+    ],
+    "ChangoMás": [
+     1239.0,
+     "https://www.masonline.com.ar/barra-de-cereal-flow-almendras-x-30-gr-2/p"
+    ],
+    "Carrefour": [
+     1190.0,
+     "https://www.carrefour.com.ar/barra-de-cereal-almendras-georgalos-flow-30-g/p"
+    ]
+   }
+  },
+  {
+   "n": "Gelatina Frambuesa Godet 25 Gr",
+   "m": "GODET",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/711226/Gelatina-Godet-Frambuesa-25g-1-870585.jpg?v=637938633811870000",
+   "cadena": "Jumbo",
+   "precio": 602.5,
+   "link": "https://www.jumbo.com.ar/gelatina-frambuesa-godet-25-gr-2/p",
+   "referencia": 1205.0,
+   "precio_2da": 1090.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 44.7,
+   "score": 2236,
+   "pr": {
+    "Vea": [
+     1090.0,
+     "https://www.vea.com.ar/gelatina-frambuesa-godet-25-gr-2/p"
+    ],
+    "Jumbo": [
+     602.5,
+     "https://www.jumbo.com.ar/gelatina-frambuesa-godet-25-gr-2/p"
+    ],
+    "Comodín": [
+     1163.79,
+     "https://www.comodinencasa.com.ar/gelatina-godet-frambuesa-x-30-gr/p"
+    ]
+   }
+  },
+  {
+   "n": "Barra Flow Cereal Granola 23gr",
+   "m": "FLOW",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/917698/7790380015024.jpg?v=639162684525900000",
+   "cadena": "Jumbo",
+   "precio": 575.0,
+   "link": "https://www.jumbo.com.ar/barra-flow-cereal-granola-23gr/p",
+   "referencia": 1150.0,
+   "precio_2da": 1039.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 44.7,
+   "score": 2233,
+   "pr": {
+    "Vea": [
+     1190.0,
+     "https://www.vea.com.ar/barra-flow-cereal-granola-23gr/p"
+    ],
+    "Jumbo": [
+     575.0,
+     "https://www.jumbo.com.ar/barra-flow-cereal-granola-23gr/p"
+    ],
+    "ChangoMás": [
+     1039.0,
+     "https://www.masonline.com.ar/barras-de-cereal-flow-granola-x-23-gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Barra de cereal Flow cereal light yogur 24 g.",
+   "m": "Flow Cereal",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/945957/7790380020172_02.jpg?v=639271559434500000",
+   "cadena": "Jumbo",
+   "precio": 550.0,
+   "link": "https://www.jumbo.com.ar/barra-yoghurt-light-flow-cereal-24-gr-2/p",
+   "referencia": 1100.0,
+   "precio_2da": 990.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 44.4,
+   "score": 2222,
+   "pr": {
+    "Carrefour": [
+     990.0,
+     "https://www.carrefour.com.ar/barra-de-cereal-flow-cereal-light-yogur-24-g-730598/p"
+    ],
+    "Vea": [
+     990.0,
+     "https://www.vea.com.ar/barra-yoghurt-light-flow-cereal-24-gr-2/p"
+    ],
+    "Jumbo": [
+     550.0,
+     "https://www.jumbo.com.ar/barra-yoghurt-light-flow-cereal-24-gr-2/p"
+    ],
+    "ChangoMás": [
+     1039.0,
+     "https://www.masonline.com.ar/barra-de-cereal-flow-light-yogurt-24g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Mani C/Chocolate Arcor 80 Gr",
+   "m": "Arcor",
+   "i": "https://masonlineprod.vteximg.com.br/arquivos/ids/178233/Mani-C-Chocolate-Arcor-80-Gr-1-63820.jpg?v=637835156022070000",
+   "cadena": "Carrefour",
+   "precio": 2149.5,
+   "link": "https://www.carrefour.com.ar/mani-arcor-con-chocolate-caja-80-g/p",
+   "referencia": 4299.0,
+   "precio_2da": 3852.99,
+   "baja_pct": 50.0,
+   "brecha_pct": 44.2,
+   "score": 2211,
+   "pr": {
+    "ChangoMás": [
+     4719.0,
+     "https://www.masonline.com.ar/mani-c-chocolate-arcor-80-gr-2/p"
+    ],
+    "Carrefour": [
+     2149.5,
+     "https://www.carrefour.com.ar/mani-arcor-con-chocolate-caja-80-g/p"
+    ],
+    "Comodín": [
+     3852.99,
+     "https://www.comodinencasa.com.ar/mani-c-chocolate-arcor-80gr/p"
+    ]
+   }
+  },
+  {
+   "n": "Barra De Cereal Flow Yogur 27gr",
+   "m": "FLOW",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/917699/7790380016199.jpg?v=639162684920030000",
+   "cadena": "Jumbo",
+   "precio": 575.0,
+   "link": "https://www.jumbo.com.ar/barra-de-cereal-flow-yogur-27gr/p",
+   "referencia": 1150.0,
+   "precio_2da": 1000.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 42.5,
+   "score": 2125,
+   "pr": {
+    "Vea": [
+     1190.0,
+     "https://www.vea.com.ar/barra-de-cereal-flow-yogur-27gr/p"
+    ],
+    "Jumbo": [
+     575.0,
+     "https://www.jumbo.com.ar/barra-de-cereal-flow-yogur-27gr/p"
+    ],
+    "Carrefour": [
+     1000.0,
+     "https://www.carrefour.com.ar/barra-de-cereal-georgalos-yoghurt-frutos-bosque-flow-27-g-424877/p"
+    ],
+    "ChangoMás": [
+     1039.0,
+     "https://www.masonline.com.ar/barras-de-cereal-flow-yogurth-x-27-gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Gelatina Bc Durazno Light X18g",
+   "m": "BC",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/849134/Gelatina-Bc-Durazno-Light-X18g-1-1031065.jpg?v=638699897781730000",
+   "cadena": "Jumbo",
+   "precio": 675.0,
+   "link": "https://www.jumbo.com.ar/gelatina-bc-durazno-light-x18g-3/p",
+   "referencia": 1350.0,
+   "precio_2da": 1163.79,
+   "baja_pct": 50.0,
+   "brecha_pct": 42.0,
+   "score": 2100,
+   "pr": {
+    "Vea": [
+     1290.0,
+     "https://www.vea.com.ar/gelatina-bc-durazno-light-x18g-3/p"
+    ],
+    "Jumbo": [
+     675.0,
+     "https://www.jumbo.com.ar/gelatina-bc-durazno-light-x18g-3/p"
+    ],
+    "Comodín": [
+     1163.79,
+     "https://www.comodinencasa.com.ar/gelatina-bc-durazno-20gr/p"
+    ]
+   }
+  },
+  {
+   "n": "Nescafé Dolca Suave 100 grs",
+   "m": "Dolca",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849665/8445291082113_01.jpg?v=639119696290430000",
+   "cadena": "Carrefour",
+   "precio": 3905.0,
+   "link": "https://www.carrefour.com.ar/nescafe-dolca-suave-100-grs-729425/p",
+   "referencia": 7100.0,
+   "precio_2da": 6825.0,
+   "baja_pct": 45.0,
+   "brecha_pct": 42.8,
+   "score": 1925,
+   "pr": {
+    "Carrefour": [
+     3905.0,
+     "https://www.carrefour.com.ar/nescafe-dolca-suave-100-grs-729425/p"
+    ],
+    "Vea": [
+     10190.0,
+     "https://www.vea.com.ar/cafe-suave-100-grs-nescafe-dolca/p"
+    ],
+    "Jumbo": [
+     6825.0,
+     "https://www.jumbo.com.ar/cafe-suave-100-grs-nescafe-dolca/p"
+    ],
+    "ChangoMás": [
+     10159.0,
+     "https://www.masonline.com.ar/cafe-instantaneo-dolca-suave-origenes-100gr-2/p"
     ]
    }
   },
@@ -58,10 +379,10 @@
    "precio": 5312.45,
    "link": "https://www.carrefour.com.ar/cafe-instantaneo-dolca-origenes-dp-160-grs-779289/p",
    "referencia": 9659.0,
-   "precio_2da": 9290.0,
+   "precio_2da": 8890.7,
    "baja_pct": 45.0,
-   "brecha_pct": 42.8,
-   "score": 1927,
+   "brecha_pct": 40.2,
+   "score": 1811,
    "pr": {
     "Carrefour": [
      5312.45,
@@ -72,7 +393,7 @@
      "https://www.vea.com.ar/cafe-dolca-regular-ahorro-160gr/p"
     ],
     "Jumbo": [
-     13678.0,
+     8890.7,
      "https://www.jumbo.com.ar/cafe-dolca-regular-ahorro-160gr/p"
     ],
     "ChangoMás": [
@@ -82,33 +403,33 @@
    }
   },
   {
-   "n": "Nescafé Dolca Suave 170 grs",
-   "m": "Dolca",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849661/8445291082137_01.jpg?v=639119695583130000",
+   "n": "Shampoo Dove Oleo Nutricion 200 Ml",
+   "m": "DOVE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/919899/13711211001.jpg?v=639179987113430000",
    "cadena": "Carrefour",
-   "precio": 5885.0,
-   "link": "https://www.carrefour.com.ar/nescafe-dolca-suave-170-grs-729426/p",
-   "referencia": 10700.0,
-   "precio_2da": 9990.0,
-   "baja_pct": 45.0,
-   "brecha_pct": 41.1,
-   "score": 1849,
+   "precio": 3234.0,
+   "link": "https://www.carrefour.com.ar/shampoo-dove-nutricion-tri-oleos-200-ml-718524/p",
+   "referencia": 5390.0,
+   "precio_2da": 5774.09,
+   "baja_pct": 40.0,
+   "brecha_pct": 44.0,
+   "score": 1760,
    "pr": {
-    "Carrefour": [
-     5885.0,
-     "https://www.carrefour.com.ar/nescafe-dolca-suave-170-grs-729426/p"
-    ],
     "Vea": [
-     9990.0,
-     "https://www.vea.com.ar/cafe-suave-170-grs-nescafe-dolca-2/p"
+     6690.0,
+     "https://www.vea.com.ar/shampoo-dove-oleo-nutricion-200-ml/p"
     ],
-    "Jumbo": [
-     14250.0,
-     "https://www.jumbo.com.ar/cafe-suave-170-grs-nescafe-dolca-2/p"
+    "Comodín": [
+     5774.09,
+     "https://www.comodinencasa.com.ar/shampoo-dove-oleo-nutricion-200ml/p"
+    ],
+    "Carrefour": [
+     3234.0,
+     "https://www.carrefour.com.ar/shampoo-dove-nutricion-tri-oleos-200-ml-718524/p"
     ],
     "ChangoMás": [
-     15509.0,
-     "https://www.masonline.com.ar/cafe-instantaneo-dolca-suave-origenes-170gr-2/p"
+     6619.0,
+     "https://www.masonline.com.ar/shampoo-dove-oleo-nutricion-200-ml-2-2/p"
     ]
    }
   },
@@ -119,11 +440,11 @@
    "cadena": "Carrefour",
    "precio": 7667.4,
    "link": "https://www.carrefour.com.ar/repuesto-para-maquina-de-afeitar-gillette-march3-carbono-con-3-hojas-2-uds-720046/p",
-   "referencia": 12779.0,
+   "referencia": 12289.0,
    "precio_2da": 14234.49,
-   "baja_pct": 40.0,
+   "baja_pct": 37.6,
    "brecha_pct": 46.1,
-   "score": 1845,
+   "score": 1735,
    "pr": {
     "Carrefour": [
      7667.4,
@@ -148,68 +469,6 @@
    }
   },
   {
-   "n": "Espumante extra brut Navarro correas en lata 355 ml",
-   "m": "Navarro Correas",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/823428/7791250003394_02.jpg?v=639083182067670000",
-   "cadena": "Carrefour",
-   "precio": 2000.1,
-   "link": "https://www.carrefour.com.ar/espumante-extra-brut-navarro-correas-en-lata-355-ml-767603/p",
-   "referencia": 3400.17,
-   "precio_2da": 3550.0,
-   "baja_pct": 41.2,
-   "brecha_pct": 43.7,
-   "score": 1798,
-   "pr": {
-    "Carrefour": [
-     2000.1,
-     "https://www.carrefour.com.ar/espumante-extra-brut-navarro-correas-en-lata-355-ml-767603/p"
-    ],
-    "Vea": [
-     7190.0,
-     "https://www.vea.com.ar/espumante-spark-extra-brut-x-355-cc-navarro-correas/p"
-    ],
-    "Jumbo": [
-     3550.0,
-     "https://www.jumbo.com.ar/espumante-spark-extra-brut-x-355-cc-navarro-correas/p"
-    ],
-    "ChangoMás": [
-     5699.0,
-     "https://www.masonline.com.ar/espumante-navarro-correas-extra-brut-355-ml/p"
-    ]
-   }
-  },
-  {
-   "n": "Shampoo Dove Ritual De Reparación Coco 200 Ml",
-   "m": "DOVE",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/935071/13711213001.jpg?v=639282795383930000",
-   "cadena": "Carrefour",
-   "precio": 3234.0,
-   "link": "https://www.carrefour.com.ar/shampoo-dove-humectacion-coco-y-antioxi-200-ml-718526/p",
-   "referencia": 5390.0,
-   "precio_2da": 5774.09,
-   "baja_pct": 40.0,
-   "brecha_pct": 44.0,
-   "score": 1760,
-   "pr": {
-    "Vea": [
-     6690.0,
-     "https://www.vea.com.ar/shampoo-dove-ritual-de-reparacion-coco-200-ml/p"
-    ],
-    "Jumbo": [
-     7000.0,
-     "https://www.jumbo.com.ar/shampoo-dove-ritual-de-reparacion-coco-200-ml/p"
-    ],
-    "Comodín": [
-     5774.09,
-     "https://www.comodinencasa.com.ar/shampoo-dove-ritual-de-reparac-200ml/p"
-    ],
-    "Carrefour": [
-     3234.0,
-     "https://www.carrefour.com.ar/shampoo-dove-humectacion-coco-y-antioxi-200-ml-718526/p"
-    ]
-   }
-  },
-  {
    "n": "Champaña Mumm Cuvee Extra Brut 750 Cc",
    "m": "MUMM",
    "i": "https://veaargentina.vtexassets.com/arquivos/ids/550114/Champaña-Mumm-Cuvee-Extra-Brut-750-Cc-1-14431.jpg?v=637056690931770000",
@@ -223,7 +482,7 @@
    "score": 1733,
    "pr": {
     "Vea": [
-     13190.0,
+     8573.5,
      "https://www.vea.com.ar/champana-mumm-cuvee-extra-brut-750-cc/p"
     ],
     "Carrefour": [
@@ -276,33 +535,64 @@
    }
   },
   {
-   "n": "Café Instantáneo Original 100 Grs Dolca",
-   "m": "DOLCA",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/915493/8445291082199.jpg?v=639147347660630000",
-   "cadena": "Carrefour",
-   "precio": 5604.5,
-   "link": "https://www.carrefour.com.ar/nescafe-dolca-original-100-grs-729429/p",
-   "referencia": 8916.25,
-   "precio_2da": 9950.0,
-   "baja_pct": 37.1,
-   "brecha_pct": 43.7,
-   "score": 1622,
+   "n": "Gelatina Royal sabor frutos rojos 25 g",
+   "m": "Genérico",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327184/7622201820565_E01.jpg?v=638200379938400000",
+   "cadena": "Jumbo",
+   "precio": 950.0,
+   "link": "https://www.jumbo.com.ar/gelatina-frutos-rojos-royal-25g-2/p",
+   "referencia": 1900.0,
+   "precio_2da": 1417.5,
+   "baja_pct": 50.0,
+   "brecha_pct": 33.0,
+   "score": 1649,
    "pr": {
+    "Carrefour": [
+     1709.0,
+     "https://www.carrefour.com.ar/gelatina-royal-sabor-frutos-rojos-25-g-714814/p"
+    ],
     "Vea": [
-     9990.0,
-     "https://www.vea.com.ar/cafe-original100-grs-nescafe-dolca/p"
+     1417.5,
+     "https://www.vea.com.ar/gelatina-frutos-rojos-royal-25g-2/p"
     ],
     "Jumbo": [
-     9950.0,
-     "https://www.jumbo.com.ar/cafe-original100-grs-nescafe-dolca/p"
+     950.0,
+     "https://www.jumbo.com.ar/gelatina-frutos-rojos-royal-25g-2/p"
     ],
     "ChangoMás": [
-     10159.0,
-     "https://www.masonline.com.ar/cafe-instantaneo-dolca-origenes-100gr-2/p"
-    ],
+     1719.0,
+     "https://www.masonline.com.ar/gelatina-royal-sabor-a-frutos-rojos-light-25-g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Nescafé Dolca Suave 170 grs",
+   "m": "Dolca",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/849661/8445291082137_01.jpg?v=639119695583130000",
+   "cadena": "Carrefour",
+   "precio": 5885.0,
+   "link": "https://www.carrefour.com.ar/nescafe-dolca-suave-170-grs-729426/p",
+   "referencia": 10700.0,
+   "precio_2da": 9262.5,
+   "baja_pct": 45.0,
+   "brecha_pct": 36.5,
+   "score": 1641,
+   "pr": {
     "Carrefour": [
-     5604.5,
-     "https://www.carrefour.com.ar/nescafe-dolca-original-100-grs-729429/p"
+     5885.0,
+     "https://www.carrefour.com.ar/nescafe-dolca-suave-170-grs-729426/p"
+    ],
+    "Vea": [
+     9990.0,
+     "https://www.vea.com.ar/cafe-suave-170-grs-nescafe-dolca-2/p"
+    ],
+    "Jumbo": [
+     9262.5,
+     "https://www.jumbo.com.ar/cafe-suave-170-grs-nescafe-dolca-2/p"
+    ],
+    "ChangoMás": [
+     15509.0,
+     "https://www.masonline.com.ar/cafe-instantaneo-dolca-suave-origenes-170gr-2/p"
     ]
    }
   },
@@ -334,29 +624,29 @@
    }
   },
   {
-   "n": "Repuesto Gillette Mach3 Sensitive 4r",
-   "m": "GILLETTE",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/720233/Repuestos-Para-Afeitar-Gillete-Mach3-Sensitive-4-Un-1-12043.jpg?v=637992095855930000",
-   "cadena": "Carrefour",
-   "precio": 14645.4,
-   "link": "https://www.carrefour.com.ar/repuesto-de-afeitar-gillette-mach3-sensitive-repuestos-con-aloe-piel-sensible-4-uds-503878/p",
-   "referencia": 24409.0,
-   "precio_2da": 24416.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 40.0,
-   "score": 1601,
+   "n": "Gelatina en polvo Exquisita sabor cereza 25 grs",
+   "m": "Exquisita",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/990331/7790070100726_E01.jpg?v=639306021846930000",
+   "cadena": "Jumbo",
+   "precio": 725.0,
+   "link": "https://www.jumbo.com.ar/gelatina-cereza-x-25-grs-exquisita/p",
+   "referencia": 1087.5,
+   "precio_2da": 1400.0,
+   "baja_pct": 33.3,
+   "brecha_pct": 48.2,
+   "score": 1607,
    "pr": {
-    "Vea": [
-     24490.0,
-     "https://www.vea.com.ar/repuesto-gillette-mach3-sensitive-4r/p"
+    "Carrefour": [
+     1400.0,
+     "https://www.carrefour.com.ar/gelatina-en-polvo-exquisita-sabor-cereza-25-grs-777954/p"
     ],
     "Jumbo": [
-     24416.0,
-     "https://www.jumbo.com.ar/repuesto-gillette-mach3-sensitive-4r/p"
+     725.0,
+     "https://www.jumbo.com.ar/gelatina-cereza-x-25-grs-exquisita/p"
     ],
-    "Carrefour": [
-     14645.4,
-     "https://www.carrefour.com.ar/repuesto-de-afeitar-gillette-mach3-sensitive-repuestos-con-aloe-piel-sensible-4-uds-503878/p"
+    "ChangoMás": [
+     1449.0,
+     "https://www.masonline.com.ar/gelatina-exquisita-sabor-cereza-40-g-2/p"
     ]
    }
   },
@@ -446,29 +736,180 @@
    }
   },
   {
-   "n": "Pizza de mozzarella y jamón Sibarita en caja 530 grs",
-   "m": "Sibarita",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/938785/7790070040046_01.jpg?v=639257812317330000",
-   "cadena": "Vea",
-   "precio": 11214.0,
-   "link": "https://www.vea.com.ar/pizza-sibarita-mozzarella-y-jamon-x530g/p",
-   "referencia": 18690.0,
-   "precio_2da": 18500.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 39.4,
-   "score": 1575,
+   "n": "Helado Exquisita de frutilla fortificado 52 g.",
+   "m": "Exquisita",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/914081/7790070431332_01.jpg?v=639222248180230000",
+   "cadena": "Jumbo",
+   "precio": 1000.0,
+   "link": "https://www.jumbo.com.ar/helado-frutilla-exquisita-x-52-g/p",
+   "referencia": 1500.0,
+   "precio_2da": 1890.0,
+   "baja_pct": 33.3,
+   "brecha_pct": 47.1,
+   "score": 1570,
    "pr": {
     "Carrefour": [
-     18500.0,
-     "https://www.carrefour.com.ar/pizza-de-mozzarella-y-jamon-sibarita-en-caja-530-grs-752708/p"
+     1890.0,
+     "https://www.carrefour.com.ar/helado-exquisita-de-frutilla-fortificado-52-g-718803/p"
     ],
     "Vea": [
-     11214.0,
-     "https://www.vea.com.ar/pizza-sibarita-mozzarella-y-jamon-x530g/p"
+     1990.0,
+     "https://www.vea.com.ar/helado-frutilla-exquisita-x-52-g/p"
+    ],
+    "Jumbo": [
+     1000.0,
+     "https://www.jumbo.com.ar/helado-frutilla-exquisita-x-52-g/p"
+    ]
+   }
+  },
+  {
+   "n": "Flan Royal de vainilla 60 g.",
+   "m": "Royal",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327208/7622201705268_E01.jpg?v=638200381545000000",
+   "cadena": "Jumbo",
+   "precio": 1025.0,
+   "link": "https://www.jumbo.com.ar/flan-vainilla-royal-60-gr/p",
+   "referencia": 2050.0,
+   "precio_2da": 1492.5,
+   "baja_pct": 50.0,
+   "brecha_pct": 31.3,
+   "score": 1566,
+   "pr": {
+    "Carrefour": [
+     1789.0,
+     "https://www.carrefour.com.ar/flan-royal-de-vainilla-60-g-716929/p"
+    ],
+    "Vea": [
+     1492.5,
+     "https://www.vea.com.ar/flan-vainilla-royal-60-gr/p"
+    ],
+    "Jumbo": [
+     1025.0,
+     "https://www.jumbo.com.ar/flan-vainilla-royal-60-gr/p"
     ],
     "ChangoMás": [
-     19389.0,
-     "https://www.masonline.com.ar/pizza-sibarita-mozzarella-y-jamon-530-g-2/p"
+     1809.0,
+     "https://www.masonline.com.ar/flan-royal-sabor-a-vainilla-60-g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Flan Royal de vainilla 60 g.",
+   "m": "Royal",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327171/7622201705299_E01.jpg?v=638200379901230000",
+   "cadena": "Jumbo",
+   "precio": 1025.0,
+   "link": "https://www.jumbo.com.ar/flan-vainilla-royal-60g/p",
+   "referencia": 2050.0,
+   "precio_2da": 1492.5,
+   "baja_pct": 50.0,
+   "brecha_pct": 31.3,
+   "score": 1566,
+   "pr": {
+    "Carrefour": [
+     1800.0,
+     "https://www.carrefour.com.ar/flan-royal-de-vainilla-60-g-716930/p"
+    ],
+    "Vea": [
+     1492.5,
+     "https://www.vea.com.ar/flan-vainilla-royal-60g/p"
+    ],
+    "Jumbo": [
+     1025.0,
+     "https://www.jumbo.com.ar/flan-vainilla-royal-60g/p"
+    ]
+   }
+  },
+  {
+   "n": "Gelatina Royal sabor frutilla 25 g",
+   "m": "Genérico",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327185/7622201820596_E01.jpg?v=638200379939200000",
+   "cadena": "Jumbo",
+   "precio": 975.0,
+   "link": "https://www.jumbo.com.ar/gelatina-frutilla-royal-25-g-2/p",
+   "referencia": 1950.0,
+   "precio_2da": 1417.5,
+   "baja_pct": 50.0,
+   "brecha_pct": 31.2,
+   "score": 1561,
+   "pr": {
+    "Carrefour": [
+     1709.0,
+     "https://www.carrefour.com.ar/gelatina-royal-sabor-frutilla-25-g-714815/p"
+    ],
+    "Vea": [
+     1417.5,
+     "https://www.vea.com.ar/gelatina-frutilla-royal-25-g-2/p"
+    ],
+    "Jumbo": [
+     975.0,
+     "https://www.jumbo.com.ar/gelatina-frutilla-royal-25-g-2/p"
+    ],
+    "ChangoMás": [
+     1739.0,
+     "https://www.masonline.com.ar/gelatina-royal-sabor-a-frutilla-light-25-g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Gelatina Royal sabor frambuesa 25 g",
+   "m": "Royal",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327186/7622201819668_E01.jpg?v=638200379940600000",
+   "cadena": "Jumbo",
+   "precio": 975.0,
+   "link": "https://www.jumbo.com.ar/gelatina-regular-frambuesa-royal-x-25g-2/p",
+   "referencia": 1950.0,
+   "precio_2da": 1417.5,
+   "baja_pct": 50.0,
+   "brecha_pct": 31.2,
+   "score": 1561,
+   "pr": {
+    "Carrefour": [
+     1709.0,
+     "https://www.carrefour.com.ar/gelatina-royal-sabor-frambuesa-25-g-714809/p"
+    ],
+    "Vea": [
+     1417.5,
+     "https://www.vea.com.ar/gelatina-regular-frambuesa-royal-x-25g-2/p"
+    ],
+    "Jumbo": [
+     975.0,
+     "https://www.jumbo.com.ar/gelatina-regular-frambuesa-royal-x-25g-2/p"
+    ],
+    "ChangoMás": [
+     1719.0,
+     "https://www.masonline.com.ar/gelatina-royal-frambuesa-25-g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Gelatina Royal sabor frutilla 25 g",
+   "m": "Genérico",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327196/7622201819620_E01.jpg?v=638200379974930000",
+   "cadena": "Jumbo",
+   "precio": 975.0,
+   "link": "https://www.jumbo.com.ar/gelatina-frutilla-regular-royal-25g/p",
+   "referencia": 1950.0,
+   "precio_2da": 1417.5,
+   "baja_pct": 50.0,
+   "brecha_pct": 31.2,
+   "score": 1561,
+   "pr": {
+    "Carrefour": [
+     1709.0,
+     "https://www.carrefour.com.ar/gelatina-royal-sabor-frutilla-25-g-714808/p"
+    ],
+    "Vea": [
+     1417.5,
+     "https://www.vea.com.ar/gelatina-frutilla-regular-royal-25g/p"
+    ],
+    "Jumbo": [
+     975.0,
+     "https://www.jumbo.com.ar/gelatina-frutilla-regular-royal-25g/p"
+    ],
+    "ChangoMás": [
+     1719.0,
+     "https://www.masonline.com.ar/gelatina-royal-frutilla-25-g-2/p"
     ]
    }
   },
@@ -500,29 +941,29 @@
    }
   },
   {
-   "n": "Repuesto para Máquina de Afeitar Gillette Mach3 Carbono con 3 Hojas, 4 Uds",
-   "m": "Gillette",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/995969/7500435211635_1.jpg?v=639307846166670000",
-   "cadena": "Carrefour",
-   "precio": 14514.0,
-   "link": "https://www.carrefour.com.ar/repuesto-para-maquina-de-afeitar-gillette-march3-carbono-con-3-hojas-4-uds-720048/p",
-   "referencia": 24190.0,
-   "precio_2da": 23579.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 38.4,
-   "score": 1538,
+   "n": "Mousse de dulce de leche Exquisita en sobre 95 g.",
+   "m": "Exquisita",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/914123/7790070432353_01.jpg?v=639222257236000000",
+   "cadena": "Jumbo",
+   "precio": 1550.0,
+   "link": "https://www.jumbo.com.ar/mousse-dulce-de-leche-exquisita-x-95-gr-2/p",
+   "referencia": 2325.0,
+   "precio_2da": 2890.0,
+   "baja_pct": 33.3,
+   "brecha_pct": 46.4,
+   "score": 1546,
    "pr": {
     "Carrefour": [
-     14514.0,
-     "https://www.carrefour.com.ar/repuesto-para-maquina-de-afeitar-gillette-march3-carbono-con-3-hojas-4-uds-720048/p"
+     2890.0,
+     "https://www.carrefour.com.ar/mousse-de-dulce-de-leche-exquisita-en-sobre-95-g-735298/p"
     ],
-    "Comodín": [
-     30918.19,
-     "https://www.comodinencasa.com.ar/cartucho-mach3-carbon-4un/p"
+    "Jumbo": [
+     1550.0,
+     "https://www.jumbo.com.ar/mousse-dulce-de-leche-exquisita-x-95-gr-2/p"
     ],
     "ChangoMás": [
-     23579.0,
-     "https://www.masonline.com.ar/cartuchos-para-afeitar-mach3-carbono-4un-2/p"
+     3199.0,
+     "https://www.masonline.com.ar/mousse-exquisita-dulce-de-leche-95g/p"
     ]
    }
   },
@@ -550,6 +991,72 @@
     "Jumbo": [
      1450.0,
      "https://www.jumbo.com.ar/galletitas-macucas-rellenas-110g/p"
+    ]
+   }
+  },
+  {
+   "n": "Postre Exquisita de vainilla 80 g.",
+   "m": "Ilolay",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/904087/7790070417893_E01.jpg?v=639198894817800000",
+   "cadena": "Jumbo",
+   "precio": 700.0,
+   "link": "https://www.jumbo.com.ar/postre-vainilla-exquisita-x-80-gr/p",
+   "referencia": 1050.0,
+   "precio_2da": 1290.0,
+   "baja_pct": 33.3,
+   "brecha_pct": 45.7,
+   "score": 1525,
+   "pr": {
+    "Carrefour": [
+     1290.0,
+     "https://www.carrefour.com.ar/postre-exquisita-de-vainilla-80-g-697199/p"
+    ],
+    "Vea": [
+     1390.0,
+     "https://www.vea.com.ar/postre-vainilla-exquisita-x-80-gr/p"
+    ],
+    "Jumbo": [
+     700.0,
+     "https://www.jumbo.com.ar/postre-vainilla-exquisita-x-80-gr/p"
+    ],
+    "ChangoMás": [
+     1449.0,
+     "https://www.masonline.com.ar/postre-exquisita-8-vitaminas-vainilla-80-gr-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Gelatina sin sabor Royal 14 g",
+   "m": "Royal",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327182/7622201106034_01.jpg?v=638200379936700000",
+   "cadena": "Jumbo",
+   "precio": 725.0,
+   "link": "https://www.jumbo.com.ar/gelatina-sin-sabor-royal-14-gr/p",
+   "referencia": 1450.0,
+   "precio_2da": 1042.5,
+   "baja_pct": 50.0,
+   "brecha_pct": 30.5,
+   "score": 1523,
+   "pr": {
+    "Carrefour": [
+     1169.0,
+     "https://www.carrefour.com.ar/gelatina-sin-sabor-royal-14-g-662143/p"
+    ],
+    "Vea": [
+     1042.5,
+     "https://www.vea.com.ar/gelatina-sin-sabor-royal-14-gr/p"
+    ],
+    "Jumbo": [
+     725.0,
+     "https://www.jumbo.com.ar/gelatina-sin-sabor-royal-14-gr/p"
+    ],
+    "Comodín": [
+     1477.89,
+     "https://www.comodinencasa.com.ar/gelatina-royal-sin-sabor-x-14-gr/p"
+    ],
+    "ChangoMás": [
+     1249.0,
+     "https://www.masonline.com.ar/gelatina-sin-sabor-royal-14gr-2/p"
     ]
    }
   },
@@ -608,33 +1115,29 @@
    }
   },
   {
-   "n": "Repuesto para Máquina de Afeitar Gillette Mach3 con 3 Hojas, 2 Uds",
-   "m": "Gillette",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/911165/47400179240_02.jpg?v=639217038324670000",
-   "cadena": "Carrefour",
-   "precio": 7541.4,
-   "link": "https://www.carrefour.com.ar/repuesto-para-maquina-de-afeitar-gillette-mach3-con-3-hojas-2-uds-138816/p",
-   "referencia": 12569.0,
-   "precio_2da": 12089.0,
-   "baja_pct": 40.0,
-   "brecha_pct": 37.6,
+   "n": "Protectores Diarios Multifución Blocker 100 Un Kotex",
+   "m": "KOTEX",
+   "i": "https://jumboargentinaio.vtexassets.com/arquivos/ids/787575/Protectores-Diarios-Kotex-Multifuci-n-Blocker-100-U-1-43350.jpg?v=638242761693130000",
+   "cadena": "ChangoMás",
+   "precio": 9999.0,
+   "link": "https://www.masonline.com.ar/protector-diario-kotex-cuidado-diario-60un-2-2/p",
+   "referencia": 16479.0,
+   "precio_2da": 16200.0,
+   "baja_pct": 39.3,
+   "brecha_pct": 38.3,
    "score": 1505,
    "pr": {
-    "Carrefour": [
-     7541.4,
-     "https://www.carrefour.com.ar/repuesto-para-maquina-de-afeitar-gillette-mach3-con-3-hojas-2-uds-138816/p"
-    ],
     "Jumbo": [
-     14450.0,
-     "https://www.jumbo.com.ar/repuestos-de-afeitar-con-hojas-mas-afiladas-gillette-mach3-2-un-2/p"
-    ],
-    "Comodín": [
-     15624.99,
-     "https://www.comodinencasa.com.ar/cartucho-mach3-2un/p"
+     16550.0,
+     "https://www.jumbo.com.ar/protectores-diarios-multifucion-blocker-100-un-kotex/p"
     ],
     "ChangoMás": [
-     12089.0,
-     "https://www.masonline.com.ar/repuestos-para-afeitar-gillette-mach3-2-un-2/p"
+     9999.0,
+     "https://www.masonline.com.ar/protector-diario-kotex-cuidado-diario-60un-2-2/p"
+    ],
+    "Carrefour": [
+     16200.0,
+     "https://www.carrefour.com.ar/protector-diario-kotex-cuidado-diario-100-uni-586304/p"
     ]
    }
   }
