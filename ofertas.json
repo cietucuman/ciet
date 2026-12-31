@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-30",
- "actualizado": "2026-12-30 18:40",
+ "fecha": "2026-12-31",
+ "actualizado": "2026-12-31 15:39",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -9,7 +9,6 @@
   "ventana_dias": 7
  },
  "dias_historia": [
-  "2026-12-20",
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
@@ -19,10 +18,42 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
- "total": 40,
+ "total": 35,
  "ofertas": [
+  {
+   "n": "Leche Chocolatada 190ml Nestlé",
+   "m": "NESTLE",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/889733/Leche-Chocolatada-190ml-Nestl-1-1040072.jpg?v=638980401985600000",
+   "cadena": "ChangoMás",
+   "precio": 1389.0,
+   "link": "https://www.masonline.com.ar/leche-chocolatada-nestle-lista-190-ml/p",
+   "referencia": 2779.0,
+   "precio_2da": 2800.0,
+   "baja_pct": 50.0,
+   "brecha_pct": 50.4,
+   "score": 2521,
+   "pr": {
+    "Vea": [
+     2890.0,
+     "https://www.vea.com.ar/leche-chocolatada-190ml-nestle/p"
+    ],
+    "Jumbo": [
+     3000.0,
+     "https://www.jumbo.com.ar/leche-chocolatada-190ml-nestle/p"
+    ],
+    "Carrefour": [
+     2800.0,
+     "https://www.carrefour.com.ar/nestle-chocolatada-lista-para-tomar-190-ml-768623/p"
+    ],
+    "ChangoMás": [
+     1389.0,
+     "https://www.masonline.com.ar/leche-chocolatada-nestle-lista-190-ml/p"
+    ]
+   }
+  },
   {
    "n": "Alfajor mousse blanco Toddy 50 grs",
    "m": "Toddy",
@@ -461,68 +492,6 @@
    }
   },
   {
-   "n": "Shampoo Dove Oleo Nutricion 200 Ml",
-   "m": "DOVE",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/919899/13711211001.jpg?v=639179987113430000",
-   "cadena": "Carrefour",
-   "precio": 3234.0,
-   "link": "https://www.carrefour.com.ar/shampoo-dove-nutricion-tri-oleos-200-ml-718524/p",
-   "referencia": 5390.0,
-   "precio_2da": 5774.09,
-   "baja_pct": 40.0,
-   "brecha_pct": 44.0,
-   "score": 1760,
-   "pr": {
-    "Vea": [
-     6690.0,
-     "https://www.vea.com.ar/shampoo-dove-oleo-nutricion-200-ml/p"
-    ],
-    "Comodín": [
-     5774.09,
-     "https://www.comodinencasa.com.ar/shampoo-dove-oleo-nutricion-200ml/p"
-    ],
-    "Carrefour": [
-     3234.0,
-     "https://www.carrefour.com.ar/shampoo-dove-nutricion-tri-oleos-200-ml-718524/p"
-    ],
-    "ChangoMás": [
-     6619.0,
-     "https://www.masonline.com.ar/shampoo-dove-oleo-nutricion-200-ml-2-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Champaña Mumm Cuvee Extra Brut 750 Cc",
-   "m": "MUMM",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/550114/Champaña-Mumm-Cuvee-Extra-Brut-750-Cc-1-14431.jpg?v=637056690931770000",
-   "cadena": "Carrefour",
-   "precio": 4000.2,
-   "link": "https://www.carrefour.com.ar/espumante-extra-brut-mumm-750-cc/p",
-   "referencia": 7033.68,
-   "precio_2da": 6687.19,
-   "baja_pct": 43.1,
-   "brecha_pct": 40.2,
-   "score": 1733,
-   "pr": {
-    "Vea": [
-     8573.5,
-     "https://www.vea.com.ar/champana-mumm-cuvee-extra-brut-750-cc/p"
-    ],
-    "Carrefour": [
-     4000.2,
-     "https://www.carrefour.com.ar/espumante-extra-brut-mumm-750-cc/p"
-    ],
-    "Comodín": [
-     6687.19,
-     "https://www.comodinencasa.com.ar/espumante-mumm-cuvee-extra-brut-750-ml/p"
-    ],
-    "ChangoMás": [
-     12589.0,
-     "https://www.masonline.com.ar/vino-espumante-cuvee-extra-brut-mumm-750-cc-2/p"
-    ]
-   }
-  },
-  {
    "n": "Máquina de Afeitar Gillette Mach3 Carbono con Carbón Activado y 3 Hojas, 1 Ud",
    "m": "Gillette",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/991894/7500435219334_1.jpg?v=639307160285470000",
@@ -848,29 +817,33 @@
    }
   },
   {
-   "n": "Flan Royal de vainilla 60 g.",
-   "m": "Royal",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327171/7622201705299_E01.jpg?v=638200379901230000",
+   "n": "Gelatina Royal sabor frutilla 25 g",
+   "m": "Genérico",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327196/7622201819620_E01.jpg?v=638200379974930000",
    "cadena": "Jumbo",
-   "precio": 1025.0,
-   "link": "https://www.jumbo.com.ar/flan-vainilla-royal-60g/p",
-   "referencia": 2050.0,
-   "precio_2da": 1492.5,
+   "precio": 975.0,
+   "link": "https://www.jumbo.com.ar/gelatina-frutilla-regular-royal-25g/p",
+   "referencia": 1950.0,
+   "precio_2da": 1417.5,
    "baja_pct": 50.0,
-   "brecha_pct": 31.3,
-   "score": 1566,
+   "brecha_pct": 31.2,
+   "score": 1561,
    "pr": {
     "Carrefour": [
-     1800.0,
-     "https://www.carrefour.com.ar/flan-royal-de-vainilla-60-g-716930/p"
+     1709.0,
+     "https://www.carrefour.com.ar/gelatina-royal-sabor-frutilla-25-g-714808/p"
     ],
     "Vea": [
-     1492.5,
-     "https://www.vea.com.ar/flan-vainilla-royal-60g/p"
+     1417.5,
+     "https://www.vea.com.ar/gelatina-frutilla-regular-royal-25g/p"
     ],
     "Jumbo": [
-     1025.0,
-     "https://www.jumbo.com.ar/flan-vainilla-royal-60g/p"
+     975.0,
+     "https://www.jumbo.com.ar/gelatina-frutilla-regular-royal-25g/p"
+    ],
+    "ChangoMás": [
+     1719.0,
+     "https://www.masonline.com.ar/gelatina-royal-frutilla-25-g-2/p"
     ]
    }
   },
@@ -937,37 +910,6 @@
    }
   },
   {
-   "n": "Gelatina Royal sabor frutilla 25 g",
-   "m": "Genérico",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327196/7622201819620_E01.jpg?v=638200379974930000",
-   "cadena": "Jumbo",
-   "precio": 975.0,
-   "link": "https://www.jumbo.com.ar/gelatina-frutilla-regular-royal-25g/p",
-   "referencia": 1950.0,
-   "precio_2da": 1417.5,
-   "baja_pct": 50.0,
-   "brecha_pct": 31.2,
-   "score": 1561,
-   "pr": {
-    "Carrefour": [
-     1709.0,
-     "https://www.carrefour.com.ar/gelatina-royal-sabor-frutilla-25-g-714808/p"
-    ],
-    "Vea": [
-     1417.5,
-     "https://www.vea.com.ar/gelatina-frutilla-regular-royal-25g/p"
-    ],
-    "Jumbo": [
-     975.0,
-     "https://www.jumbo.com.ar/gelatina-frutilla-regular-royal-25g/p"
-    ],
-    "ChangoMás": [
-     1719.0,
-     "https://www.masonline.com.ar/gelatina-royal-frutilla-25-g-2/p"
-    ]
-   }
-  },
-  {
    "n": "Galletitas Maná de vainilla livianas x3 408 grs",
    "m": "Maná",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/920766/7790040137844_E02.jpg.jpg?v=639234561072770000",
@@ -1018,33 +960,6 @@
     "ChangoMás": [
      3199.0,
      "https://www.masonline.com.ar/mousse-exquisita-dulce-de-leche-95g/p"
-    ]
-   }
-  },
-  {
-   "n": "Galletitas de chocolate Macucas 110 g.",
-   "m": "Macucas",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/924229/7790040145337_E02.jpg?v=639240596275030000",
-   "cadena": "Carrefour",
-   "precio": 780.0,
-   "link": "https://www.carrefour.com.ar/galletitas-de-chocolate-macucas-110-g-744853/p",
-   "referencia": 1200.0,
-   "precio_2da": 1390.0,
-   "baja_pct": 35.0,
-   "brecha_pct": 43.9,
-   "score": 1536,
-   "pr": {
-    "Carrefour": [
-     780.0,
-     "https://www.carrefour.com.ar/galletitas-de-chocolate-macucas-110-g-744853/p"
-    ],
-    "Vea": [
-     1390.0,
-     "https://www.vea.com.ar/galletitas-macucas-rellenas-110g/p"
-    ],
-    "Jumbo": [
-     1450.0,
-     "https://www.jumbo.com.ar/galletitas-macucas-rellenas-110g/p"
     ]
    }
   },
@@ -1111,60 +1026,6 @@
     "ChangoMás": [
      1249.0,
      "https://www.masonline.com.ar/gelatina-sin-sabor-royal-14gr-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Oblea Kitkat Dark 4 Fingers 41,5 grs",
-   "m": "Kit Kat",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/779682/7891000379073_E01.jpg?v=639010590494270000",
-   "cadena": "Carrefour",
-   "precio": 1595.0,
-   "link": "https://www.carrefour.com.ar/oblea-kitkat-dark-4-fingers-41-5-grs-725005/p",
-   "referencia": 2900.0,
-   "precio_2da": 2409.69,
-   "baja_pct": 45.0,
-   "brecha_pct": 33.8,
-   "score": 1521,
-   "pr": {
-    "Carrefour": [
-     1595.0,
-     "https://www.carrefour.com.ar/oblea-kitkat-dark-4-fingers-41-5-grs-725005/p"
-    ],
-    "Comodín": [
-     2409.69,
-     "https://www.comodinencasa.com.ar/chocolate-kitkat-dark-41-5gr-2/p"
-    ],
-    "ChangoMás": [
-     2899.0,
-     "https://www.masonline.com.ar/oblea-kitkat-dark-4-fingers-41-5gr-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Chocolate KitKat Blanco 41.5gr",
-   "m": "Kitkat",
-   "i": "https://alberdisa.vteximg.com.br/arquivos/ids/174133/Chocolate-KitKat-Blanco-41.5gr.png?v=638150030720000000",
-   "cadena": "Carrefour",
-   "precio": 1595.0,
-   "link": "https://www.carrefour.com.ar/oblea-kitkat-white-4-fingers-41-5-grs-725004/p",
-   "referencia": 2900.0,
-   "precio_2da": 2409.69,
-   "baja_pct": 45.0,
-   "brecha_pct": 33.8,
-   "score": 1521,
-   "pr": {
-    "Comodín": [
-     2409.69,
-     "https://www.comodinencasa.com.ar/chocolate-kitkat-blanco-41-5gr-2/p"
-    ],
-    "Carrefour": [
-     1595.0,
-     "https://www.carrefour.com.ar/oblea-kitkat-white-4-fingers-41-5-grs-725004/p"
-    ],
-    "ChangoMás": [
-     2899.0,
-     "https://www.masonline.com.ar/oblea-kitkat-white-4-fingers-41-5gr-2/p"
     ]
    }
   },
