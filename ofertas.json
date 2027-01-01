@@ -1,6 +1,6 @@
 {
  "fecha": "2027-01-01",
- "actualizado": "2027-01-01 01:07",
+ "actualizado": "2027-01-01 18:18",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -21,7 +21,7 @@
   "2026-12-31",
   "2027-01-01"
  ],
- "total": 37,
+ "total": 38,
  "ofertas": [
   {
    "n": "Toallitas Húmedas Para Bebé Johnson's® Extra Cuidado 48 U",
@@ -507,6 +507,37 @@
    }
   },
   {
+   "n": "Champaña Mumm Cuvee Extra Brut 750 Cc",
+   "m": "MUMM",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/550114/Champaña-Mumm-Cuvee-Extra-Brut-750-Cc-1-14431.jpg?v=637056690931770000",
+   "cadena": "Carrefour",
+   "precio": 4000.2,
+   "link": "https://www.carrefour.com.ar/espumante-extra-brut-mumm-750-cc/p",
+   "referencia": 7033.68,
+   "precio_2da": 6687.19,
+   "baja_pct": 43.1,
+   "brecha_pct": 40.2,
+   "score": 1733,
+   "pr": {
+    "Vea": [
+     8573.5,
+     "https://www.vea.com.ar/champana-mumm-cuvee-extra-brut-750-cc/p"
+    ],
+    "Carrefour": [
+     4000.2,
+     "https://www.carrefour.com.ar/espumante-extra-brut-mumm-750-cc/p"
+    ],
+    "Comodín": [
+     6687.19,
+     "https://www.comodinencasa.com.ar/espumante-mumm-cuvee-extra-brut-750-ml/p"
+    ],
+    "ChangoMás": [
+     12589.0,
+     "https://www.masonline.com.ar/vino-espumante-cuvee-extra-brut-mumm-750-cc-2/p"
+    ]
+   }
+  },
+  {
    "n": "Shampoo Lava Coche Silisur Siliconado Manzana X 600cc",
    "m": "SILISUR",
    "i": "https://veaargentina.vtexassets.com/arquivos/ids/193350/Silisur-Shampoo-Siliconado-Manzana-600-C-Shampoo-Siliconado-De-Manzana-Silsur-600-Cc-1-29706.jpg?v=636383542545700000",
@@ -853,33 +884,6 @@
   {
    "n": "Flan Royal de vainilla 60 g.",
    "m": "Royal",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327171/7622201705299_E01.jpg?v=638200379901230000",
-   "cadena": "Jumbo",
-   "precio": 1025.0,
-   "link": "https://www.jumbo.com.ar/flan-vainilla-royal-60g/p",
-   "referencia": 2050.0,
-   "precio_2da": 1492.5,
-   "baja_pct": 50.0,
-   "brecha_pct": 31.3,
-   "score": 1566,
-   "pr": {
-    "Carrefour": [
-     1800.0,
-     "https://www.carrefour.com.ar/flan-royal-de-vainilla-60-g-716930/p"
-    ],
-    "Vea": [
-     1492.5,
-     "https://www.vea.com.ar/flan-vainilla-royal-60g/p"
-    ],
-    "Jumbo": [
-     1025.0,
-     "https://www.jumbo.com.ar/flan-vainilla-royal-60g/p"
-    ]
-   }
-  },
-  {
-   "n": "Flan Royal de vainilla 60 g.",
-   "m": "Royal",
    "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327208/7622201705268_E01.jpg?v=638200381545000000",
    "cadena": "Jumbo",
    "precio": 1025.0,
@@ -905,6 +909,33 @@
     "ChangoMás": [
      1809.0,
      "https://www.masonline.com.ar/flan-royal-sabor-a-vainilla-60-g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Flan Royal de vainilla 60 g.",
+   "m": "Royal",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327171/7622201705299_E01.jpg?v=638200379901230000",
+   "cadena": "Jumbo",
+   "precio": 1025.0,
+   "link": "https://www.jumbo.com.ar/flan-vainilla-royal-60g/p",
+   "referencia": 2050.0,
+   "precio_2da": 1492.5,
+   "baja_pct": 50.0,
+   "brecha_pct": 31.3,
+   "score": 1566,
+   "pr": {
+    "Carrefour": [
+     1800.0,
+     "https://www.carrefour.com.ar/flan-royal-de-vainilla-60-g-716930/p"
+    ],
+    "Vea": [
+     1492.5,
+     "https://www.vea.com.ar/flan-vainilla-royal-60g/p"
+    ],
+    "Jumbo": [
+     1025.0,
+     "https://www.jumbo.com.ar/flan-vainilla-royal-60g/p"
     ]
    }
   },
