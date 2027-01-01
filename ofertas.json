@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-31",
- "actualizado": "2026-12-31 15:39",
+ "actualizado": "2026-12-31 20:12",
  "regla": {
   "min_cadenas": 3,
   "min_baja_pct": 15.0,
@@ -175,33 +175,6 @@
    }
   },
   {
-   "n": "Barras de Cereal Sabor Avellanas y Arándanos 30 Grs Flow",
-   "m": "FLOW",
-   "i": "https://veaargentina.vtexassets.com/arquivos/ids/917706/7790380020271.jpg?v=639162686570070000",
-   "cadena": "Jumbo",
-   "precio": 650.0,
-   "link": "https://www.jumbo.com.ar/barra-de-cereal-flow-avellanas-30gr/p",
-   "referencia": 1300.0,
-   "precio_2da": 1190.0,
-   "baja_pct": 50.0,
-   "brecha_pct": 45.4,
-   "score": 2269,
-   "pr": {
-    "Vea": [
-     1190.0,
-     "https://www.vea.com.ar/barra-de-cereal-flow-avellanas-30gr/p"
-    ],
-    "Jumbo": [
-     650.0,
-     "https://www.jumbo.com.ar/barra-de-cereal-flow-avellanas-30gr/p"
-    ],
-    "Carrefour": [
-     1190.0,
-     "https://www.carrefour.com.ar/barra-de-cereal-flow-cereal-de-avellana-y-arandanos-30-g-730599/p"
-    ]
-   }
-  },
-  {
    "n": "Barra De Cereal Flow Almendras 30gr",
    "m": "FLOW",
    "i": "https://veaargentina.vtexassets.com/arquivos/ids/917700/7790380020233.jpg?v=639162685974570000",
@@ -314,33 +287,6 @@
     "ChangoMás": [
      1039.0,
      "https://www.masonline.com.ar/barra-de-cereal-flow-light-yogurt-24g-2/p"
-    ]
-   }
-  },
-  {
-   "n": "Mani C/Chocolate Arcor 80 Gr",
-   "m": "Arcor",
-   "i": "https://masonlineprod.vteximg.com.br/arquivos/ids/178233/Mani-C-Chocolate-Arcor-80-Gr-1-63820.jpg?v=637835156022070000",
-   "cadena": "Carrefour",
-   "precio": 2149.5,
-   "link": "https://www.carrefour.com.ar/mani-arcor-con-chocolate-caja-80-g/p",
-   "referencia": 4299.0,
-   "precio_2da": 3852.99,
-   "baja_pct": 50.0,
-   "brecha_pct": 44.2,
-   "score": 2211,
-   "pr": {
-    "ChangoMás": [
-     4719.0,
-     "https://www.masonline.com.ar/mani-c-chocolate-arcor-80-gr-2/p"
-    ],
-    "Carrefour": [
-     2149.5,
-     "https://www.carrefour.com.ar/mani-arcor-con-chocolate-caja-80-g/p"
-    ],
-    "Comodín": [
-     3852.99,
-     "https://www.comodinencasa.com.ar/mani-c-chocolate-arcor-80gr/p"
     ]
    }
   },
@@ -488,6 +434,37 @@
     "ChangoMás": [
      13809.0,
      "https://www.masonline.com.ar/cafe-instantaneo-nescafe-dolca-original-160g/p"
+    ]
+   }
+  },
+  {
+   "n": "Champaña Mumm Cuvee Extra Brut 750 Cc",
+   "m": "MUMM",
+   "i": "https://veaargentina.vtexassets.com/arquivos/ids/550114/Champaña-Mumm-Cuvee-Extra-Brut-750-Cc-1-14431.jpg?v=637056690931770000",
+   "cadena": "Carrefour",
+   "precio": 4000.2,
+   "link": "https://www.carrefour.com.ar/espumante-extra-brut-mumm-750-cc/p",
+   "referencia": 7033.68,
+   "precio_2da": 6687.19,
+   "baja_pct": 43.1,
+   "brecha_pct": 40.2,
+   "score": 1733,
+   "pr": {
+    "Vea": [
+     8573.5,
+     "https://www.vea.com.ar/champana-mumm-cuvee-extra-brut-750-cc/p"
+    ],
+    "Carrefour": [
+     4000.2,
+     "https://www.carrefour.com.ar/espumante-extra-brut-mumm-750-cc/p"
+    ],
+    "Comodín": [
+     6687.19,
+     "https://www.comodinencasa.com.ar/espumante-mumm-cuvee-extra-brut-750-ml/p"
+    ],
+    "ChangoMás": [
+     12589.0,
+     "https://www.masonline.com.ar/vino-espumante-cuvee-extra-brut-mumm-750-cc-2/p"
     ]
    }
   },
@@ -817,33 +794,29 @@
    }
   },
   {
-   "n": "Gelatina Royal sabor frutilla 25 g",
-   "m": "Genérico",
-   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327196/7622201819620_E01.jpg?v=638200379974930000",
+   "n": "Flan Royal de vainilla 60 g.",
+   "m": "Royal",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327171/7622201705299_E01.jpg?v=638200379901230000",
    "cadena": "Jumbo",
-   "precio": 975.0,
-   "link": "https://www.jumbo.com.ar/gelatina-frutilla-regular-royal-25g/p",
-   "referencia": 1950.0,
-   "precio_2da": 1417.5,
+   "precio": 1025.0,
+   "link": "https://www.jumbo.com.ar/flan-vainilla-royal-60g/p",
+   "referencia": 2050.0,
+   "precio_2da": 1492.5,
    "baja_pct": 50.0,
-   "brecha_pct": 31.2,
-   "score": 1561,
+   "brecha_pct": 31.3,
+   "score": 1566,
    "pr": {
     "Carrefour": [
-     1709.0,
-     "https://www.carrefour.com.ar/gelatina-royal-sabor-frutilla-25-g-714808/p"
+     1800.0,
+     "https://www.carrefour.com.ar/flan-royal-de-vainilla-60-g-716930/p"
     ],
     "Vea": [
-     1417.5,
-     "https://www.vea.com.ar/gelatina-frutilla-regular-royal-25g/p"
+     1492.5,
+     "https://www.vea.com.ar/flan-vainilla-royal-60g/p"
     ],
     "Jumbo": [
-     975.0,
-     "https://www.jumbo.com.ar/gelatina-frutilla-regular-royal-25g/p"
-    ],
-    "ChangoMás": [
-     1719.0,
-     "https://www.masonline.com.ar/gelatina-royal-frutilla-25-g-2/p"
+     1025.0,
+     "https://www.jumbo.com.ar/flan-vainilla-royal-60g/p"
     ]
    }
   },
@@ -906,6 +879,37 @@
     "ChangoMás": [
      1719.0,
      "https://www.masonline.com.ar/gelatina-royal-frambuesa-25-g-2/p"
+    ]
+   }
+  },
+  {
+   "n": "Gelatina Royal sabor frutilla 25 g",
+   "m": "Genérico",
+   "i": "https://carrefourar.vteximg.com.br/arquivos/ids/327196/7622201819620_E01.jpg?v=638200379974930000",
+   "cadena": "Jumbo",
+   "precio": 975.0,
+   "link": "https://www.jumbo.com.ar/gelatina-frutilla-regular-royal-25g/p",
+   "referencia": 1950.0,
+   "precio_2da": 1417.5,
+   "baja_pct": 50.0,
+   "brecha_pct": 31.2,
+   "score": 1561,
+   "pr": {
+    "Carrefour": [
+     1709.0,
+     "https://www.carrefour.com.ar/gelatina-royal-sabor-frutilla-25-g-714808/p"
+    ],
+    "Vea": [
+     1417.5,
+     "https://www.vea.com.ar/gelatina-frutilla-regular-royal-25g/p"
+    ],
+    "Jumbo": [
+     975.0,
+     "https://www.jumbo.com.ar/gelatina-frutilla-regular-royal-25g/p"
+    ],
+    "ChangoMás": [
+     1719.0,
+     "https://www.masonline.com.ar/gelatina-royal-frutilla-25-g-2/p"
     ]
    }
   },
